@@ -1,5 +1,11 @@
 # Live Dashboards - Curated Tech / Research Digest
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-https://limzhenzhuo.github.io/bot-dashboards/-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://limzhenzhuo.github.io/bot-dashboards/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Deployed-brightgreen?style=for-the-badge&logo=github)](https://github.com/LimZhenZhuo/bot-dashboards/actions)
+[![Auto-Updated](https://img.shields.io/badge/Auto--Updated-Every%206%20Hours-orange?style=for-the-badge&logo=githubactions)](https://github.com/LimZhenZhuo/bot-dashboards/actions/workflows/update-data.yml)
+
+**🔗 Live Site: https://limzhenzhuo.github.io/bot-dashboards/**
+
 A modern, auto-updating dashboard for curated tech and research briefs. Built with React + Vite + Tailwind CSS, designed for GitHub Pages deployment with automated bot updates.
 
 ## Features
@@ -16,12 +22,24 @@ A modern, auto-updating dashboard for curated tech and research briefs. Built wi
 
 ## Quick Start
 
+## 🚀 Quick Links
+
+| Link | Description |
+|------|-------------|
+| [🌐 **Live Dashboard**](https://limzhenzhuo.github.io/bot-dashboards/) | View the deployed site |
+| [⚙️ **GitHub Actions**](https://github.com/LimZhenZhuo/bot-dashboards/actions) | Monitor bot runs |
+| [📊 **Workflow Runs**](https://github.com/LimZhenZhuo/bot-dashboards/actions/workflows/update-data.yml) | See update history |
+| [📁 **data.json**](https://github.com/LimZhenZhuo/bot-dashboards/blob/main/public/data.json) | Current data source |
+| [🤖 **Bot Script**](https://github.com/LimZhenZhuo/bot-dashboards/blob/main/scripts/update-data.cjs) | Customize data sources |
+
+---
+
 ### 1. Create a New Repository
 
 ```bash
 # Use this as a template or clone and push to your own repo
-git clone https://github.com/yourusername/live-dashboard.git
-cd live-dashboard
+git clone https://github.com/LimZhenZhuo/bot-dashboards.git
+cd bot-dashboards
 ```
 
 ### 2. Install Dependencies
@@ -40,13 +58,13 @@ npm install
 
 The workflow `.github/workflows/update-data.yml` will:
 - Run every 6 hours (configurable via cron)
-- Execute `scripts/update-data.js` to fetch new data
+- Execute `scripts/update-data.cjs` to fetch new data
 - Commit changes to `public/data.json` if updated
 - Build and deploy to GitHub Pages
 
 ### 5. Customize Data Sources
 
-Edit `scripts/update-data.js` to add your data sources:
+Edit `scripts/update-data.cjs` to add your data sources:
 
 ```javascript
 const SOURCES = {
@@ -177,7 +195,7 @@ Add your analytics script to `index.html` or use a React analytics library.
 ## Project Structure
 
 ```
-live-dashboard/
+bot-dashboards/
 ├── public/
 │   ├── data.json          # Dashboard data (auto-updated)
 │   ├── favicon.svg
@@ -191,7 +209,7 @@ live-dashboard/
 │   ├── main.tsx           # Entry point
 │   └── index.css          # Global styles + Tailwind
 ├── scripts/
-│   └── update-data.js     # Bot data update script
+│   └── update-data.cjs    # Bot data update script
 ├── .github/workflows/
 │   └── update-data.yml    # GitHub Actions workflow
 ├── index.html
@@ -215,3 +233,5 @@ MIT - Feel free to use for your own curated digest!
 ---
 
 **Built with** ❤️ using React, Vite, Tailwind CSS, and GitHub Actions
+
+**Live at:** https://limzhenzhuo.github.io/bot-dashboards/
