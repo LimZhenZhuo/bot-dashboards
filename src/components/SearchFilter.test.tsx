@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { render, screen, fireEvent, waitFor } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import { SearchFilter } from './SearchFilter';
 
 const mockCategories = [
@@ -81,7 +81,7 @@ describe('SearchFilter', () => {
     render(<SearchFilter {...defaultProps} />);
     const dropdownButton = screen.getByRole('button', { name: /select tags to filter/i });
     fireEvent.click(dropdownButton);
-    mockAllTags.forEach(tag => {
+    mockAllTags.forEach((tag) => {
       expect(screen.getByRole('option', { name: `#${tag}` })).toBeInTheDocument();
     });
   });
