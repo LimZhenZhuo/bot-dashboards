@@ -40,7 +40,7 @@ export interface DashboardData {
   categories: Category[];
 }
 
-export type CategoryId = 'all' | 'ai-models' | 'research-papers' | 'open-source' | 'benchmarks';
+export type CategoryId = 'all' | 'ai-models' | 'research-papers' | 'open-source-dev' | 'benchmarks' | 'security' | 'tech-news' | 'developer-articles';
 
 export interface FilterState {
   category: CategoryId;

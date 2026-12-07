@@ -93,8 +93,11 @@ export function useDashboardData() {
         'all': '',
         'ai-models': 'AI & Models',
         'research-papers': 'Research Papers',
-        'open-source': 'Open-Source & Dev',
+        'open-source-dev': 'Open-Source & Dev',
         'benchmarks': 'Benchmarks & Infra',
+        'security': 'Security',
+        'tech-news': 'Tech News',
+        'developer-articles': 'Developer Articles',
       };
       briefs = briefs.filter(b => b.category === categoryMap[category]);
     }
