@@ -1,105 +1,317 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-07T10:30:00Z",
-    "source": "Auto-Updated by Bot",
+    "lastUpdated": "2026-12-07T13:09:15.185Z",
+    "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
-    "totalBriefs": 8,
-    "researchPapers": 3,
-    "openSourceReleases": 3,
-    "actionableTools": 2
+    "totalBriefs": 20,
+    "researchPapers": 10,
+    "openSourceReleases": 0,
+    "actionableTools": 0
   },
   "featured": {
-    "id": "feat-1",
-    "title": "GPT-5 Achieves Human-Level Reasoning on ARC-AGI Benchmark",
-    "category": "AI & Models",
-    "summary": "OpenAI's GPT-5 demonstrates unprecedented performance on the ARC-AGI benchmark, solving 87% of tasks that require abstract reasoning and generalization—matching human performance for the first time.",
-    "whyItMatters": "This breakthrough signals a fundamental shift from pattern matching to genuine reasoning capabilities, potentially accelerating AI applications in scientific discovery, coding, and complex problem-solving.",
-    "tags": ["breakthrough", "reasoning", "AGI", "OpenAI"],
-    "sourceUrl": "https://openai.com/research/gpt-5-arc-agi",
-    "publishedAt": "2026-12-07T08:00:00Z"
+    "id": "hn-50794140",
+    "title": "The smooth 4D Poincaré conjecture is false",
+    "category": "Tech News",
+    "summary": "The smooth 4D Poincaré conjecture is false",
+    "tags": [
+      "hackernews",
+      "tech",
+      "link",
+      "featured"
+    ],
+    "sourceUrl": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+    "publishedAt": "2026-12-07T11:53:21.000Z",
+    "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "brief-1",
-      "title": "Anthropic Releases Claude 4 Opus with 1M Context Window",
-      "category": "AI & Models",
-      "summary": "Claude 4 Opus introduces a massive 1 million token context window with near-perfect recall, enabling analysis of entire codebases, legal documents, and research corpora in a single conversation.",
-      "tags": ["Anthropic", "context-window", "LLM", "coding"],
-      "sourceUrl": "https://anthropic.com/news/claude-4-opus",
-      "publishedAt": "2026-12-06T14:00:00Z"
+      "id": "hn-50793983",
+      "title": "RCE Exploit in TeamViewer",
+      "category": "Tech News",
+      "summary": "RCE Exploit in TeamViewer",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "publishedAt": "2026-12-07T11:35:17.000Z"
     },
     {
-      "id": "brief-2",
-      "title": "New Research: Diffusion Transformers Scale to 10B Parameters",
+      "id": "hn-50793627",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "category": "Tech News",
+      "summary": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "publishedAt": "2026-12-07T10:46:20.000Z"
+    },
+    {
+      "id": "hn-50792971",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "category": "Tech News",
+      "summary": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://wasmdroid.dev/",
+      "publishedAt": "2026-12-07T09:06:27.000Z"
+    },
+    {
+      "id": "hn-50792816",
+      "title": "So all software is free as in money now?",
+      "category": "Tech News",
+      "summary": "So all software is free as in money now?",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "publishedAt": "2026-12-07T08:43:46.000Z"
+    },
+    {
+      "id": "hn-50792109",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "category": "Tech News",
+      "summary": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "publishedAt": "2026-12-07T07:08:03.000Z"
+    },
+    {
+      "id": "hn-50790663",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "category": "Tech News",
+      "summary": "FreeCAD 26.3 released, moving to three releases a year",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "publishedAt": "2026-12-07T03:31:52.000Z"
+    },
+    {
+      "id": "hn-50790598",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "category": "Tech News",
+      "summary": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "publishedAt": "2026-12-07T03:19:31.000Z"
+    },
+    {
+      "id": "hn-50787397",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "category": "Tech News",
+      "summary": "NSA weighing restrictions on AI-powered cryptography work",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "publishedAt": "2026-12-06T20:29:13.000Z"
+    },
+    {
+      "id": "devto-5185234",
+      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+      "category": "Developer Articles",
+      "summary": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
+      "tags": [
+        "devto",
+        "devchallenge",
+        "mlhacks",
+        "hackathon",
+        "devchallenge"
+      ],
+      "sourceUrl": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+      "publishedAt": "2026-12-04T19:19:45Z"
+    },
+    {
+      "id": "arxiv-2612.07984v1",
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
       "category": "Research Papers",
-      "summary": "A new paper from Google DeepMind demonstrates that Diffusion Transformers (DiT) scale effectively to 10B parameters, achieving state-of-the-art FID scores on ImageNet without classifier-free guidance.",
-      "tags": ["diffusion", "transformers", "generative-AI", "Google"],
-      "sourceUrl": "https://arxiv.org/abs/2612.01234",
-      "publishedAt": "2026-12-06T10:00:00Z"
+      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual exampl",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07984v1",
+      "publishedAt": "2026-12-04T18:59:56Z"
     },
     {
-      "id": "brief-3",
-      "title": "Rust 1.85 Stabilizes Async Closures and Type Ascription",
-      "category": "Open-Source & Dev",
-      "summary": "Rust 1.85 brings long-awaited async closures stabilization, type ascription for better type inference, and significant compile-time improvements for large projects.",
-      "tags": ["Rust", "async", "programming-languages", "systems"],
-      "sourceUrl": "https://blog.rust-lang.org/2026/12/05/Rust-1.85.html",
-      "publishedAt": "2026-12-05T16:00:00Z"
-    },
-    {
-      "id": "brief-4",
-      "title": "vLLM 0.7 Adds Support for Mixture-of-Experts Models",
-      "category": "Open-Source & Dev",
-      "summary": "vLLM 0.7 introduces native support for MoE architectures including Mixtral and DeepSeekMoE, with optimized kernel fusion reducing memory overhead by 40% for sparse models.",
-      "tags": ["vLLM", "MoE", "inference", "LLM-serving"],
-      "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.7.0",
-      "publishedAt": "2026-12-05T12:00:00Z"
-    },
-    {
-      "id": "brief-5",
-      "title": "MLPerf Training v4.0: NVIDIA Blackwell Dominates Benchmarks",
-      "category": "Benchmarks & Infra",
-      "summary": "Latest MLPerf results show NVIDIA's Blackwell GB200 NVL72 achieving 2.5x training throughput over Hopper H100 on GPT-3 175B, with new records across all 8 benchmark categories.",
-      "tags": ["MLPerf", "NVIDIA", "Blackwell", "training", "benchmarks"],
-      "sourceUrl": "https://mlcommons.org/en/training-results-4.0/",
-      "publishedAt": "2026-12-04T09:00:00Z"
-    },
-    {
-      "id": "brief-6",
-      "title": "LangGraph v0.2: Production-Ready Agent Orchestration",
-      "category": "Actionable Tools",
-      "summary": "LangGraph 0.2 introduces checkpointing, human-in-the-loop workflows, and a visual debugger—making it viable for production agent deployments with observability and rollback capabilities.",
-      "tags": ["LangGraph", "agents", "LangChain", "orchestration"],
-      "sourceUrl": "https://github.com/langchain-ai/langgraph/releases/tag/v0.2.0",
-      "publishedAt": "2026-12-04T14:00:00Z"
-    },
-    {
-      "id": "brief-7",
-      "title": "New Paper: Constitutional AI Reduces Harmful Outputs by 92%",
+      "id": "arxiv-2612.07980v1",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
       "category": "Research Papers",
-      "summary": "Anthropic's latest research demonstrates that Constitutional AI training reduces harmful outputs by 92% while maintaining helpfulness, using a novel preference modeling approach.",
-      "tags": ["Constitutional-AI", "safety", "alignment", "Anthropic"],
-      "sourceUrl": "https://arxiv.org/abs/2612.05678",
-      "publishedAt": "2026-12-03T11:00:00Z"
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert act",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07980v1",
+      "publishedAt": "2026-12-04T18:59:39Z"
     },
     {
-      "id": "brief-8",
-      "title": "Tauri 2.0: Build Desktop Apps with Rust + Web Tech",
-      "category": "Open-Source & Dev",
-      "summary": "Tauri 2.0 reaches stable with mobile support (iOS/Android), sidecar processes, and a new plugin system—enabling truly cross-platform apps with 600KB bundle sizes.",
-      "tags": ["Tauri", "Rust", "desktop", "mobile", "cross-platform"],
-      "sourceUrl": "https://tauri.app/blog/tauri-2-0/",
-      "publishedAt": "2026-12-03T16:00:00Z"
+      "id": "arxiv-2612.07950v1",
+      "title": "Manifold-Weighted Neural Networks",
+      "category": "Research Papers",
+      "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one ",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07950v1",
+      "publishedAt": "2026-12-04T18:44:29Z"
+    },
+    {
+      "id": "arxiv-2612.07943v1",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "category": "Research Papers",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Curren",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07943v1",
+      "publishedAt": "2026-12-04T18:41:24Z"
+    },
+    {
+      "id": "arxiv-2612.07941v1",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "category": "Research Papers",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with t",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07941v1",
+      "publishedAt": "2026-12-04T18:41:07Z"
+    },
+    {
+      "id": "arxiv-2612.07929v1",
+      "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+      "category": "Research Papers",
+      "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to se",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07929v1",
+      "publishedAt": "2026-12-04T18:32:25Z"
+    },
+    {
+      "id": "arxiv-2612.07926v1",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "category": "Research Papers",
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patche",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07926v1",
+      "publishedAt": "2026-12-04T18:31:24Z"
+    },
+    {
+      "id": "arxiv-2612.07921v1",
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "category": "Research Papers",
+      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstructi",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07921v1",
+      "publishedAt": "2026-12-04T18:24:57Z"
+    },
+    {
+      "id": "arxiv-2612.07908v1",
+      "title": "AI Agents Can Self-Govern",
+      "category": "Research Papers",
+      "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al.",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07908v1",
+      "publishedAt": "2026-12-04T18:11:45Z"
+    },
+    {
+      "id": "arxiv-2612.07896v1",
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "category": "Research Papers",
+      "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and cau",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.07896v1",
+      "publishedAt": "2026-12-04T18:02:32Z"
     }
   ],
   "categories": [
-    { "id": "all", "label": "All", "count": 8 },
-    { "id": "ai-models", "label": "AI & Models", "count": 2 },
-    { "id": "research-papers", "label": "Research Papers", "count": 2 },
-    { "id": "open-source", "label": "Open-Source & Dev", "count": 3 },
-    { "id": "benchmarks", "label": "Benchmarks & Infra", "count": 1 }
+    {
+      "id": "all",
+      "label": "All",
+      "count": 20
+    },
+    {
+      "id": "ai-models",
+      "label": "AI & Models",
+      "count": 0
+    },
+    {
+      "id": "research-papers",
+      "label": "Research Papers",
+      "count": 10
+    },
+    {
+      "id": "open-source",
+      "label": "Open-Source & Dev",
+      "count": 0
+    },
+    {
+      "id": "benchmarks",
+      "label": "Benchmarks & Infra",
+      "count": 0
+    },
+    {
+      "id": "tech-news",
+      "label": "Tech News",
+      "count": 9
+    },
+    {
+      "id": "developer-articles",
+      "label": "Developer Articles",
+      "count": 1
+    }
   ]
 }

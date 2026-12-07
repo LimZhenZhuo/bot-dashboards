@@ -1,8 +1,11 @@
 /**
  * Data Update Script for Live Dashboards
  * 
- * This script fetches data from various sources and updates public/data.json
- * Customize the fetchSources() function to add your own data sources.
+ * Fetches real data from multiple sources:
+ * - Hacker News: Top tech stories
+ * - Dev.to: Latest developer articles
+ * - GitHub Trending: Trending repositories
+ * - arXiv: Latest AI/ML research papers
  */
 
 const fs = require('fs');
@@ -10,19 +13,13 @@ const path = require('path');
 
 const DATA_FILE = path.join(__dirname, '..', 'public', 'data.json');
 
-// Example sources - replace with your actual data sources
+// Real data sources
 const SOURCES = {
-  // Example: Hacker News API
-  // hackernews: 'https://hacker-news.firebaseio.com/v0/topstories.json',
-  
-  // Example: GitHub Trending
-  // githubTrending: 'https://ghapi.huchen.dev/repositories?since=daily',
-  
-  // Example: arXiv RSS
-  // arxiv: 'http://export.arxiv.org/rss/cs.AI',
-  
-  // Example: Custom API
-  // customApi: 'https://your-api.com/latest-briefs',
+  hackernews: 'https://hacker-news.firebaseio.com/v0/topstories.json',
+  hackernewsItem: 'https://hacker-news.firebaseio.com/v0/item/',
+  devto: 'https://dev.to/api/articles?per_page=20',
+  githubTrending: 'https://ghapi.huchen.dev/repositories?since=daily&language=',
+  arxiv: 'http://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.LG+OR+cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=20',
 };
 
 async function fetchFromSource(name, url) {
@@ -38,6 +35,10 @@ async function fetchFromSource(name, url) {
       throw new Error(`HTTP ${response.status}`);
     }
     
+    const contentType = response.headers.get('content-type');
+    if (contentType && contentType.includes('xml')) {
+      return await response.text();
+    }
     return await response.json();
   } catch (error) {
     console.error(`Failed to fetch from ${name}:`, error.message);
@@ -45,86 +46,245 @@ async function fetchFromSource(name, url) {
   }
 }
 
-function transformToBriefs(rawData, sourceName) {
-  // Transform raw data from various sources into our Brief format
-  // This is a template - customize based on your actual data sources
-  return [];
+// Parse arXiv XML response
+function parseArxivXml(xmlText) {
+  const entries = [];
+  const entryRegex = /<entry>([\s\S]*?)<\/entry>/g;
+  let match;
+  
+  while ((match = entryRegex.exec(xmlText)) !== null) {
+    const entry = match[1];
+    const getTag = (tag) => {
+      const regex = new RegExp(`<${tag}>([\\s\\S]*?)<\\/${tag}>`);
+      const m = entry.match(regex);
+      return m ? m[1].trim() : '';
+    };
+    
+    const title = getTag('title').replace(/\n/g, ' ').trim();
+    const summary = getTag('summary').replace(/\n/g, ' ').trim();
+    const link = getTag('id');
+    const published = getTag('published');
+    const authors = [...entry.matchAll(/<author><name>([^<]+)<\/name><\/author>/g)].map(m => m[1]);
+    const categories = [...entry.matchAll(/<category term="([^"]+)"\/>/g)].map(m => m[1]);
+    
+    if (title && link) {
+      entries.push({ title, summary, link, published, authors, categories });
+    }
+  }
+  return entries;
 }
 
-function generateSampleData() {
-  // Fallback sample data - replace with your actual data generation logic
+// Transform Hacker News stories
+function transformHackerNews(stories) {
+  return stories.map(story => ({
+    id: `hn-${story.id}`,
+    title: story.title || 'Untitled',
+    category: 'Tech News',
+    summary: story.text ? story.text.slice(0, 300) : (story.title || 'No summary available'),
+    tags: ['hackernews', 'tech', ...(story.url ? ['link'] : ['discussion'])],
+    sourceUrl: story.url || `https://news.ycombinator.com/item?id=${story.id}`,
+    publishedAt: new Date(story.time * 1000).toISOString(),
+  })).filter(s => s.title && s.sourceUrl);
+}
+
+// Transform Dev.to articles
+function transformDevTo(articles) {
+  return articles.map(article => ({
+    id: `devto-${article.id}`,
+    title: article.title,
+    category: 'Developer Articles',
+    summary: article.description || article.body_markdown?.slice(0, 300) || 'No summary available',
+    tags: ['devto', ...article.tag_list, article.tag_list[0] || 'programming'].filter(Boolean),
+    sourceUrl: article.url,
+    publishedAt: article.published_at,
+  })).filter(a => a.title && a.sourceUrl);
+}
+
+// Transform GitHub Trending repos
+function transformGitHubTrending(repos) {
+  return repos.map(repo => ({
+    id: `gh-${repo.id}`,
+    title: repo.name,
+    category: 'Open-Source & Dev',
+    summary: repo.description || `Trending ${repo.language || 'repository'} on GitHub`,
+    tags: ['github', 'trending', repo.language, 'open-source'].filter(Boolean),
+    sourceUrl: repo.url,
+    publishedAt: new Date().toISOString(), // Trending doesn't have a date
+  })).filter(r => r.title && r.sourceUrl);
+}
+
+// Transform arXiv papers
+function transformArxiv(papers) {
+  return papers.map(paper => ({
+    id: `arxiv-${paper.link.split('/').pop()}`,
+    title: paper.title,
+    category: 'Research Papers',
+    summary: paper.summary.slice(0, 300),
+    tags: ['arxiv', 'research', 'paper', ...paper.categories.slice(0, 3)],
+    sourceUrl: paper.link,
+    publishedAt: paper.published,
+  })).filter(p => p.title && p.sourceUrl);
+}
+
+async function fetchAllSources() {
+  console.log('📡 Fetching from all sources...');
+  
+  const allBriefs = [];
+  
+  // 1. Hacker News - Top 15 stories
+  console.log('  → Hacker News...');
+  const hnIds = await fetchFromSource('hackernews', SOURCES.hackernews);
+  if (hnIds && hnIds.length > 0) {
+    const topIds = hnIds.slice(0, 15);
+    const storyPromises = topIds.map(id => 
+      fetchFromSource(`hn-${id}`, `${SOURCES.hackernewsItem}${id}.json`)
+    );
+    const stories = (await Promise.all(storyPromises)).filter(Boolean);
+    const hnBriefs = transformHackerNews(stories);
+    allBriefs.push(...hnBriefs);
+    console.log(`    ✓ ${hnBriefs.length} stories`);
+  }
+  
+  // 2. Dev.to - Latest articles
+  console.log('  → Dev.to...');
+  const devtoArticles = await fetchFromSource('devto', SOURCES.devto);
+  if (devtoArticles && devtoArticles.length > 0) {
+    const devtoBriefs = transformDevTo(devtoArticles.slice(0, 10));
+    allBriefs.push(...devtoBriefs);
+    console.log(`    ✓ ${devtoBriefs.length} articles`);
+  }
+  
+  // 3. GitHub Trending - Multiple languages
+  console.log('  → GitHub Trending...');
+  const languages = ['typescript', 'python', 'rust', 'go', 'javascript'];
+  for (const lang of languages) {
+    const repos = await fetchFromSource(`github-${lang}`, `${SOURCES.githubTrending}${lang}`);
+    if (repos && repos.length > 0) {
+      const ghBriefs = transformGitHubTrending(repos.slice(0, 3));
+      allBriefs.push(...ghBriefs);
+      console.log(`    ✓ ${ghBriefs.length} ${lang} repos`);
+    }
+  }
+  
+  // 4. arXiv - Latest AI/ML papers
+  console.log('  → arXiv...');
+  const arxivXml = await fetchFromSource('arxiv', SOURCES.arxiv);
+  if (arxivXml) {
+    const papers = parseArxivXml(arxivXml);
+    const arxivBriefs = transformArxiv(papers.slice(0, 10));
+    allBriefs.push(...arxivBriefs);
+    console.log(`    ✓ ${arxivBriefs.length} papers`);
+  }
+  
+  return allBriefs;
+}
+
+function categorizeBrief(brief) {
+  const title = brief.title.toLowerCase();
+  const tags = brief.tags.map(t => t.toLowerCase());
+  const allText = `${title} ${tags.join(' ')}`;
+  
+  if (tags.includes('arxiv') || tags.includes('research') || tags.includes('paper')) {
+    return 'Research Papers';
+  }
+  if (tags.includes('github') || tags.includes('trending') || tags.includes('open-source')) {
+    return 'Open-Source & Dev';
+  }
+  if (tags.includes('hackernews') || tags.includes('tech')) {
+    return 'Tech News';
+  }
+  if (tags.includes('devto') || tags.includes('developer') || tags.includes('programming')) {
+    return 'Developer Articles';
+  }
+  if (allText.includes('ai') || allText.includes('ml') || allText.includes('machine learning') || 
+      allText.includes('llm') || allText.includes('gpt') || allText.includes('neural')) {
+    return 'AI & Models';
+  }
+  if (allText.includes('benchmark') || allText.includes('performance') || allText.includes('infrastructure')) {
+    return 'Benchmarks & Infra';
+  }
+  return 'Tech News';
+}
+
+function buildDashboardData(briefs) {
   const now = new Date();
-  const briefs = [
-    {
-      id: `brief-${Date.now()}-1`,
-      title: 'New AI Model Breakthrough Announced',
-      category: 'AI & Models',
-      summary: 'Researchers have announced a significant breakthrough in AI model efficiency, reducing compute requirements by 50% while maintaining performance.',
-      tags: ['AI', 'breakthrough', 'efficiency', 'research'],
-      sourceUrl: 'https://example.com/ai-breakthrough',
-      publishedAt: new Date(now.getTime() - 3600000).toISOString(),
-    },
-    {
-      id: `brief-${Date.now()}-2`,
-      title: 'Open Source Framework Reaches v2.0',
-      category: 'Open-Source & Dev',
-      summary: 'Popular development framework releases version 2.0 with improved TypeScript support, better performance, and new developer tools.',
-      tags: ['open-source', 'framework', 'typescript', 'release'],
-      sourceUrl: 'https://example.com/framework-v2',
-      publishedAt: new Date(now.getTime() - 7200000).toISOString(),
-    },
-    {
-      id: `brief-${Date.now()}-3`,
-      title: 'Research Paper: Novel Approach to LLM Alignment',
-      category: 'Research Papers',
-      summary: 'New paper proposes a constitutional AI approach that significantly reduces harmful outputs while preserving model capabilities.',
-      tags: ['research', 'LLM', 'alignment', 'safety'],
-      sourceUrl: 'https://arxiv.org/abs/2024.xxxxx',
-      publishedAt: new Date(now.getTime() - 10800000).toISOString(),
-    },
-  ];
-
-  const categories = [
-    'AI & Models',
-    'Research Papers',
-    'Open-Source & Dev',
-    'Benchmarks & Infra',
-    'Actionable Tools',
-  ];
-
+  
+  // Categorize all briefs
+  const categorized = briefs.map(b => ({
+    ...b,
+    category: categorizeBrief(b),
+  }));
+  
+  // Sort by date (newest first)
+  categorized.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
+  
+  // Take top 20
+  const topBriefs = categorized.slice(0, 20);
+  
+  // Featured = first brief
+  const featured = topBriefs[0] || null;
+  const remainingBriefs = topBriefs.slice(1);
+  
+  // Stats
+  const categories = [...new Set(topBriefs.map(b => b.category))];
   const stats = {
-    totalBriefs: briefs.length,
-    researchPapers: briefs.filter(b => b.category === 'Research Papers').length,
-    openSourceReleases: briefs.filter(b => b.category === 'Open-Source & Dev').length,
-    actionableTools: briefs.filter(b => b.category === 'Actionable Tools').length,
+    totalBriefs: topBriefs.length,
+    researchPapers: topBriefs.filter(b => b.category === 'Research Papers').length,
+    openSourceReleases: topBriefs.filter(b => b.category === 'Open-Source & Dev').length,
+    actionableTools: topBriefs.filter(b => b.category === 'Actionable Tools').length,
   };
-
-  const categoryCounts = categories.reduce((acc, cat) => {
-    acc[cat.toLowerCase().replace(/ & /g, '-').replace(/\s+/g, '-')] = 
-      briefs.filter(b => b.category === cat).length;
-    return acc;
-  }, {});
-
+  
+  // Category counts
+  const categoryCounts = {};
+  categories.forEach(cat => {
+    categoryCounts[cat.toLowerCase().replace(/ & /g, '-').replace(/\s+/g, '-')] = 
+      topBriefs.filter(b => b.category === cat).length;
+  });
+  
   return {
     meta: {
       version: '1.0',
       lastUpdated: now.toISOString(),
-      source: 'Auto-Updated by Bot',
+      source: 'Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)',
       schemaVersion: '1.0',
     },
     stats,
-    featured: {
-      ...briefs[0],
-      whyItMatters: 'This breakthrough could democratize AI development by making powerful models accessible to more researchers and developers.',
-      tags: [...briefs[0].tags, 'featured'],
-    },
-    briefs: briefs.slice(1),
+    featured: featured ? {
+      ...featured,
+      whyItMatters: 'This is the latest significant development from our curated sources, selected for its potential impact on the tech community.',
+      tags: [...featured.tags, 'featured'],
+    } : null,
+    briefs: remainingBriefs,
     categories: [
-      { id: 'all', label: 'All', count: briefs.length },
+      { id: 'all', label: 'All', count: topBriefs.length },
       { id: 'ai-models', label: 'AI & Models', count: categoryCounts['ai-models'] || 0 },
       { id: 'research-papers', label: 'Research Papers', count: categoryCounts['research-papers'] || 0 },
       { id: 'open-source', label: 'Open-Source & Dev', count: categoryCounts['open-source-dev'] || 0 },
       { id: 'benchmarks', label: 'Benchmarks & Infra', count: categoryCounts['benchmarks-infra'] || 0 },
+      { id: 'tech-news', label: 'Tech News', count: categoryCounts['tech-news'] || 0 },
+      { id: 'developer-articles', label: 'Developer Articles', count: categoryCounts['developer-articles'] || 0 },
+    ],
+  };
+}
+
+function generateFallbackData() {
+  const now = new Date();
+  return {
+    meta: {
+      version: '1.0',
+      lastUpdated: now.toISOString(),
+      source: 'Auto-Updated by Bot (fallback)',
+      schemaVersion: '1.0',
+    },
+    stats: { totalBriefs: 0, researchPapers: 0, openSourceReleases: 0, actionableTools: 0 },
+    featured: null,
+    briefs: [],
+    categories: [
+      { id: 'all', label: 'All', count: 0 },
+      { id: 'ai-models', label: 'AI & Models', count: 0 },
+      { id: 'research-papers', label: 'Research Papers', count: 0 },
+      { id: 'open-source', label: 'Open-Source & Dev', count: 0 },
+      { id: 'benchmarks', label: 'Benchmarks & Infra', count: 0 },
     ],
   };
 }
@@ -134,14 +294,20 @@ async function main() {
   
   let newData;
   
-  // Try to fetch from configured sources
-  // const fetchedData = await fetchFromSources();
-  // if (fetchedData && fetchedData.briefs.length > 0) {
-  //   newData = fetchedData;
-  // } else {
-    console.log('📝 Using sample data (configure sources in scripts/update-data.js)');
-    newData = generateSampleData();
-  // }
+  try {
+    const allBriefs = await fetchAllSources();
+    
+    if (allBriefs.length > 0) {
+      console.log(`📊 Total fetched: ${allBriefs.length} briefs`);
+      newData = buildDashboardData(allBriefs);
+    } else {
+      console.log('⚠️ No data fetched, using fallback');
+      newData = generateFallbackData();
+    }
+  } catch (error) {
+    console.error('❌ Fetch failed:', error.message);
+    newData = generateFallbackData();
+  }
   
   // Read existing data to compare
   let existingData = null;
@@ -164,7 +330,8 @@ async function main() {
   // Write new data
   fs.writeFileSync(DATA_FILE, newDataStr);
   console.log('✅ data.json updated successfully');
-  console.log(`📊 Stats: ${newData.stats.totalBriefs} briefs, ${newData.stats.researchPapers} papers, ${newData.stats.openSourceReleases} OSS releases, ${newData.stats.actionableTools} tools`);
+  console.log(`📊 Stats: ${newData.stats.totalBriefs} briefs, ${newData.stats.researchPapers} papers, ${newData.stats.openSourceReleases} OSS, ${newData.stats.actionableTools} tools`);
+  console.log(`📂 Categories: ${newData.categories.map(c => `${c.label}:${c.count}`).join(', ')}`);
 }
 
 main().catch(error => {
