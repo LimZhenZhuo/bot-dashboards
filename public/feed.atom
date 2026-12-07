@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Live Dashboards - Curated Tech / Research Digest</title>
+  <link href="https://limzhenzhuo.github.io/bot-dashboards/" />
+  <link href="https://limzhenzhuo.github.io/bot-dashboards/feed.atom" rel="self" />
+  <id>https://limzhenzhuo.github.io/bot-dashboards/</id>
+  <updated>2026-12-07T13:54:47.795Z</updated>
+  <subtitle>Auto-updated curated tech and research digest</subtitle>
+  <generator uri="https://github.com/LimZhenZhuo/bot-dashboards">Live Dashboard Bot</generator>
+    <entry>
+      <title>StereoViT: Stereo Vision Transformer for Robust Robot Manipulation</title>
+      <link href="http://arxiv.org/abs/2612.07985v1" />
+      <id>http://arxiv.org/abs/2612.07985v1</id>
+      <published>2026-12-04T18:59:58.000Z</published>
+      <updated>2026-12-04T18:59:58.000Z</updated>
+      <summary type="html">Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, fea</summary>
+      <category term="arxiv" />
+      <category term="research" />
+      <category term="paper" />
+      <category term="featured" />
+    </entry>
+    <entry>
+      <title>Predicting Final Model Behavior with Function Coordinates is Feasible</title>
+      <link href="http://arxiv.org/abs/2612.07984v1" />
+      <id>http://arxiv.org/abs/2612.07984v1</id>
+      <published>2026-12-04T18:59:56.000Z</published>
+      <updated>2026-12-04T18:59:56.000Z</updated>
+      <summary type="html">Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual exampl</summary>
+      <category term="arxiv" />
+      <category term="research" />
+      <category term="paper" />
+    </entry>
+    <entry>
+      <title>ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction</title>
+      <link href="http://arxiv.org/abs/2612.07983v1" />
+      <id>http://arxiv.org/abs/2612.07983v1</id>
+      <published>2026-12-04T18:59:52.000Z</published>
+      <updated>2026-12-04T18:59:52.000Z</updated>
+      <summary type="html">Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimate</summary>
+      <category term="arxiv" />
+      <category term="research" />
+      <category term="paper" />
+    </entry>
+    <entry>
+      <title>openclaw</title>
+      <link href="https://github.com/openclaw/openclaw" />
+      <id>https://github.com/openclaw/openclaw</id>
+      <published>2026-12-07T13:54:39.000Z</published>
+      <updated>2026-12-07T13:54:39.000Z</updated>
+      <summary type="html">The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 </summary>
+      <category term="github" />
+      <category term="popular" />
+      <category term="TypeScript" />
+      <category term="open-source" />
+    </entry>
+    <entry>
+      <title>rea</title>
+      <link href="https://github.com/morluto/rea" />
+      <id>https://github.com/morluto/rea</id>
+      <published>2026-12-07T13:52:32.000Z</published>
+      <updated>2026-12-07T13:52:32.000Z</updated>
+      <summary type="html">Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</summary>
+      <category term="github" />
+      <category term="popular" />
+      <category term="TypeScript" />
+      <category term="open-source" />
+    </entry>
+    <entry>
+      <title>skills</title>
+      <link href="https://github.com/mattpocock/skills" />
+      <id>https://github.com/mattpocock/skills</id>
+      <published>2026-12-07T11:12:22.000Z</published>
+      <updated>2026-12-07T11:12:22.000Z</updated>
+      <summary type="html">Skills for Real Engineers. Straight from my .agents directory.</summary>
+      <category term="github" />
+      <category term="popular" />
+      <category term="Shell" />
+      <category term="open-source" />
+    </entry>
+    <entry>
+      <title>Tesla, SpaceX Call Off Merger Talks</title>
+      <link href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV" />
+      <id>https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV</id>
+      <published>2026-12-07T12:18:03.000Z</published>
+      <updated>2026-12-07T12:18:03.000Z</updated>
+      <summary type="html">Tesla, SpaceX Call Off Merger Talks</summary>
+      <category term="hackernews" />
+      <category term="tech" />
+      <category term="link" />
+    </entry>
+    <entry>
+      <title>The smooth 4D Poincaré conjecture is false</title>
+      <link href="https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/" />
+      <id>https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/</id>
+      <published>2026-12-07T11:53:21.000Z</published>
+      <updated>2026-12-07T11:53:21.000Z</updated>
+      <summary type="html">The smooth 4D Poincaré conjecture is false</summary>
+      <category term="hackernews" />
+      <category term="tech" />
+      <category term="link" />
+    </entry>
+    <entry>
+      <title>RCE Exploit in TeamViewer</title>
+      <link href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" />
+      <id>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</id>
+      <published>2026-12-07T11:35:17.000Z</published>
+      <updated>2026-12-07T11:35:17.000Z</updated>
+      <summary type="html">RCE Exploit in TeamViewer</summary>
+      <category term="hackernews" />
+      <category term="tech" />
+      <category term="link" />
+    </entry>
+    <entry>
+      <title>Congrats to November's MLH x DEV Writing Challenge Winner!</title>
+      <link href="https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e" />
+      <id>https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e</id>
+      <published>2026-12-04T19:19:45.000Z</published>
+      <updated>2026-12-04T19:19:45.000Z</updated>
+      <summary type="html">November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...</summary>
+      <category term="devto" />
+      <category term="devchallenge" />
+      <category term="mlhacks" />
+      <category term="hackathon" />
+      <category term="devchallenge" />
+    </entry>
+    <entry>
+      <title>Her AI Studio's year-end fundraiser is live, and we'd love your help!</title>
+      <link href="https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha" />
+      <id>https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha</id>
+      <published>2026-12-04T17:14:11.000Z</published>
+      <updated>2026-12-04T17:14:11.000Z</updated>
+      <summary type="html">Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...</summary>
+      <category term="devto" />
+      <category term="ai" />
+      <category term="womenintech" />
+      <category term="arduino" />
+      <category term="community" />
+      <category term="ai" />
+    </entry>
+    <entry>
+      <title>Has an AI Agent Ever Deleted Your Data? Tell Us What Happened</title>
+      <link href="https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a" />
+      <id>https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a</id>
+      <published>2026-12-04T14:10:23.000Z</published>
+      <updated>2026-12-04T14:10:23.000Z</updated>
+      <summary type="html">Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...</summary>
+      <category term="devto" />
+      <category term="codenewbie" />
+      <category term="ai" />
+      <category term="beginners" />
+      <category term="database" />
+      <category term="codenewbie" />
+    </entry>
+    <entry>
+      <title>No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</title>
+      <link href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/" />
+      <id>https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</id>
+      <published>2026-12-07T10:46:20.000Z</published>
+      <updated>2026-12-07T10:46:20.000Z</updated>
+      <summary type="html">No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</summary>
+      <category term="hackernews" />
+      <category term="tech" />
+      <category term="link" />
+    </entry>
+    <entry>
+      <title>Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</title>
+      <link href="https://wasmdroid.dev/" />
+      <id>https://wasmdroid.dev/</id>
+      <published>2026-12-07T09:06:27.000Z</published>
+      <updated>2026-12-07T09:06:27.000Z</updated>
+      <summary type="html">Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</summary>
+      <category term="hackernews" />
+      <category term="tech" />
+      <category term="link" />
+    </entry>
+    <entry>
+      <title>Show HN: Low-Poly Version of Helsinki</title>
+      <link href="https://helsinki.catjam.fi/" />
+      <id>https://helsinki.catjam.fi/</id>
+      <published>2026-12-07T09:06:16.000Z</published>
+      <updated>2026-12-07T09:06:16.000Z</updated>
+      <summary type="html">After getting inspired by the breadth of open data available by the city of Helsinki (like &lt;a href="https:&amp;#x2F;&amp;#x2F;www.hel.fi&amp;#x2F;en&amp;#x2F;decision-making&amp;#x2F;information-on-helsinki&amp;#x2F;maps-and-geospatial-data&amp;#x2F;helsinki-3d" rel="nofollow"&gt;https:&amp;#x2F;&amp;#x2F;www.hel.fi&amp;#x2F;en&amp;#x2F;decision</summary>
+      <category term="hackernews" />
+      <category term="tech" />
+      <category term="link" />
+    </entry>
+    <entry>
+      <title>So all software is free as in money now?</title>
+      <link href="https://matduggan.com/so-all-software-is-free-as-in-money-now/" />
+      <id>https://matduggan.com/so-all-software-is-free-as-in-money-now/</id>
+      <published>2026-12-07T08:43:46.000Z</published>
+      <updated>2026-12-07T08:43:46.000Z</updated>
+      <summary type="html">So all software is free as in money now?</summary>
+      <category term="hackernews" />
+      <category term="tech" />
+      <category term="link" />
+    </entry>
+    <entry>
+      <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
+      <link href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html" />
+      <id>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</id>
+      <published>2026-12-07T07:08:03.000Z</published>
+      <updated>2026-12-07T07:08:03.000Z</updated>
+      <summary type="html">What AI math is like: a look into the sub-n-log-n multiplication algorithm</summary>
+      <category term="hackernews" />
+      <category term="tech" />
+      <category term="link" />
+    </entry>
+    <entry>
+      <title>ECC</title>
+      <link href="https://github.com/affaan-m/ECC" />
+      <id>https://github.com/affaan-m/ECC</id>
+      <published>2026-12-07T04:56:18.000Z</published>
+      <updated>2026-12-07T04:56:18.000Z</updated>
+      <summary type="html">The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</summary>
+      <category term="github" />
+      <category term="popular" />
+      <category term="JavaScript" />
+      <category term="open-source" />
+    </entry>
+    <entry>
+      <title>freeCodeCamp</title>
+      <link href="https://github.com/freeCodeCamp/freeCodeCamp" />
+      <id>https://github.com/freeCodeCamp/freeCodeCamp</id>
+      <published>2026-12-07T04:19:57.000Z</published>
+      <updated>2026-12-07T04:19:57.000Z</updated>
+      <summary type="html">freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.</summary>
+      <category term="github" />
+      <category term="popular" />
+      <category term="TypeScript" />
+      <category term="open-source" />
+    </entry>
+    <entry>
+      <title>FreeCAD 26.3 released, moving to three releases a year</title>
+      <link href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3" />
+      <id>https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</id>
+      <published>2026-12-07T03:31:52.000Z</published>
+      <updated>2026-12-07T03:31:52.000Z</updated>
+      <summary type="html">FreeCAD 26.3 released, moving to three releases a year</summary>
+      <category term="hackernews" />
+      <category term="tech" />
+      <category term="link" />
+    </entry>
+</feed>

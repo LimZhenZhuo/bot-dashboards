@@ -97,7 +97,23 @@ async function fetchWithRetry(name, url, options = {}) {
         ...options,
       });
       
+      // Handle rate limit headers
+      const rateLimitRemaining = response.headers.get('x-ratelimit-remaining');
+      const rateLimitReset = response.headers.get('x-ratelimit-reset');
+      const retryAfter = response.headers.get('retry-after');
+      
+      if (rateLimitRemaining !== null) {
+        console.log(`  📊 ${name} rate limit remaining: ${rateLimitRemaining}`);
+      }
+      
       if (!response.ok) {
+        // Handle 429 Too Many Requests
+        if (response.status === 429) {
+          const waitTime = retryAfter ? parseInt(retryAfter) * 1000 : 60000;
+          console.log(`  ⏳ ${name} rate limited, waiting ${waitTime}ms`);
+          await new Promise(r => setTimeout(r, waitTime));
+          if (attempt < maxRetries) continue;
+        }
         // Don't retry 4xx errors (except 429)
         if (response.status >= 400 && response.status < 500 && response.status !== 429) {
           throw new Error(`HTTP ${response.status}: ${response.statusText}`);
@@ -473,6 +489,97 @@ function generateFallbackData() {
   };
 }
 
+// Generate RSS 2.0 feed
+function generateRSSFeed(data) {
+  const siteUrl = 'https://limzhenzhuo.github.io/bot-dashboards/';
+  const feedUrl = `${siteUrl}feed.xml`;
+  const now = new Date();
+  
+  const allItems = [];
+  if (data.featured) allItems.push(data.featured);
+  allItems.push(...data.briefs);
+  
+  const rssItems = allItems.map(item => {
+    const pubDate = new Date(item.publishedAt).toUTCString();
+    const guid = item.sourceUrl;
+    const description = item.summary.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const title = item.title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const link = item.sourceUrl;
+    const categories = item.tags.map(t => `<category>${t}</category>`).join('\n      ');
+    
+    return `    <item>
+      <title>${title}</title>
+      <link>${link}</link>
+      <guid isPermaLink="true">${guid}</guid>
+      <pubDate>${pubDate}</pubDate>
+      <description>${description}</description>
+      ${categories}
+    </item>`;
+  }).join('\n');
+  
+  const lastBuildDate = new Date(data.meta.lastUpdated).toUTCString();
+  
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Live Dashboards - Curated Tech / Research Digest</title>
+    <link>${siteUrl}</link>
+    <description>Auto-updated curated tech and research digest from Hacker News, Dev.to, GitHub, and arXiv</description>
+    <language>en-US</language>
+    <lastBuildDate>${lastBuildDate}</lastBuildDate>
+    <atom:link href="${feedUrl}" rel="self" type="application/rss+xml"/>
+    <generator>Live Dashboard Bot</generator>
+    <ttl>360</ttl>
+${rssItems}
+  </channel>
+</rss>`;
+}
+
+// Generate Atom 1.0 feed
+function generateAtomFeed(data) {
+  const siteUrl = 'https://limzhenzhuo.github.io/bot-dashboards/';
+  const feedUrl = `${siteUrl}feed.atom`;
+  const now = new Date().toISOString();
+  
+  const allItems = [];
+  if (data.featured) allItems.push(data.featured);
+  allItems.push(...data.briefs);
+  
+  const atomEntries = allItems.map(item => {
+    const published = new Date(item.publishedAt).toISOString();
+    const updated = published;
+    const title = item.title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const summary = item.summary.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const link = item.sourceUrl;
+    const id = item.sourceUrl;
+    const categories = item.tags.map(t => `<category term="${t}" />`).join('\n      ');
+    
+    return `    <entry>
+      <title>${title}</title>
+      <link href="${link}" />
+      <id>${id}</id>
+      <published>${published}</published>
+      <updated>${updated}</updated>
+      <summary type="html">${summary}</summary>
+      ${categories}
+    </entry>`;
+  }).join('\n');
+  
+  const updated = new Date(data.meta.lastUpdated).toISOString();
+  
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Live Dashboards - Curated Tech / Research Digest</title>
+  <link href="${siteUrl}" />
+  <link href="${feedUrl}" rel="self" />
+  <id>${siteUrl}</id>
+  <updated>${updated}</updated>
+  <subtitle>Auto-updated curated tech and research digest</subtitle>
+  <generator uri="https://github.com/LimZhenZhuo/bot-dashboards">Live Dashboard Bot</generator>
+${atomEntries}
+</feed>`;
+}
+
 async function main() {
   console.log('🤖 Live Dashboard Bot - Starting data update...');
   
@@ -516,6 +623,24 @@ async function main() {
   console.log('✅ data.json updated successfully');
   console.log(`📊 Stats: ${newData.stats.totalBriefs} briefs, ${newData.stats.researchPapers} papers, ${newData.stats.openSourceReleases} OSS, ${newData.stats.actionableTools} tools`);
   console.log(`📂 Categories: ${newData.categories.map(c => `${c.label}:${c.count}`).join(', ')}`);
+  
+  // Generate RSS feed
+  try {
+    const rssFeed = generateRSSFeed(newData);
+    fs.writeFileSync(path.join(__dirname, '..', 'public', 'feed.xml'), rssFeed);
+    console.log('📡 RSS feed generated: feed.xml');
+  } catch (error) {
+    console.error('❌ RSS generation failed:', error.message);
+  }
+  
+  // Generate Atom feed
+  try {
+    const atomFeed = generateAtomFeed(newData);
+    fs.writeFileSync(path.join(__dirname, '..', 'public', 'feed.atom'), atomFeed);
+    console.log('📡 Atom feed generated: feed.atom');
+  } catch (error) {
+    console.error('❌ Atom generation failed:', error.message);
+  }
 }
 
 main().catch(error => {

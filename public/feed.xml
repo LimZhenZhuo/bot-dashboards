@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Live Dashboards - Curated Tech / Research Digest</title>
+    <link>https://limzhenzhuo.github.io/bot-dashboards/</link>
+    <description>Auto-updated curated tech and research digest from Hacker News, Dev.to, GitHub, and arXiv</description>
+    <language>en-US</language>
+    <lastBuildDate>Mon, 07 Dec 2026 13:54:47 GMT</lastBuildDate>
+    <atom:link href="https://limzhenzhuo.github.io/bot-dashboards/feed.xml" rel="self" type="application/rss+xml"/>
+    <generator>Live Dashboard Bot</generator>
+    <ttl>360</ttl>
+    <item>
+      <title>StereoViT: Stereo Vision Transformer for Robust Robot Manipulation</title>
+      <link>http://arxiv.org/abs/2612.07985v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07985v1</guid>
+      <pubDate>Fri, 04 Dec 2026 18:59:58 GMT</pubDate>
+      <description>Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, fea</description>
+      <category>arxiv</category>
+      <category>research</category>
+      <category>paper</category>
+      <category>featured</category>
+    </item>
+    <item>
+      <title>Predicting Final Model Behavior with Function Coordinates is Feasible</title>
+      <link>http://arxiv.org/abs/2612.07984v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07984v1</guid>
+      <pubDate>Fri, 04 Dec 2026 18:59:56 GMT</pubDate>
+      <description>Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual exampl</description>
+      <category>arxiv</category>
+      <category>research</category>
+      <category>paper</category>
+    </item>
+    <item>
+      <title>ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction</title>
+      <link>http://arxiv.org/abs/2612.07983v1</link>
+      <guid isPermaLink="true">http://arxiv.org/abs/2612.07983v1</guid>
+      <pubDate>Fri, 04 Dec 2026 18:59:52 GMT</pubDate>
+      <description>Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimate</description>
+      <category>arxiv</category>
+      <category>research</category>
+      <category>paper</category>
+    </item>
+    <item>
+      <title>openclaw</title>
+      <link>https://github.com/openclaw/openclaw</link>
+      <guid isPermaLink="true">https://github.com/openclaw/openclaw</guid>
+      <pubDate>Mon, 07 Dec 2026 13:54:39 GMT</pubDate>
+      <description>The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 </description>
+      <category>github</category>
+      <category>popular</category>
+      <category>TypeScript</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>rea</title>
+      <link>https://github.com/morluto/rea</link>
+      <guid isPermaLink="true">https://github.com/morluto/rea</guid>
+      <pubDate>Mon, 07 Dec 2026 13:52:32 GMT</pubDate>
+      <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
+      <category>github</category>
+      <category>popular</category>
+      <category>TypeScript</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
+      <pubDate>Mon, 07 Dec 2026 11:12:22 GMT</pubDate>
+      <description>Skills for Real Engineers. Straight from my .agents directory.</description>
+      <category>github</category>
+      <category>popular</category>
+      <category>Shell</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Tesla, SpaceX Call Off Merger Talks</title>
+      <link>https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV</link>
+      <guid isPermaLink="true">https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV</guid>
+      <pubDate>Mon, 07 Dec 2026 12:18:03 GMT</pubDate>
+      <description>Tesla, SpaceX Call Off Merger Talks</description>
+      <category>hackernews</category>
+      <category>tech</category>
+      <category>link</category>
+    </item>
+    <item>
+      <title>The smooth 4D Poincaré conjecture is false</title>
+      <link>https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/</link>
+      <guid isPermaLink="true">https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:53:21 GMT</pubDate>
+      <description>The smooth 4D Poincaré conjecture is false</description>
+      <category>hackernews</category>
+      <category>tech</category>
+      <category>link</category>
+    </item>
+    <item>
+      <title>RCE Exploit in TeamViewer</title>
+      <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
+      <guid isPermaLink="true">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:35:17 GMT</pubDate>
+      <description>RCE Exploit in TeamViewer</description>
+      <category>hackernews</category>
+      <category>tech</category>
+      <category>link</category>
+    </item>
+    <item>
+      <title>Congrats to November's MLH x DEV Writing Challenge Winner!</title>
+      <link>https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e</link>
+      <guid isPermaLink="true">https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e</guid>
+      <pubDate>Fri, 04 Dec 2026 19:19:45 GMT</pubDate>
+      <description>November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...</description>
+      <category>devto</category>
+      <category>devchallenge</category>
+      <category>mlhacks</category>
+      <category>hackathon</category>
+      <category>devchallenge</category>
+    </item>
+    <item>
+      <title>Her AI Studio's year-end fundraiser is live, and we'd love your help!</title>
+      <link>https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha</link>
+      <guid isPermaLink="true">https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha</guid>
+      <pubDate>Fri, 04 Dec 2026 17:14:11 GMT</pubDate>
+      <description>Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...</description>
+      <category>devto</category>
+      <category>ai</category>
+      <category>womenintech</category>
+      <category>arduino</category>
+      <category>community</category>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Has an AI Agent Ever Deleted Your Data? Tell Us What Happened</title>
+      <link>https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a</link>
+      <guid isPermaLink="true">https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a</guid>
+      <pubDate>Fri, 04 Dec 2026 14:10:23 GMT</pubDate>
+      <description>Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...</description>
+      <category>devto</category>
+      <category>codenewbie</category>
+      <category>ai</category>
+      <category>beginners</category>
+      <category>database</category>
+      <category>codenewbie</category>
+    </item>
+    <item>
+      <title>No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</title>
+      <link>https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</link>
+      <guid isPermaLink="true">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:46:20 GMT</pubDate>
+      <description>No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</description>
+      <category>hackernews</category>
+      <category>tech</category>
+      <category>link</category>
+    </item>
+    <item>
+      <title>Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</title>
+      <link>https://wasmdroid.dev/</link>
+      <guid isPermaLink="true">https://wasmdroid.dev/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:06:27 GMT</pubDate>
+      <description>Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</description>
+      <category>hackernews</category>
+      <category>tech</category>
+      <category>link</category>
+    </item>
+    <item>
+      <title>Show HN: Low-Poly Version of Helsinki</title>
+      <link>https://helsinki.catjam.fi/</link>
+      <guid isPermaLink="true">https://helsinki.catjam.fi/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:06:16 GMT</pubDate>
+      <description>After getting inspired by the breadth of open data available by the city of Helsinki (like &lt;a href="https:&amp;#x2F;&amp;#x2F;www.hel.fi&amp;#x2F;en&amp;#x2F;decision-making&amp;#x2F;information-on-helsinki&amp;#x2F;maps-and-geospatial-data&amp;#x2F;helsinki-3d" rel="nofollow"&gt;https:&amp;#x2F;&amp;#x2F;www.hel.fi&amp;#x2F;en&amp;#x2F;decision</description>
+      <category>hackernews</category>
+      <category>tech</category>
+      <category>link</category>
+    </item>
+    <item>
+      <title>So all software is free as in money now?</title>
+      <link>https://matduggan.com/so-all-software-is-free-as-in-money-now/</link>
+      <guid isPermaLink="true">https://matduggan.com/so-all-software-is-free-as-in-money-now/</guid>
+      <pubDate>Mon, 07 Dec 2026 08:43:46 GMT</pubDate>
+      <description>So all software is free as in money now?</description>
+      <category>hackernews</category>
+      <category>tech</category>
+      <category>link</category>
+    </item>
+    <item>
+      <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
+      <link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
+      <guid isPermaLink="true">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</guid>
+      <pubDate>Mon, 07 Dec 2026 07:08:03 GMT</pubDate>
+      <description>What AI math is like: a look into the sub-n-log-n multiplication algorithm</description>
+      <category>hackernews</category>
+      <category>tech</category>
+      <category>link</category>
+    </item>
+    <item>
+      <title>ECC</title>
+      <link>https://github.com/affaan-m/ECC</link>
+      <guid isPermaLink="true">https://github.com/affaan-m/ECC</guid>
+      <pubDate>Mon, 07 Dec 2026 04:56:18 GMT</pubDate>
+      <description>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</description>
+      <category>github</category>
+      <category>popular</category>
+      <category>JavaScript</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>freeCodeCamp</title>
+      <link>https://github.com/freeCodeCamp/freeCodeCamp</link>
+      <guid isPermaLink="true">https://github.com/freeCodeCamp/freeCodeCamp</guid>
+      <pubDate>Mon, 07 Dec 2026 04:19:57 GMT</pubDate>
+      <description>freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.</description>
+      <category>github</category>
+      <category>popular</category>
+      <category>TypeScript</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>FreeCAD 26.3 released, moving to three releases a year</title>
+      <link>https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</link>
+      <guid isPermaLink="true">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</guid>
+      <pubDate>Mon, 07 Dec 2026 03:31:52 GMT</pubDate>
+      <description>FreeCAD 26.3 released, moving to three releases a year</description>
+      <category>hackernews</category>
+      <category>tech</category>
+      <category>link</category>
+    </item>
+  </channel>
+</rss>
