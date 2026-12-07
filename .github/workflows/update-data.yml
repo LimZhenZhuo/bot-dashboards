@@ -40,7 +40,7 @@ jobs:
       - name: Run data update script
         id: update
         run: |
-          node scripts/update-data.js
+          node scripts/update-data.cjs
           echo "changed=$(git diff --name-only | grep -c '^public/data.json$' || echo 0)" >> $GITHUB_OUTPUT
 
       - name: Commit and push if changed
