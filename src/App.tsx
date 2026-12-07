@@ -1,0 +1,134 @@
+import { useState, useCallback, useRef, useEffect } from 'react';
+import { Header } from './components/Header';
+import { StatsBar } from './components/StatsBar';
+import { FeaturedCard } from './components/FeaturedCard';
+import { SearchFilter } from './components/SearchFilter';
+import { BriefsGrid } from './components/BriefsGrid';
+import { Footer } from './components/Footer';
+import { useDashboardData } from './hooks/useDashboardData';
+import { useTheme } from './hooks/useTheme';
+import { useKeyboardShortcuts } from './hooks/useKeyboardShortcuts';
+import { exportToJson, exportToCsv } from './lib/utils';
+import type { CategoryId } from './types';
+
+function App() {
+  const { theme: _theme } = useTheme();
+  const {
+    data,
+    loading,
+    refresh,
+    filteredBriefs,
+    allTags,
+    isUsingFallback,
+  } = useDashboardData();
+
+  const [activeCategory, setActiveCategory] = useState<CategoryId>('all');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [selectedTags, setSelectedTags] = useState<string[]>([]);
+  const [focusedIndex, setFocusedIndex] = useState(-1);
+  const searchInputRef = useRef<HTMLInputElement>(null);
+
+  // Handle export
+  const handleExportJson = useCallback(() => {
+    exportToJson(data, `dashboard-${new Date().toISOString().split('T')[0]}.json`);
+  }, [data]);
+
+  const handleExportCsv = useCallback(() => {
+    const briefs = filteredBriefs(activeCategory, searchQuery, selectedTags);
+    exportToCsv(briefs.map(b => ({
+      id: b.id,
+      title: b.title,
+      category: b.category,
+      summary: b.summary,
+      tags: b.tags.join('; '),
+      sourceUrl: b.sourceUrl,
+      publishedAt: b.publishedAt,
+    })), `dashboard-${new Date().toISOString().split('T')[0]}.csv`);
+  }, [activeCategory, searchQuery, selectedTags]);
+
+  const handleSyncJson = useCallback(() => {
+    // In a real implementation, this would trigger a GitHub Actions workflow
+    // For now, we'll just refresh
+    refresh();
+  }, [refresh]);
+
+  const handleSchemaView = useCallback(() => {
+    window.open('https://github.com/your-org/your-repo/blob/main/.github/workflows/update-data.yml', '_blank', 'noopener,noreferrer');
+  }, []);
+
+  const handleTagClick = useCallback((tag: string) => {
+    setSelectedTags(prev => prev.includes(tag) 
+      ? prev.filter(t => t !== tag)
+      : [...prev, tag]
+    );
+  }, []);
+
+  const handleClearTags = useCallback(() => {
+    setSelectedTags([]);
+  }, []);
+
+  const briefs = filteredBriefs(activeCategory, searchQuery, selectedTags);
+
+  // Keyboard shortcuts
+  useKeyboardShortcuts({
+    onSearchFocus: () => searchInputRef.current?.focus(),
+    onNextItem: () => setFocusedIndex(prev => Math.min(prev + 1, briefs.length - 1)),
+    onPrevItem: () => setFocusedIndex(prev => Math.max(prev - 1, 0)),
+    onOpenSelected: () => {
+      if (focusedIndex >= 0 && briefs[focusedIndex]) {
+        window.open(briefs[focusedIndex].sourceUrl, '_blank', 'noopener,noreferrer');
+      }
+    },
+    onToggleTheme: () => document.documentElement.classList.toggle('dark'),
+    onExportJson: handleExportJson,
+    onExportCsv: handleExportCsv,
+    onRefresh: refresh,
+  });
+
+  // Reset focused index when filters change
+  useEffect(() => {
+    setFocusedIndex(-1);
+  }, [activeCategory, searchQuery, selectedTags]);
+
+  if (loading && data.briefs.length === 0) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-background">
+        <div className="text-center">
+          <div className="mx-auto mb-4 h-12 w-12 animate-spin rounded-full border-4 border-primary border-t-transparent" />
+          <p className="text-muted-foreground">Loading dashboard...</p>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen flex flex-col bg-background">
+      <Header
+        meta={data.meta}
+        onRefresh={refresh}
+        onExportJson={handleExportJson}
+        onExportCsv={handleExportCsv}
+        onSchemaView={handleSchemaView}
+        onSyncJson={handleSyncJson}
+      />
+      <StatsBar stats={data.stats} />
+      <FeaturedCard featured={data.featured} />
+      <SearchFilter
+        categories={data.categories}
+        activeCategory={activeCategory}
+        onCategoryChange={setActiveCategory}
+        searchQuery={searchQuery}
+        onSearchChange={setSearchQuery}
+        allTags={allTags}
+        selectedTags={selectedTags}
+        onTagToggle={handleTagClick}
+        onClearTags={handleClearTags}
+        resultsCount={briefs.length}
+      />
+      <BriefsGrid briefs={briefs} onTagClick={handleTagClick} />
+      <Footer meta={data.meta} isUsingFallback={isUsingFallback} />
+    </div>
+  );
+}
+
+export default App;
