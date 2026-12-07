@@ -65,6 +65,27 @@
   --color-secondary-foreground: #f8fafc;
 }
 
+/* Category colors for dark mode */
+.dark {
+  --color-category-ai: #38bdf8;
+  --color-category-research: #c084fc;
+  --color-category-oss: #4ade80;
+  --color-category-security: #f87171;
+  --color-category-tech: #fbbf24;
+  --color-category-dev: #34d399;
+  --color-category-benchmarks: #fb923c;
+}
+
+:root {
+  --color-category-ai: #0284c7;
+  --color-category-research: #a855f7;
+  --color-category-oss: #16a34a;
+  --color-category-security: #dc2626;
+  --color-category-tech: #d97706;
+  --color-category-dev: #059669;
+  --color-category-benchmarks: #ea580c;
+}
+
 * {
   border-color: var(--color-border);
 }
@@ -73,6 +94,18 @@ body {
   background-color: var(--color-background);
   color: var(--color-foreground);
   font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @utility text-balance {
@@ -127,3 +160,56 @@ body {
   background-color: color-mix(in srgb, var(--color-primary) 20%, transparent);
   color: var(--color-primary-foreground);
 }
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --color-border: currentColor;
+    --color-ring: currentColor;
+  }
+  .dark {
+    --color-border: currentColor;
+    --color-ring: currentColor;
+  }
+}
+
+/* Skip link for accessibility */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.5rem 1rem;
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  border-radius: var(--radius);
+  z-index: 100;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Screen reader only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Category badge colors */
+.category-ai { background-color: var(--color-category-ai); color: white; }
+.category-research { background-color: var(--color-category-research); color: white; }
+.category-oss { background-color: var(--color-category-oss); color: white; }
+.category-security { background-color: var(--color-category-security); color: white; }
+.category-tech { background-color: var(--color-category-tech); color: white; }
+.category-dev { background-color: var(--color-category-dev); color: white; }
+.category-benchmarks { background-color: var(--color-category-benchmarks); color: white; }

@@ -1,0 +1,46 @@
+{
+  "name": "Live Dashboards - Curated Tech / Research Digest",
+  "short_name": "Live Dashboards",
+  "description": "Auto-updated curated tech and research digest from Hacker News, Dev.to, GitHub, and arXiv",
+  "start_url": "/bot-dashboards/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait-primary",
+  "scope": "/bot-dashboards/",
+  "icons": [
+    {
+      "src": "/bot-dashboards/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["technology", "news", "education"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "All Briefs",
+      "short_name": "All",
+      "description": "View all curated briefs",
+      "url": "/bot-dashboards/",
+      "icons": [{ "src": "/bot-dashboards/favicon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Research Papers",
+      "short_name": "Papers",
+      "description": "View research papers only",
+      "url": "/bot-dashboards/?category=research-papers",
+      "icons": [{ "src": "/bot-dashboards/favicon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Open Source",
+      "short_name": "OSS",
+      "description": "View open source projects",
+      "url": "/bot-dashboards/?category=open-source",
+      "icons": [{ "src": "/bot-dashboards/favicon.svg", "sizes": "192x192" }]
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": []
+}

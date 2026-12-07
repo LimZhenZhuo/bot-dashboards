@@ -2,10 +2,17 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/bot-dashboards/favicon.svg" />
+    <link rel="manifest" href="/bot-dashboards/manifest.json" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Live Dashboards - Curated Tech / Research Digest. Auto-updated by bot with latest AI, research papers, open-source releases, and benchmarks." />
     <meta name="theme-color" content="#0ea5e9" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Live Dashboards" />
+    <link rel="apple-touch-icon" href="/bot-dashboards/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title="Live Dashboards RSS" href="/bot-dashboards/feed.xml" />
+    <link rel="alternate" type="application/atom+xml" title="Live Dashboards Atom" href="/bot-dashboards/feed.atom" />
     <title>Live Dashboards - Curated Tech / Research Digest</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,5 +21,30 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/bot-dashboards/sw.js')
+            .then(registration => {
+              console.log('[PWA] Service Worker registered:', registration.scope);
+              
+              // Check for updates
+              registration.addEventListener('updatefound', () => {
+                const newWorker = registration.installing;
+                newWorker.addEventListener('statechange', () => {
+                  if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                    // New version available
+                    if (confirm('New version available! Reload to update?')) {
+                      window.location.reload();
+                    }
+                  }
+                });
+              });
+            })
+            .catch(error => console.log('[PWA] Service Worker registration failed:', error));
+        });
+      }
+    </script>
   </body>
 </html>

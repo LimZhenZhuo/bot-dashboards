@@ -5,6 +5,7 @@ import { FeaturedCard } from './components/FeaturedCard';
 import { SearchFilter } from './components/SearchFilter';
 import { BriefsGrid } from './components/BriefsGrid';
 import { Footer } from './components/Footer';
+import { PWAInstallPrompt } from './components/PWAInstallPrompt';
 import { useDashboardData } from './hooks/useDashboardData';
 import { useTheme } from './hooks/useTheme';
 import { useKeyboardShortcuts } from './hooks/useKeyboardShortcuts';
@@ -127,6 +128,7 @@ function App() {
       />
       <BriefsGrid briefs={briefs} onTagClick={handleTagClick} />
       <Footer meta={data.meta} isUsingFallback={isUsingFallback} />
+      <PWAInstallPrompt />
     </div>
   );
 }

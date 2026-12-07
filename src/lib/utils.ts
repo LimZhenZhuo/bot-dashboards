@@ -33,11 +33,14 @@ export function formatRelativeTime(dateString: string): string {
 
 export function getCategoryColor(category: string): string {
   const colors: Record<string, string> = {
-    'AI & Models': 'bg-primary/10 text-primary border-primary/20',
-    'Research Papers': 'bg-purple/10 text-purple border-purple/20',
-    'Open-Source & Dev': 'bg-green/10 text-green border-green/20',
-    'Benchmarks & Infra': 'bg-orange/10 text-orange border-orange/20',
-    'Actionable Tools': 'bg-pink/10 text-pink border-pink/20',
+    'AI & Models': 'category-ai',
+    'Research Papers': 'category-research',
+    'Open-Source & Dev': 'category-oss',
+    'Benchmarks & Infra': 'category-benchmarks',
+    'Actionable Tools': 'category-pink',
+    'Security': 'category-security',
+    'Tech News': 'category-tech',
+    'Developer Articles': 'category-dev',
   };
   return colors[category] || 'bg-muted text-muted-foreground border-border';
 }
