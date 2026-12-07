@@ -6,14 +6,17 @@ import { SearchFilter } from './components/SearchFilter';
 import { BriefsGrid } from './components/BriefsGrid';
 import { Footer } from './components/Footer';
 import { PWAInstallPrompt } from './components/PWAInstallPrompt';
+import { KeyboardShortcutsHelp } from './components/KeyboardShortcutsHelp';
 import { useDashboardData } from './hooks/useDashboardData';
 import { useTheme } from './hooks/useTheme';
 import { useKeyboardShortcuts } from './hooks/useKeyboardShortcuts';
+import { useUserPreferences } from './hooks/useUserPreferences';
 import { exportToJson, exportToCsv } from './lib/utils';
 import type { CategoryId } from './types';
 
 function App() {
   const { theme: _theme } = useTheme();
+  const { preferences, updatePreferences } = useUserPreferences();
   const {
     data,
     loading,
@@ -23,11 +26,21 @@ function App() {
     isUsingFallback,
   } = useDashboardData();
 
-  const [activeCategory, setActiveCategory] = useState<CategoryId>('all');
-  const [searchQuery, setSearchQuery] = useState('');
+  const [activeCategory, setActiveCategory] = useState<CategoryId>((preferences.lastCategory as CategoryId) || 'all');
+  const [searchQuery, setSearchQuery] = useState(preferences.lastSearchQuery || '');
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [focusedIndex, setFocusedIndex] = useState(-1);
+  const [showShortcuts, setShowShortcuts] = useState(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
+
+  // Sync preferences with state
+  useEffect(() => {
+    updatePreferences({ lastCategory: activeCategory });
+  }, [activeCategory, updatePreferences]);
+
+  useEffect(() => {
+    updatePreferences({ lastSearchQuery: searchQuery });
+  }, [searchQuery, updatePreferences]);
 
   // Handle export
   const handleExportJson = useCallback(() => {
@@ -48,8 +61,6 @@ function App() {
   }, [activeCategory, searchQuery, selectedTags]);
 
   const handleSyncJson = useCallback(() => {
-    // In a real implementation, this would trigger a GitHub Actions workflow
-    // For now, we'll just refresh
     refresh();
   }, [refresh]);
 
@@ -84,6 +95,7 @@ function App() {
     onExportJson: handleExportJson,
     onExportCsv: handleExportCsv,
     onRefresh: refresh,
+    onShowHelp: () => setShowShortcuts(true),
   });
 
   // Reset focused index when filters change
@@ -129,6 +141,7 @@ function App() {
       <BriefsGrid briefs={briefs} onTagClick={handleTagClick} />
       <Footer meta={data.meta} isUsingFallback={isUsingFallback} />
       <PWAInstallPrompt />
+      <KeyboardShortcutsHelp isOpen={showShortcuts} onClose={() => setShowShortcuts(false)} />
     </div>
   );
 }

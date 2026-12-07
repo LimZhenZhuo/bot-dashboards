@@ -9,6 +9,7 @@ interface ShortcutHandlers {
   onExportJson?: () => void;
   onExportCsv?: () => void;
   onRefresh?: () => void;
+  onShowHelp?: () => void;
 }
 
 export function useKeyboardShortcuts(handlers: ShortcutHandlers) {
@@ -77,8 +78,7 @@ export function useKeyboardShortcuts(handlers: ShortcutHandlers) {
       case '?':
         if (event.shiftKey) {
           event.preventDefault();
-          // Could show help modal
-          console.log('Show keyboard shortcuts help');
+          handlers.onShowHelp?.();
         }
         break;
     }

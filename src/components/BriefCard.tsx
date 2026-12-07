@@ -1,4 +1,4 @@
-import { ExternalLink, Tag, Clock, BookOpen, GitBranch, Wrench, TrendingUp, Zap, FileText } from 'lucide-react';
+import { ExternalLink, Tag, Clock, BookOpen, GitBranch, Wrench, TrendingUp, Zap, FileText, Share2, Copy, Clock as ClockIcon } from 'lucide-react';
 import { cn, formatRelativeTime, getCategoryColor } from '../lib/utils';
 import type { Brief } from '../types';
 
@@ -16,8 +16,35 @@ const categoryIcons: Record<string, React.ComponentType<{ className?: string }>>
   'Actionable Tools': Wrench,
 };
 
+function calculateReadingTime(text: string): number {
+  const wordsPerMinute = 200;
+  const words = text.split(/\s+/).length;
+  return Math.ceil(words / wordsPerMinute);
+}
+
+function copyToClipboard(text: string) {
+  navigator.clipboard.writeText(text).catch(() => {
+    // Fallback for older browsers
+    const textArea = document.createElement('textarea');
+    textArea.value = text;
+    document.body.appendChild(textArea);
+    textArea.select();
+    document.execCommand('copy');
+    document.body.removeChild(textArea);
+  });
+}
+
+function shareArticle(title: string, url: string) {
+  if (navigator.share) {
+    navigator.share({ title, url }).catch(() => {});
+  } else {
+    copyToClipboard(url);
+  }
+}
+
 export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
   const CategoryIcon = categoryIcons[brief.category] || FileText;
+  const readingTime = calculateReadingTime(brief.summary + ' ' + brief.title);
 
   return (
     <article
@@ -50,6 +77,11 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
               <Clock className="h-3 w-3 inline-block align-middle mr-1" />
               {formatRelativeTime(brief.publishedAt)}
             </time>
+            {/* Reading Time */}
+            <span className="flex items-center gap-1 text-xs text-muted-foreground">
+              <ClockIcon className="h-3 w-3" />
+              {readingTime} min read
+            </span>
           </div>
 
           {/* Title */}
@@ -86,17 +118,41 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
             )}
           </div>
 
-          {/* Source Link */}
-          <a
-            href={brief.sourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={(e) => e.stopPropagation()}
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline"
-          >
-            Read more
-            <ExternalLink className="h-3.5 w-3.5" />
-          </a>
+          {/* Actions: Read more, Share, Copy Link */}
+          <div className="flex items-center gap-2">
+            <a
+              href={brief.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline"
+            >
+              Read more
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+            
+            <button
+              onClick={(e) => {
+                e.stopPropagation();
+                shareArticle(brief.title, brief.sourceUrl);
+              }}
+              className="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent transition-colors"
+              aria-label="Share article"
+            >
+              <Share2 className="h-4 w-4" />
+            </button>
+            
+            <button
+              onClick={(e) => {
+                e.stopPropagation();
+                copyToClipboard(brief.sourceUrl);
+              }}
+              className="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent transition-colors"
+              aria-label="Copy link"
+            >
+              <Copy className="h-4 w-4" />
+            </button>
+          </div>
         </div>
       </div>
     </article>
