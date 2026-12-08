@@ -1,5 +1,6 @@
 import { ExternalLink, Tag, Clock, ArrowUpRight } from 'lucide-react';
 import { cn, formatRelativeTime, getCategoryColor } from '../lib/utils';
+import { TrendingBadge } from './TrendingBadge';
 import type { FeaturedBrief } from '../types';
 
 interface FeaturedCardProps {
@@ -18,6 +19,7 @@ export function FeaturedCard({ featured }: FeaturedCardProps) {
               <span className={cn('inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium', getCategoryColor(featured.category))}>
                 {featured.category}
               </span>
+                          <TrendingBadge isTrending={featured.isTrending} trendingScore={featured.trendingScore} size="md" />
               <time className="text-xs text-muted-foreground" dateTime={featured.publishedAt}>
                 <Clock className="h-3 w-3 inline-block align-middle mr-1" />
                 {formatRelativeTime(featured.publishedAt)}

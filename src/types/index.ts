@@ -6,6 +6,8 @@ export interface Brief {
   tags: string[];
   sourceUrl: string;
   publishedAt: string;
+  isTrending?: boolean;
+  trendingScore?: number;
 }
 
 export interface FeaturedBrief extends Brief {

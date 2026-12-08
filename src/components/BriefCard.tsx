@@ -1,6 +1,7 @@
 import { ExternalLink, Tag, Clock, BookOpen, GitBranch, Wrench, TrendingUp, Zap, FileText, Share2, Copy, Clock as ClockIcon } from 'lucide-react';
 import { cn, formatRelativeTime, getCategoryColor } from '../lib/utils';
 import { BookmarkButton } from './BookmarkButton';
+import { TrendingBadge } from './TrendingBadge';
 import type { Brief } from '../types';
 
 interface BriefCardProps {
@@ -74,6 +75,7 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
             <span className={cn('inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium', getCategoryColor(brief.category))}>
               {brief.category}
             </span>
+                      <TrendingBadge isTrending={brief.isTrending} trendingScore={brief.trendingScore} size="sm" />
             <time className="text-xs text-muted-foreground" dateTime={brief.publishedAt}>
               <Clock className="h-3 w-3 inline-block align-middle mr-1" />
               {formatRelativeTime(brief.publishedAt)}

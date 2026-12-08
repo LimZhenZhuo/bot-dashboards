@@ -180,6 +180,9 @@ function transformHackerNews(stories) {
     tags: ['hackernews', 'tech', ...(story.url ? ['link'] : ['discussion'])],
     sourceUrl: story.url || `https://news.ycombinator.com/item?id=${story.id}`,
     publishedAt: new Date(story.time * 1000).toISOString(),
+    // Trending signals
+    hnScore: story.score || 0,
+    hnComments: story.descendants || 0,
   })).filter(s => s.title && s.sourceUrl);
 }
 
@@ -318,6 +321,40 @@ function deduplicateBriefs(briefs) {
   return unique;
 }
 
+// Calculate trending score based on engagement signals
+function calculateTrendingScore(brief) {
+  const now = Date.now();
+  const published = new Date(brief.publishedAt).getTime();
+  const ageHours = (now - published) / (1000 * 60 * 60);
+  
+  // Base score from engagement signals
+  let score = 0;
+  
+  // Hacker News signals
+  if (brief.hnScore) {
+    score += brief.hnScore * 2; // Score is strong signal
+  }
+  if (brief.hnComments) {
+    score += brief.hnComments * 1.5; // Comments indicate discussion
+  }
+  
+  // GitHub stars (if available)
+  if (brief.ghStars) {
+    score += Math.log10(brief.ghStars + 1) * 10;
+  }
+  
+  // Dev.to reactions (if available)
+  if (brief.devtoReactions) {
+    score += brief.devtoReactions * 0.5;
+  }
+  
+  // Time decay - newer content gets boost
+  const timeDecay = Math.max(0, 1 - ageHours / 48); // Decay over 48 hours
+  score *= (0.5 + timeDecay * 0.5);
+  
+  return Math.round(score);
+}
+
 // Enhanced categorization with source-aware logic
 function categorizeBrief(brief) {
   const title = brief.title.toLowerCase();
@@ -368,10 +405,11 @@ function buildDashboardData(briefs) {
   // Deduplicate first
   const uniqueBriefs = deduplicateBriefs(briefs);
   
-  // Categorize all briefs
+  // Categorize all briefs and calculate trending scores
   const categorized = uniqueBriefs.map(b => ({
     ...b,
     category: categorizeBrief(b),
+      trendingScore: calculateTrendingScore(b),
   }));
   
   // Sort by date (newest first)
@@ -413,9 +451,19 @@ function buildDashboardData(briefs) {
   
   const topBriefs = selected.slice(0, 20);
   
+    // Mark trending articles (top 20% by trending score)
+    const trendingThreshold = topBriefs.length > 0 
+      ? topBriefs.sort((a, b) => b.trendingScore - a.trendingScore)[Math.floor(topBriefs.length * 0.2)].trendingScore
+      : 0;
+  
+    const briefsWithTrending = topBriefs.map(b => ({
+      ...b,
+      isTrending: b.trendingScore >= trendingThreshold && b.trendingScore > 10,
+    }));
+  
   // Featured = first brief
-  const featured = topBriefs[0] || null;
-  const remainingBriefs = topBriefs.slice(1);
+    const featured = briefsWithTrending[0] || null;
+    const remainingBriefs = briefsWithTrending.slice(1);
   
   // Stats
   const categories = [...new Set(topBriefs.map(b => b.category))];
@@ -535,6 +583,40 @@ ${rssItems}
 </rss>`;
 }
 
+// Generate sitemap.xml
+function generateSitemap(data) {
+  const siteUrl = 'https://limzhenzhuo.github.io/bot-dashboards/';
+  const now = new Date().toISOString().split('T')[0];
+  
+  const allItems = [];
+  if (data.featured) allItems.push(data.featured);
+  allItems.push(...data.briefs);
+  
+  const urls = allItems.map(item => {
+    const lastmod = new Date(item.publishedAt).toISOString().split('T')[0];
+    return `  <url>
+    <loc>${item.sourceUrl}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>`;
+  }).join('\n');
+  
+  // Add main page
+  const mainPage = `  <url>
+    <loc>${siteUrl}</loc>
+    <lastmod>${now}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>`;
+  
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${mainPage}
+${urls}
+</urlset>`;
+}
+
 // Generate Atom 1.0 feed
 function generateAtomFeed(data) {
   const siteUrl = 'https://limzhenzhuo.github.io/bot-dashboards/';
@@ -641,6 +723,15 @@ async function main() {
   } catch (error) {
     console.error('❌ Atom generation failed:', error.message);
   }
+  
+    // Generate sitemap
+    try {
+      const sitemap = generateSitemap(newData);
+      fs.writeFileSync(path.join(__dirname, '..', 'public', 'sitemap.xml'), sitemap);
+      console.log('🗺️ Sitemap generated: sitemap.xml');
+    } catch (error) {
+      console.error('❌ Sitemap generation failed:', error.message);
+    }
 }
 
 main().catch(error => {
