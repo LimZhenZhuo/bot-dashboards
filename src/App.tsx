@@ -8,6 +8,7 @@ import { Footer } from './components/Footer';
 import { PWAInstallPrompt } from './components/PWAInstallPrompt';
 import { KeyboardShortcutsHelp } from './components/KeyboardShortcutsHelp';
 import { BookmarksView } from './components/BookmarksView';
+import { SEO } from './components/SEO';
 import { useDashboardData } from './hooks/useDashboardData';
 import { useTheme } from './hooks/useTheme';
 import { useKeyboardShortcuts } from './hooks/useKeyboardShortcuts';
@@ -118,6 +119,11 @@ function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
+      <SEO
+        title="Live Dashboards - Curated Tech / Research Digest"
+        description="Auto-updated curated tech and research digest with latest AI, research papers, open-source releases, and benchmarks."
+        url="https://limzhenzhuo.github.io/bot-dashboards/"
+      />
       <Header
         meta={data.meta}
         onRefresh={refresh}
