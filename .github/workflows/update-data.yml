@@ -54,12 +54,16 @@ jobs:
           git commit -m "chore: update data.json [bot] $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
           git push
 
-      - name: Upload updated data.json
+      - name: Upload updated data.json and generated files
         if: steps.update.outputs.changed == '1' || github.event.inputs.force == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: updated-data
-          path: public/data.json
+          path: |
+            public/data.json
+            public/feed.xml
+            public/feed.atom
+            public/sitemap.xml
 
   deploy:
     name: Deploy to GitHub Pages
@@ -72,7 +76,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Download updated data.json
+      - name: Download updated data.json and generated files
         uses: actions/download-artifact@v4
         with:
           name: updated-data
