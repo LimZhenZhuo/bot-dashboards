@@ -7,6 +7,7 @@ import { BriefsGrid } from './components/BriefsGrid';
 import { Footer } from './components/Footer';
 import { PWAInstallPrompt } from './components/PWAInstallPrompt';
 import { KeyboardShortcutsHelp } from './components/KeyboardShortcutsHelp';
+import { BookmarksView } from './components/BookmarksView';
 import { useDashboardData } from './hooks/useDashboardData';
 import { useTheme } from './hooks/useTheme';
 import { useKeyboardShortcuts } from './hooks/useKeyboardShortcuts';
@@ -31,6 +32,7 @@ function App() {
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [focusedIndex, setFocusedIndex] = useState(-1);
   const [showShortcuts, setShowShortcuts] = useState(false);
+  const [showBookmarks, setShowBookmarks] = useState(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
   // Sync preferences with state
@@ -123,6 +125,8 @@ function App() {
         onExportCsv={handleExportCsv}
         onSchemaView={handleSchemaView}
         onSyncJson={handleSyncJson}
+        onToggleBookmarks={() => setShowBookmarks(!showBookmarks)}
+        showBookmarks={showBookmarks}
       />
       <StatsBar stats={data.stats} />
       <FeaturedCard featured={data.featured} />
@@ -138,8 +142,14 @@ function App() {
         onClearTags={handleClearTags}
         resultsCount={briefs.length}
       />
-      <BriefsGrid briefs={briefs} onTagClick={handleTagClick} />
-      <Footer meta={data.meta} isUsingFallback={isUsingFallback} />
+      {showBookmarks ? (
+        <BookmarksView />
+      ) : (
+        <>
+          <BriefsGrid briefs={briefs} onTagClick={handleTagClick} />
+          <Footer meta={data.meta} isUsingFallback={isUsingFallback} />
+        </>
+      )}
       <PWAInstallPrompt />
       <KeyboardShortcutsHelp isOpen={showShortcuts} onClose={() => setShowShortcuts(false)} />
     </div>

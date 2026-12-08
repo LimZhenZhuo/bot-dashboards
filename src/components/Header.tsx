@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { Bot, RefreshCw, GitBranch, ExternalLink, Download, Sun, Moon } from 'lucide-react';
+import { Bot, RefreshCw, GitBranch, ExternalLink, Download, Sun, Moon, Bookmark } from 'lucide-react';
 import { useTheme } from '../hooks/useTheme';
+import { cn } from '../lib/utils';
 import type { Meta } from '../types';
 
 interface HeaderProps {
@@ -10,9 +11,11 @@ interface HeaderProps {
   onExportCsv: () => void;
   onSchemaView: () => void;
   onSyncJson: () => void;
+  onToggleBookmarks: () => void;
+  showBookmarks: boolean;
 }
 
-export function Header({ meta, onRefresh, onExportJson, onExportCsv, onSchemaView, onSyncJson }: HeaderProps) {
+export function Header({ meta, onRefresh, onExportJson, onExportCsv, onSchemaView, onSyncJson, onToggleBookmarks, showBookmarks }: HeaderProps) {
   const { theme, toggleTheme } = useTheme();
   const [showMenu, setShowMenu] = useState(false);
 
@@ -99,6 +102,17 @@ export function Header({ meta, onRefresh, onExportJson, onExportCsv, onSchemaVie
                 </>
               )}
             </div>
+            <button
+              onClick={onToggleBookmarks}
+              className={cn(
+                'flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-background text-foreground hover:bg-accent transition-colors',
+                showBookmarks && 'bg-primary/10 text-primary'
+              )}
+              aria-label={showBookmarks ? 'Hide bookmarks' : 'Show bookmarks'}
+              title="Bookmarks (B)"
+            >
+              <Bookmark className={cn('h-5 w-5', showBookmarks && 'fill-current')} />
+            </button>
             <button
               onClick={toggleTheme}
               className="flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-background text-foreground hover:bg-accent transition-colors"

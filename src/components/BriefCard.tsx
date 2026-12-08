@@ -1,5 +1,6 @@
 import { ExternalLink, Tag, Clock, BookOpen, GitBranch, Wrench, TrendingUp, Zap, FileText, Share2, Copy, Clock as ClockIcon } from 'lucide-react';
 import { cn, formatRelativeTime, getCategoryColor } from '../lib/utils';
+import { BookmarkButton } from './BookmarkButton';
 import type { Brief } from '../types';
 
 interface BriefCardProps {
@@ -118,7 +119,7 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
             )}
           </div>
 
-          {/* Actions: Read more, Share, Copy Link */}
+          {/* Actions: Read more, Share, Copy Link, Bookmark */}
           <div className="flex items-center gap-2">
             <a
               href={brief.sourceUrl}
@@ -152,6 +153,8 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
             >
               <Copy className="h-4 w-4" />
             </button>
+            
+            <BookmarkButton brief={brief} size="md" />
           </div>
         </div>
       </div>
