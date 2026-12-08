@@ -1,9 +1,30 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
+import { copyFileSync, existsSync } from 'fs'
+import { resolve } from 'path'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [
+    react(),
+    {
+      name: 'copy-public-files',
+      closeBundle() {
+        const publicDir = resolve(__dirname, 'public')
+        const distDir = resolve(__dirname, 'dist')
+        const filesToCopy = ['feed.xml', 'feed.atom', 'sitemap.xml', '404.html', 'favicon.svg']
+        
+        for (const file of filesToCopy) {
+          const src = resolve(publicDir, file)
+          const dest = resolve(distDir, file)
+          if (existsSync(src)) {
+            copyFileSync(src, dest)
+            console.log(`Copied ${file} to dist/`)
+          }
+        }
+      }
+    }
+  ],
   base: '/bot-dashboards/',
   build: {
     outDir: 'dist',
