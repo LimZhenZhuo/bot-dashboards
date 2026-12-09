@@ -1,214 +1,197 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-08T17:49:45.577Z",
+    "lastUpdated": "2026-12-09T03:23:36.464Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 6,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50807594",
-    "title": "Security Update Regarding HashiCorp CI Systems",
+    "id": "hn-50810966",
+    "title": "Nano Banana 3",
     "category": "Tech News",
-    "summary": "Security Update Regarding HashiCorp CI Systems",
+    "summary": "Nano Banana 3",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-    "publishedAt": "2026-12-08T12:57:15.000Z",
-    "hnScore": 644,
-    "hnComments": 250,
-    "trendingScore": 1579,
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "publishedAt": "2026-12-08T17:03:55.000Z",
+    "hnScore": 892,
+    "hnComments": 447,
+    "trendingScore": 2190,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50809071",
-      "title": "Donald Knuth, Near the End",
+      "id": "hn-50814491",
+      "title": "After the Lead Detonation in Iowa",
       "category": "Tech News",
-      "summary": "Donald Knuth, Near the End",
+      "summary": "After the Lead Detonation in Iowa",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "publishedAt": "2026-12-08T14:48:53.000Z",
-      "hnScore": 283,
-      "hnComments": 204,
-      "trendingScore": 845,
+      "sourceUrl": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "publishedAt": "2026-12-08T20:58:32.000Z",
+      "hnScore": 301,
+      "hnComments": 202,
+      "trendingScore": 844,
       "isTrending": true
     },
     {
-      "id": "hn-50810966",
-      "title": "Nano Banana 3",
+      "id": "hn-50810899",
+      "title": "State of AI, 2026",
       "category": "Tech News",
-      "summary": "Nano Banana 3",
+      "summary": "State of AI, 2026",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "publishedAt": "2026-12-08T17:03:55.000Z",
-      "hnScore": 165,
-      "hnComments": 70,
-      "trendingScore": 432,
+      "sourceUrl": "https://openrouter.ai/state-of-ai/2026",
+      "publishedAt": "2026-12-08T17:00:16.000Z",
+      "hnScore": 339,
+      "hnComments": 123,
+      "trendingScore": 769,
       "isTrending": true
     },
     {
-      "id": "hn-50808749",
-      "title": "Ask HN: I'm Burned Out",
+      "id": "hn-50813095",
+      "title": "Vega",
       "category": "Tech News",
-      "summary": "I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don&#x27;t think I&#x27;ve been this burnt out in my entire c",
+      "summary": "Vega",
       "tags": [
         "hackernews",
         "tech",
-        "discussion"
+        "link"
       ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50808749",
-      "publishedAt": "2026-12-08T14:25:02.000Z",
-      "hnScore": 145,
-      "hnComments": 69,
-      "trendingScore": 380,
+      "sourceUrl": "https://www.nianticspatial.com/blog/vega",
+      "publishedAt": "2026-12-08T19:19:10.000Z",
+      "hnScore": 314,
+      "hnComments": 82,
+      "trendingScore": 688,
       "isTrending": true
     },
     {
-      "id": "hn-50809372",
-      "title": "Updates to R2 Pricing in 2027",
+      "id": "hn-50813672",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "category": "Tech News",
-      "summary": "Updates to R2 Pricing in 2027",
+      "summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "publishedAt": "2026-12-08T15:11:58.000Z",
-      "hnScore": 120,
-      "hnComments": 61,
-      "trendingScore": 322,
+      "sourceUrl": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "publishedAt": "2026-12-08T19:57:30.000Z",
+      "hnScore": 242,
+      "hnComments": 83,
+      "trendingScore": 561,
       "isTrending": true
     },
     {
-      "id": "hn-50809429",
-      "title": "Australia Post hacked, data of 5M customers accessed",
+      "id": "hn-50810573",
+      "title": "Life has seven secrets but I can only remember one at a time",
       "category": "Tech News",
-      "summary": "Australia Post hacked, data of 5M customers accessed",
+      "summary": "Life has seven secrets but I can only remember one at a time",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-      "publishedAt": "2026-12-08T15:15:31.000Z",
-      "hnScore": 100,
-      "hnComments": 40,
-      "trendingScore": 253,
+      "sourceUrl": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "publishedAt": "2026-12-08T16:36:12.000Z",
+      "hnScore": 215,
+      "hnComments": 83,
+      "trendingScore": 492,
       "isTrending": false
     },
     {
-      "id": "hn-50807506",
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "id": "hn-50816784",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
       "category": "Tech News",
-      "summary": "Setup: <a href=\"https:&#x2F;&#x2F;x.com&#x2F;DanyBittel&#x2F;status&#x2F;2097631968401777102\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DanyBittel&#x2F;status&#x2F;2097631968401777102</a><p>Morpho Achilles: <a href=\"https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f51d32be\" rel=\"nofollow\">https:&#x2F",
+      "summary": "<a href=\"https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;2026&#x2F;GameStop-Discloses-Third-Quarter-2026-Results&#x2F;default.aspx\" rel=\"nofollow\">https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;202...</a>",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://superspl.at/scene/5a0f9818",
-      "publishedAt": "2026-12-08T12:47:49.000Z",
-      "hnScore": 114,
-      "hnComments": 19,
-      "trendingScore": 243,
+      "sourceUrl": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "publishedAt": "2026-12-09T00:32:14.000Z",
+      "hnScore": 149,
+      "hnComments": 80,
+      "trendingScore": 406,
       "isTrending": false
     },
     {
-      "id": "hn-50810882",
-      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "id": "hn-50814250",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
       "category": "Tech News",
-      "summary": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "summary": "Cloudflare CLI (cf) 1.0 is now generally available",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "publishedAt": "2026-12-08T16:59:41.000Z",
-      "hnScore": 68,
-      "hnComments": 24,
-      "trendingScore": 171,
+      "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "publishedAt": "2026-12-08T20:39:37.000Z",
+      "hnScore": 94,
+      "hnComments": 31,
+      "trendingScore": 218,
       "isTrending": false
     },
     {
-      "id": "hn-50810109",
-      "title": "Plasma physics progress towards fusion energy",
-      "category": "Tech News",
-      "summary": "Plasma physics progress towards fusion energy",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-      "publishedAt": "2026-12-08T16:04:57.000Z",
-      "hnScore": 27,
-      "hnComments": 15,
-      "trendingScore": 75,
-      "isTrending": false
-    },
-    {
-      "id": "arxiv-2612.11716v1",
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "id": "arxiv-2612.12374v1",
+      "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
       "category": "Research Papers",
-      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a",
+      "summary": "Large language models (LLMs) have made substantial progress in general code generation, yet their code-generation capabilities in scientific domains, particularly on real-world geospatial tasks, remain insufficiently evaluated. To address this gap, we introduce GeoCodeBench, a real-world benchmark f",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.11716v1",
-      "publishedAt": "2026-12-07T18:59:56Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.12374v1",
+      "publishedAt": "2026-12-08T03:10:07Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.11717v1",
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "id": "arxiv-2612.12373v1",
+      "title": "Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models",
       "category": "Research Papers",
-      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input",
+      "summary": "Current research on uncertainty quantification (UQ) for large language models (LLMs) suffers from a pervasive evaluation fallacy: equating error-detection accuracy directly with practical utility in downstream systems. In fact, UQ is merely a trigger for subsequent action, not an end in itself; the ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.11717v1",
-      "publishedAt": "2026-12-07T18:59:56Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.12373v1",
+      "publishedAt": "2026-12-08T03:06:17Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.11715v1",
-      "title": "LoopViM: Looped Visual Memory Transformer",
+      "id": "arxiv-2612.12367v1",
+      "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
       "category": "Research Papers",
-      "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaini",
+      "summary": "We present MaxSail, an agentic search system for sustained, evidence-grounded open-web research. MaxSail combines capability-oriented mid-training with post-training on challenging, verifiable tasks built through answer-first knowledge-graph construction and question auditing. Supervised fine-tuning",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.11715v1",
-      "publishedAt": "2026-12-07T18:59:47Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.12367v1",
+      "publishedAt": "2026-12-08T02:57:45Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -224,7 +207,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-08T17:49:08Z",
+      "publishedAt": "2026-12-09T03:22:58Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -240,22 +223,41 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-08T17:48:15Z",
+      "publishedAt": "2026-12-09T03:21:53Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-36633370",
-      "title": "awesome-selfhosted",
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
       "category": "Open-Source & Dev",
-      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "tags": [
         "github",
         "popular",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-08T17:40:18Z",
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-09T02:42:13Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5215584",
+      "title": "Nano Banana is back, with everything you asked for and even more!",
+      "category": "Developer Articles",
+      "summary": "Every time I talk about Nano Banana on stage or scroll through your comments, I hear the same...",
+      "tags": [
+        "devto",
+        "gemini",
+        "nanobanana",
+        "ai",
+        "tutorial",
+        "gemini"
+      ],
+      "sourceUrl": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l",
+      "publishedAt": "2026-12-08T17:47:57Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -294,51 +296,49 @@
       "isTrending": false
     },
     {
-      "id": "devto-5206946",
-      "title": "Meme Monday",
-      "category": "Developer Articles",
-      "summary": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
-      "tags": [
-        "devto",
-        "discuss",
-        "watercooler",
-        "jokes",
-        "discuss"
-      ],
-      "sourceUrl": "https://dev.to/ben/meme-monday-29ng",
-      "publishedAt": "2026-12-07T15:12:48Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
+      "id": "gh-1073224795",
+      "title": "superpowers",
       "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "summary": "An agentic skills framework & software development methodology that works.",
       "tags": [
         "github",
         "popular",
-        "TypeScript",
+        "Shell",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-08T16:35:41Z",
+      "sourceUrl": "https://github.com/obra/superpowers",
+      "publishedAt": "2026-12-08T22:02:13Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-13491895",
-      "title": "free-programming-books",
+      "id": "gh-21289110",
+      "title": "awesome-python",
       "category": "Open-Source & Dev",
-      "summary": ":books: Freely available programming books",
+      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "tags": [
         "github",
         "popular",
         "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
-      "publishedAt": "2026-12-08T15:37:09Z",
+      "sourceUrl": "https://github.com/vinta/awesome-python",
+      "publishedAt": "2026-12-08T20:09:01Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-36633370",
+      "title": "awesome-selfhosted",
+      "category": "Open-Source & Dev",
+      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "tags": [
+        "github",
+        "popular",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "publishedAt": "2026-12-08T17:40:18Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -357,12 +357,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 6
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 8
     },
     {
       "id": "developer-articles",
