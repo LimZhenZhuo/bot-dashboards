@@ -1,197 +1,214 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-09T03:23:36.464Z",
+    "lastUpdated": "2026-12-09T20:10:11.012Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 6,
+    "openSourceReleases": 4,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50810966",
-    "title": "Nano Banana 3",
+    "id": "hn-50823377",
+    "title": "Theta – A foundation model trained on neural network weights directly",
     "category": "Tech News",
-    "summary": "Nano Banana 3",
+    "summary": "Theta – A foundation model trained on neural network weights directly",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "publishedAt": "2026-12-08T17:03:55.000Z",
-    "hnScore": 892,
-    "hnComments": 447,
-    "trendingScore": 2190,
+    "sourceUrl": "https://weightspacelabs.ai/theta/",
+    "publishedAt": "2026-12-09T14:59:58.000Z",
+    "hnScore": 377,
+    "hnComments": 137,
+    "trendingScore": 908,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50814491",
-      "title": "After the Lead Detonation in Iowa",
+      "id": "hn-50826306",
+      "title": "The internet needs new locks. Don't let NSA pick them",
       "category": "Tech News",
-      "summary": "After the Lead Detonation in Iowa",
+      "summary": "The internet needs new locks. Don't let NSA pick them",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "publishedAt": "2026-12-08T20:58:32.000Z",
-      "hnScore": 301,
-      "hnComments": 202,
-      "trendingScore": 844,
+      "sourceUrl": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "publishedAt": "2026-12-09T18:16:47.000Z",
+      "hnScore": 228,
+      "hnComments": 56,
+      "trendingScore": 529,
       "isTrending": true
     },
     {
-      "id": "hn-50810899",
-      "title": "State of AI, 2026",
+      "id": "hn-50825328",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
       "category": "Tech News",
-      "summary": "State of AI, 2026",
+      "summary": "Anthropic tries to block Claude from being used to crack security systems",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://openrouter.ai/state-of-ai/2026",
-      "publishedAt": "2026-12-08T17:00:16.000Z",
-      "hnScore": 339,
-      "hnComments": 123,
-      "trendingScore": 769,
+      "sourceUrl": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "publishedAt": "2026-12-09T17:06:21.000Z",
+      "hnScore": 154,
+      "hnComments": 145,
+      "trendingScore": 509,
       "isTrending": true
     },
     {
-      "id": "hn-50813095",
-      "title": "Vega",
+      "id": "hn-50825254",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
       "category": "Tech News",
-      "summary": "Vega",
+      "summary": "HashiCorp has identified unauthorized access to HCP Terraform",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.nianticspatial.com/blog/vega",
-      "publishedAt": "2026-12-08T19:19:10.000Z",
-      "hnScore": 314,
-      "hnComments": 82,
-      "trendingScore": 688,
+      "sourceUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "publishedAt": "2026-12-09T17:01:47.000Z",
+      "hnScore": 170,
+      "hnComments": 43,
+      "trendingScore": 391,
       "isTrending": true
     },
     {
-      "id": "hn-50813672",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "id": "hn-50826852",
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
       "category": "Tech News",
-      "summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "summary": "France bill would jail Monero and crypto-mixer users for five years",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "publishedAt": "2026-12-08T19:57:30.000Z",
-      "hnScore": 242,
-      "hnComments": 83,
-      "trendingScore": 561,
+      "sourceUrl": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "publishedAt": "2026-12-09T18:48:27.000Z",
+      "hnScore": 88,
+      "hnComments": 61,
+      "trendingScore": 264,
       "isTrending": true
     },
     {
-      "id": "hn-50810573",
-      "title": "Life has seven secrets but I can only remember one at a time",
+      "id": "hn-50822639",
+      "title": "SwiftCrossUI",
       "category": "Tech News",
-      "summary": "Life has seven secrets but I can only remember one at a time",
+      "summary": "SwiftCrossUI",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "publishedAt": "2026-12-08T16:36:12.000Z",
-      "hnScore": 215,
-      "hnComments": 83,
-      "trendingScore": 492,
+      "sourceUrl": "https://swiftcrossui.dev",
+      "publishedAt": "2026-12-09T13:57:57.000Z",
+      "hnScore": 104,
+      "hnComments": 26,
+      "trendingScore": 231,
       "isTrending": false
     },
     {
-      "id": "hn-50816784",
-      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "id": "hn-50826435",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
       "category": "Tech News",
-      "summary": "<a href=\"https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;2026&#x2F;GameStop-Discloses-Third-Quarter-2026-Results&#x2F;default.aspx\" rel=\"nofollow\">https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;202...</a>",
+      "summary": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-      "publishedAt": "2026-12-09T00:32:14.000Z",
-      "hnScore": 149,
-      "hnComments": 80,
-      "trendingScore": 406,
+      "sourceUrl": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "publishedAt": "2026-12-09T18:24:12.000Z",
+      "hnScore": 64,
+      "hnComments": 23,
+      "trendingScore": 160,
       "isTrending": false
     },
     {
-      "id": "hn-50814250",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "id": "hn-50826406",
+      "title": "Proofs for Free",
       "category": "Tech News",
-      "summary": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "summary": "Proofs for Free",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "publishedAt": "2026-12-08T20:39:37.000Z",
-      "hnScore": 94,
-      "hnComments": 31,
-      "trendingScore": 218,
+      "sourceUrl": "https://elm-lang.org/news/proofs-for-free",
+      "publishedAt": "2026-12-09T18:22:51.000Z",
+      "hnScore": 70,
+      "hnComments": 15,
+      "trendingScore": 159,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.12374v1",
-      "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
+      "id": "hn-50827884",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "category": "Tech News",
+      "summary": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "publishedAt": "2026-12-09T19:55:07.000Z",
+      "hnScore": 21,
+      "hnComments": 2,
+      "trendingScore": 45,
+      "isTrending": false
+    },
+    {
+      "id": "arxiv-2612.13701v1",
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
       "category": "Research Papers",
-      "summary": "Large language models (LLMs) have made substantial progress in general code generation, yet their code-generation capabilities in scientific domains, particularly on real-world geospatial tasks, remain insufficiently evaluated. To address this gap, we introduce GeoCodeBench, a real-world benchmark f",
+      "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We intro",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.12374v1",
-      "publishedAt": "2026-12-08T03:10:07Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.13701v1",
+      "publishedAt": "2026-12-08T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.12373v1",
-      "title": "Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models",
+      "id": "arxiv-2612.13700v1",
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
       "category": "Research Papers",
-      "summary": "Current research on uncertainty quantification (UQ) for large language models (LLMs) suffers from a pervasive evaluation fallacy: equating error-detection accuracy directly with practical utility in downstream systems. In fact, UQ is merely a trigger for subsequent action, not an end in itself; the ",
+      "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.12373v1",
-      "publishedAt": "2026-12-08T03:06:17Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.13700v1",
+      "publishedAt": "2026-12-08T18:59:55Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.12367v1",
-      "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+      "id": "arxiv-2612.13699v1",
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
       "category": "Research Papers",
-      "summary": "We present MaxSail, an agentic search system for sustained, evidence-grounded open-web research. MaxSail combines capability-oriented mid-training with post-training on challenging, verifiable tasks built through answer-first knowledge-graph construction and question auditing. Supervised fine-tuning",
+      "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and pr",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.12367v1",
-      "publishedAt": "2026-12-08T02:57:45Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.13699v1",
+      "publishedAt": "2026-12-08T18:59:53Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -207,7 +224,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-09T03:22:58Z",
+      "publishedAt": "2026-12-09T20:09:53Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -223,7 +240,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-09T03:21:53Z",
+      "publishedAt": "2026-12-09T20:09:15Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -239,106 +256,94 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-09T02:42:13Z",
+      "publishedAt": "2026-12-09T19:52:14Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5215584",
-      "title": "Nano Banana is back, with everything you asked for and even more!",
+      "id": "devto-5208797",
+      "title": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
       "category": "Developer Articles",
-      "summary": "Every time I talk about Nano Banana on stage or scroll through your comments, I hear the same...",
+      "summary": "We're thrilled to team up with Sentry again for our newest challenge!  The Sentry Agent Tracing...",
       "tags": [
         "devto",
-        "gemini",
-        "nanobanana",
+        "devchallenge",
+        "sentrychallenge",
         "ai",
-        "tutorial",
-        "gemini"
+        "agents",
+        "devchallenge"
       ],
-      "sourceUrl": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l",
-      "publishedAt": "2026-12-08T17:47:57Z",
+      "sourceUrl": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4",
+      "publishedAt": "2026-12-09T17:00:00Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5207571",
-      "title": "Top 7 Featured DEV Posts of the Week",
+      "id": "devto-5171107",
+      "title": "Gemma 4 E4B and EmbeddingGemma 2 on One 8 GB GPU",
       "category": "Developer Articles",
-      "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "summary": "Gemma 4 E4B and EmbeddingGemma 2 share one 8 GB RTX 3050 in 7,261 MiB, and E4B holds up on long documents: 68 of 80 planted facts in a 127k-token document with the whole text in its prompt, against 11 for E2B.",
       "tags": [
         "devto",
-        "top7",
-        "discuss",
-        "top7"
+        "gemma",
+        "rag",
+        "embeddings",
+        "llm",
+        "gemma"
       ],
-      "sourceUrl": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-540d",
-      "publishedAt": "2026-12-08T13:00:00Z",
+      "sourceUrl": "https://dev.to/gde/gemma-4-e4b-and-embeddinggemma-2-on-one-8-gb-gpu-cn9",
+      "publishedAt": "2026-12-09T15:09:12Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5208640",
-      "title": "Rebuilding Amplify for a World Where Everybody Builds",
+      "id": "devto-5178639",
+      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
       "category": "Developer Articles",
-      "summary": "The new Amplify makes it simpler to go from code to live on AWS.  I have worked on Amplify for the...",
+      "summary": "I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to...",
       "tags": [
         "devto",
-        "frontend",
+        "mlflow",
+        "typescript",
         "ai",
-        "webdev",
-        "javascript",
-        "frontend"
+        "observability",
+        "mlflow"
       ],
-      "sourceUrl": "https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806",
-      "publishedAt": "2026-12-07T20:15:18Z",
+      "sourceUrl": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
+      "publishedAt": "2026-12-09T14:57:00Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-1073224795",
-      "title": "superpowers",
+      "id": "gh-13491895",
+      "title": "free-programming-books",
       "category": "Open-Source & Dev",
-      "summary": "An agentic skills framework & software development methodology that works.",
-      "tags": [
-        "github",
-        "popular",
-        "Shell",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/obra/superpowers",
-      "publishedAt": "2026-12-08T22:02:13Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-21289110",
-      "title": "awesome-python",
-      "category": "Open-Source & Dev",
-      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "summary": ":books: Freely available programming books",
       "tags": [
         "github",
         "popular",
         "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-08T20:09:01Z",
+      "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
+      "publishedAt": "2026-12-09T15:25:26Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-36633370",
-      "title": "awesome-selfhosted",
-      "category": "Open-Source & Dev",
-      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "id": "devto-5208572",
+      "title": "Join the Presage SmartSpectra SDK Challenge: Round Two! $3,000 in Prizes Across 10 Winners",
+      "category": "Developer Articles",
+      "summary": "We're excited to team up with Presage again for round two of the SmartSpectra SDK Challenge!  The...",
       "tags": [
-        "github",
-        "popular",
-        "open-source"
+        "devto",
+        "devchallenge",
+        "presagechallenge",
+        "ai",
+        "devchallenge"
       ],
-      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-08T17:40:18Z",
+      "sourceUrl": "https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j",
+      "publishedAt": "2026-12-09T14:00:00Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -357,17 +362,17 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 6
+      "count": 4
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 8
+      "count": 9
     },
     {
       "id": "developer-articles",
       "label": "Developer Articles",
-      "count": 3
+      "count": 4
     }
   ]
 }
