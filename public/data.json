@@ -1,230 +1,214 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-09T20:10:11.012Z",
+    "lastUpdated": "2026-12-10T13:32:21.194Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 4,
+    "openSourceReleases": 5,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50823377",
-    "title": "Theta – A foundation model trained on neural network weights directly",
+    "id": "hn-50836021",
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
     "category": "Tech News",
-    "summary": "Theta – A foundation model trained on neural network weights directly",
+    "summary": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://weightspacelabs.ai/theta/",
-    "publishedAt": "2026-12-09T14:59:58.000Z",
-    "hnScore": 377,
-    "hnComments": 137,
-    "trendingScore": 908,
+    "sourceUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "publishedAt": "2026-12-10T10:10:33.000Z",
+    "hnScore": 463,
+    "hnComments": 286,
+    "trendingScore": 1308,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50826306",
-      "title": "The internet needs new locks. Don't let NSA pick them",
+      "id": "hn-50837118",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
       "category": "Tech News",
-      "summary": "The internet needs new locks. Don't let NSA pick them",
+      "summary": "GitHub Sponsors took a $1k fee on a $1k donation",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "publishedAt": "2026-12-09T18:16:47.000Z",
-      "hnScore": 228,
-      "hnComments": 56,
-      "trendingScore": 529,
+      "sourceUrl": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "publishedAt": "2026-12-10T12:11:35.000Z",
+      "hnScore": 568,
+      "hnComments": 79,
+      "trendingScore": 1237,
       "isTrending": true
     },
     {
-      "id": "hn-50825328",
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "id": "hn-50836606",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
       "category": "Tech News",
-      "summary": "Anthropic tries to block Claude from being used to crack security systems",
+      "summary": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "publishedAt": "2026-12-09T17:06:21.000Z",
-      "hnScore": 154,
-      "hnComments": 145,
-      "trendingScore": 509,
+      "sourceUrl": "https://maccus.fr/en/theta-danish-social-network/",
+      "publishedAt": "2026-12-10T11:14:54.000Z",
+      "hnScore": 286,
+      "hnComments": 143,
+      "trendingScore": 768,
       "isTrending": true
     },
     {
-      "id": "hn-50825254",
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "id": "hn-50835942",
+      "title": "Apple tests locking iPhone apps over missed device payments",
       "category": "Tech News",
-      "summary": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "summary": "Apple tests locking iPhone apps over missed device payments",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "publishedAt": "2026-12-09T17:01:47.000Z",
-      "hnScore": 170,
-      "hnComments": 43,
-      "trendingScore": 391,
+      "sourceUrl": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "publishedAt": "2026-12-10T10:00:28.000Z",
+      "hnScore": 102,
+      "hnComments": 64,
+      "trendingScore": 289,
       "isTrending": true
     },
     {
-      "id": "hn-50826852",
-      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "id": "hn-50835779",
+      "title": "Stolen ebike recovery, the FLIT way",
       "category": "Tech News",
-      "summary": "France bill would jail Monero and crypto-mixer users for five years",
+      "summary": "Stolen ebike recovery, the FLIT way",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-      "publishedAt": "2026-12-09T18:48:27.000Z",
+      "sourceUrl": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "publishedAt": "2026-12-10T09:37:38.000Z",
       "hnScore": 88,
-      "hnComments": 61,
-      "trendingScore": 264,
+      "hnComments": 52,
+      "trendingScore": 244,
       "isTrending": true
     },
     {
-      "id": "hn-50822639",
-      "title": "SwiftCrossUI",
+      "id": "hn-50835309",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
       "category": "Tech News",
-      "summary": "SwiftCrossUI",
+      "summary": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://swiftcrossui.dev",
-      "publishedAt": "2026-12-09T13:57:57.000Z",
-      "hnScore": 104,
-      "hnComments": 26,
-      "trendingScore": 231,
+      "sourceUrl": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "publishedAt": "2026-12-10T08:34:00.000Z",
+      "hnScore": 86,
+      "hnComments": 29,
+      "trendingScore": 204,
       "isTrending": false
     },
     {
-      "id": "hn-50826435",
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "id": "hn-50837516",
+      "title": "Qwen-SVG",
       "category": "Tech News",
-      "summary": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "summary": "Qwen-SVG",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "publishedAt": "2026-12-09T18:24:12.000Z",
-      "hnScore": 64,
-      "hnComments": 23,
+      "sourceUrl": "https://github.com/QwenLM/Qwen-SVG",
+      "publishedAt": "2026-12-10T12:50:21.000Z",
+      "hnScore": 71,
+      "hnComments": 13,
       "trendingScore": 160,
       "isTrending": false
     },
     {
-      "id": "hn-50826406",
-      "title": "Proofs for Free",
+      "id": "hn-50835970",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
       "category": "Tech News",
-      "summary": "Proofs for Free",
+      "summary": "Why Postgres synchronous replication doesn't have to cost 3x",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://elm-lang.org/news/proofs-for-free",
-      "publishedAt": "2026-12-09T18:22:51.000Z",
-      "hnScore": 70,
-      "hnComments": 15,
-      "trendingScore": 159,
+      "sourceUrl": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "publishedAt": "2026-12-10T10:04:07.000Z",
+      "hnScore": 35,
+      "hnComments": 11,
+      "trendingScore": 83,
       "isTrending": false
     },
     {
-      "id": "hn-50827884",
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "id": "hn-50837498",
+      "title": "Programming Vehicles in Games",
       "category": "Tech News",
-      "summary": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "summary": "Programming Vehicles in Games",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-      "publishedAt": "2026-12-09T19:55:07.000Z",
-      "hnScore": 21,
-      "hnComments": 2,
-      "trendingScore": 45,
+      "sourceUrl": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "publishedAt": "2026-12-10T12:48:51.000Z",
+      "hnScore": 15,
+      "hnComments": 1,
+      "trendingScore": 31,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.13701v1",
-      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "id": "arxiv-2612.15491v1",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
       "category": "Research Papers",
-      "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We intro",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.13701v1",
-      "publishedAt": "2026-12-08T18:59:59Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.15491v1",
+      "publishedAt": "2026-12-09T18:59:52Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.13700v1",
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "id": "arxiv-2612.15490v1",
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
       "category": "Research Papers",
-      "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and ",
+      "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.13700v1",
-      "publishedAt": "2026-12-08T18:59:55Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.15490v1",
+      "publishedAt": "2026-12-09T18:59:31Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.13699v1",
-      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "id": "arxiv-2612.15489v1",
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
       "category": "Research Papers",
-      "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and pr",
+      "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autono",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.13699v1",
-      "publishedAt": "2026-12-08T18:59:53Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1103012935",
-      "title": "openclaw",
-      "category": "Open-Source & Dev",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-09T20:09:53Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.15489v1",
+      "publishedAt": "2026-12-09T18:59:28Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -240,23 +224,39 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-09T20:09:15Z",
+      "publishedAt": "2026-12-10T13:31:41Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
+      "id": "gh-1103012935",
+      "title": "openclaw",
       "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "tags": [
         "github",
         "popular",
         "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-09T19:52:14Z",
+      "sourceUrl": "https://github.com/openclaw/openclaw",
+      "publishedAt": "2026-12-10T13:31:14Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-85077558",
+      "title": "developer-roadmap",
+      "category": "Open-Source & Dev",
+      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
+      "publishedAt": "2026-12-10T11:38:39Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -315,35 +315,34 @@
       "isTrending": false
     },
     {
-      "id": "gh-13491895",
-      "title": "free-programming-books",
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
       "category": "Open-Source & Dev",
-      "summary": ":books: Freely available programming books",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "tags": [
         "github",
         "popular",
-        "Python",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
-      "publishedAt": "2026-12-09T15:25:26Z",
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-10T11:01:02Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5208572",
-      "title": "Join the Presage SmartSpectra SDK Challenge: Round Two! $3,000 in Prizes Across 10 Winners",
-      "category": "Developer Articles",
-      "summary": "We're excited to team up with Presage again for round two of the SmartSpectra SDK Challenge!  The...",
+      "id": "gh-1148788086",
+      "title": "skills",
+      "category": "Open-Source & Dev",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
       "tags": [
-        "devto",
-        "devchallenge",
-        "presagechallenge",
-        "ai",
-        "devchallenge"
+        "github",
+        "popular",
+        "Shell",
+        "open-source"
       ],
-      "sourceUrl": "https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j",
-      "publishedAt": "2026-12-09T14:00:00Z",
+      "sourceUrl": "https://github.com/mattpocock/skills",
+      "publishedAt": "2026-12-10T09:16:14Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -362,7 +361,7 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 4
+      "count": 5
     },
     {
       "id": "tech-news",
@@ -372,7 +371,7 @@
     {
       "id": "developer-articles",
       "label": "Developer Articles",
-      "count": 4
+      "count": 3
     }
   ]
 }
