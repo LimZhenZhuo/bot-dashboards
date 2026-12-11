@@ -1,230 +1,231 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-10T13:32:21.194Z",
+    "lastUpdated": "2026-12-11T08:58:35.983Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 4,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50836021",
-    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "id": "hn-50843712",
+    "title": "GitLab pushes a prompt injection to every instance",
     "category": "Tech News",
-    "summary": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "summary": "GitLab pushes a prompt injection to every instance",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "publishedAt": "2026-12-10T10:10:33.000Z",
-    "hnScore": 463,
-    "hnComments": 286,
-    "trendingScore": 1308,
+    "sourceUrl": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "publishedAt": "2026-12-10T20:13:06.000Z",
+    "hnScore": 612,
+    "hnComments": 327,
+    "trendingScore": 1487,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50837118",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "id": "hn-50847856",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "category": "Tech News",
-      "summary": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "summary": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "publishedAt": "2026-12-10T12:11:35.000Z",
-      "hnScore": 568,
-      "hnComments": 79,
-      "trendingScore": 1237,
+      "sourceUrl": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "publishedAt": "2026-12-11T02:39:54.000Z",
+      "hnScore": 544,
+      "hnComments": 270,
+      "trendingScore": 1395,
       "isTrending": true
     },
     {
-      "id": "hn-50836606",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "id": "hn-50843521",
+      "title": "Attention really is all you need",
       "category": "Tech News",
-      "summary": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "summary": "Attention really is all you need",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://maccus.fr/en/theta-danish-social-network/",
-      "publishedAt": "2026-12-10T11:14:54.000Z",
-      "hnScore": 286,
-      "hnComments": 143,
-      "trendingScore": 768,
+      "sourceUrl": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "publishedAt": "2026-12-10T20:01:47.000Z",
+      "hnScore": 566,
+      "hnComments": 196,
+      "trendingScore": 1234,
       "isTrending": true
     },
     {
-      "id": "hn-50835942",
-      "title": "Apple tests locking iPhone apps over missed device payments",
+      "id": "hn-50844197",
+      "title": "Bring back netbooks please",
       "category": "Tech News",
-      "summary": "Apple tests locking iPhone apps over missed device payments",
+      "summary": "Bring back netbooks please",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "publishedAt": "2026-12-10T10:00:28.000Z",
-      "hnScore": 102,
-      "hnComments": 64,
-      "trendingScore": 289,
+      "sourceUrl": "https://jetgirl.art/bring-back-netbooks-please/",
+      "publishedAt": "2026-12-10T20:48:43.000Z",
+      "hnScore": 384,
+      "hnComments": 391,
+      "trendingScore": 1183,
       "isTrending": true
     },
     {
-      "id": "hn-50835779",
-      "title": "Stolen ebike recovery, the FLIT way",
+      "id": "hn-50848787",
+      "title": "Is your son an open source AI hacker?",
       "category": "Tech News",
-      "summary": "Stolen ebike recovery, the FLIT way",
+      "summary": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-      "publishedAt": "2026-12-10T09:37:38.000Z",
-      "hnScore": 88,
-      "hnComments": 52,
-      "trendingScore": 244,
+      "sourceUrl": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "publishedAt": "2026-12-11T05:00:21.000Z",
+      "hnScore": 351,
+      "hnComments": 67,
+      "trendingScore": 769,
       "isTrending": true
     },
     {
-      "id": "hn-50835309",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "id": "hn-50847550",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "category": "Tech News",
-      "summary": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary": "<a href=\"https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secre...</a>",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "publishedAt": "2026-12-10T08:34:00.000Z",
-      "hnScore": 86,
-      "hnComments": 29,
-      "trendingScore": 204,
+      "sourceUrl": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "publishedAt": "2026-12-11T01:58:35.000Z",
+      "hnScore": 171,
+      "hnComments": 104,
+      "trendingScore": 462,
       "isTrending": false
     },
     {
-      "id": "hn-50837516",
-      "title": "Qwen-SVG",
+      "id": "hn-50847451",
+      "title": "Pretraining data can play a large role in misalignment",
       "category": "Tech News",
-      "summary": "Qwen-SVG",
+      "summary": "Pretraining data can play a large role in misalignment",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/QwenLM/Qwen-SVG",
-      "publishedAt": "2026-12-10T12:50:21.000Z",
-      "hnScore": 71,
-      "hnComments": 13,
-      "trendingScore": 160,
+      "sourceUrl": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "publishedAt": "2026-12-11T01:42:06.000Z",
+      "hnScore": 158,
+      "hnComments": 117,
+      "trendingScore": 454,
       "isTrending": false
     },
     {
-      "id": "hn-50835970",
-      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "id": "hn-50846306",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
       "category": "Tech News",
-      "summary": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "summary": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-      "publishedAt": "2026-12-10T10:04:07.000Z",
-      "hnScore": 35,
-      "hnComments": 11,
-      "trendingScore": 83,
+      "sourceUrl": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "publishedAt": "2026-12-10T23:32:35.000Z",
+      "hnScore": 159,
+      "hnComments": 63,
+      "trendingScore": 372,
       "isTrending": false
     },
     {
-      "id": "hn-50837498",
-      "title": "Programming Vehicles in Games",
+      "id": "hn-50846892",
+      "title": "Artex: AI autonomous penetration testing system",
       "category": "Tech News",
-      "summary": "Programming Vehicles in Games",
+      "summary": "Artex: AI autonomous penetration testing system",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://wassimulator.com/blog/programming-vehicles-in-games",
-      "publishedAt": "2026-12-10T12:48:51.000Z",
-      "hnScore": 15,
-      "hnComments": 1,
-      "trendingScore": 31,
+      "sourceUrl": "https://github.com/BaaRai/ARTEX",
+      "publishedAt": "2026-12-11T00:31:36.000Z",
+      "hnScore": 130,
+      "hnComments": 45,
+      "trendingScore": 299,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.15491v1",
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "id": "hn-50849320",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "category": "Tech News",
+      "summary": "How to Make Real Pixel Art Games with AI",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "publishedAt": "2026-12-11T06:19:26.000Z",
+      "hnScore": 91,
+      "hnComments": 33,
+      "trendingScore": 225,
+      "isTrending": false
+    },
+    {
+      "id": "arxiv-2612.17347v1",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
       "category": "Research Papers",
-      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.15491v1",
-      "publishedAt": "2026-12-09T18:59:52Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.17347v1",
+      "publishedAt": "2026-12-10T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.15490v1",
-      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "id": "arxiv-2612.17346v1",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
       "category": "Research Papers",
-      "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and ",
+      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, co",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.15490v1",
-      "publishedAt": "2026-12-09T18:59:31Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.17346v1",
+      "publishedAt": "2026-12-10T18:59:58Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.15489v1",
-      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "id": "arxiv-2612.17345v1",
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
       "category": "Research Papers",
-      "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autono",
+      "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, w",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.15489v1",
-      "publishedAt": "2026-12-09T18:59:28Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1209966933",
-      "title": "rea",
-      "category": "Open-Source & Dev",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-10T13:31:41Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.17345v1",
+      "publishedAt": "2026-12-10T18:59:56Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -240,109 +241,107 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-10T13:31:14Z",
+      "publishedAt": "2026-12-11T08:57:40Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-85077558",
-      "title": "developer-roadmap",
+      "id": "gh-1209966933",
+      "title": "rea",
       "category": "Open-Source & Dev",
-      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "tags": [
         "github",
         "popular",
         "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
-      "publishedAt": "2026-12-10T11:38:39Z",
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-11T08:56:17Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5208797",
-      "title": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
-      "category": "Developer Articles",
-      "summary": "We're thrilled to team up with Sentry again for our newest challenge!  The Sentry Agent Tracing...",
-      "tags": [
-        "devto",
-        "devchallenge",
-        "sentrychallenge",
-        "ai",
-        "agents",
-        "devchallenge"
-      ],
-      "sourceUrl": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4",
-      "publishedAt": "2026-12-09T17:00:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5171107",
-      "title": "Gemma 4 E4B and EmbeddingGemma 2 on One 8 GB GPU",
-      "category": "Developer Articles",
-      "summary": "Gemma 4 E4B and EmbeddingGemma 2 share one 8 GB RTX 3050 in 7,261 MiB, and E4B holds up on long documents: 68 of 80 planted facts in a 127k-token document with the whole text in its prompt, against 11 for E2B.",
-      "tags": [
-        "devto",
-        "gemma",
-        "rag",
-        "embeddings",
-        "llm",
-        "gemma"
-      ],
-      "sourceUrl": "https://dev.to/gde/gemma-4-e4b-and-embeddinggemma-2-on-one-8-gb-gpu-cn9",
-      "publishedAt": "2026-12-09T15:09:12Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5178639",
-      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
-      "category": "Developer Articles",
-      "summary": "I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to...",
-      "tags": [
-        "devto",
-        "mlflow",
-        "typescript",
-        "ai",
-        "observability",
-        "mlflow"
-      ],
-      "sourceUrl": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
-      "publishedAt": "2026-12-09T14:57:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
+      "id": "gh-1073224795",
+      "title": "superpowers",
       "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-10T11:01:02Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1148788086",
-      "title": "skills",
-      "category": "Open-Source & Dev",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "summary": "An agentic skills framework & software development methodology that works.",
       "tags": [
         "github",
         "popular",
         "Shell",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/mattpocock/skills",
-      "publishedAt": "2026-12-10T09:16:14Z",
+      "sourceUrl": "https://github.com/obra/superpowers",
+      "publishedAt": "2026-12-11T00:51:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5234366",
+      "title": "DuckDB, Meet Amazon Athena",
+      "category": "Developer Articles",
+      "summary": "\"The query you run locally today is the one your agent runs at scale tomorrow.\"   TL;DR: Amazon...",
+      "tags": [
+        "devto",
+        "data",
+        "duckdb",
+        "aws",
+        "athena",
+        "data"
+      ],
+      "sourceUrl": "https://dev.to/aws/duckdb-meet-amazon-athena-2lj4",
+      "publishedAt": "2026-12-10T21:26:28Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5233223",
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "category": "Developer Articles",
+      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to...",
+      "tags": [
+        "devto",
+        "presagechallenge",
+        "devchallenge",
+        "ai",
+        "presagechallenge"
+      ],
+      "sourceUrl": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "publishedAt": "2026-12-10T19:42:55Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5178640",
+      "title": "Which Three Cypress Tests Would You Keep for Checkout?",
+      "category": "Developer Articles",
+      "summary": "Four travelers got a receipt headed Reservation created. Only one had the booking I would want to...",
+      "tags": [
+        "devto",
+        "cypress",
+        "testing",
+        "webdev",
+        "typescript",
+        "cypress"
+      ],
+      "sourceUrl": "https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m",
+      "publishedAt": "2026-12-10T14:58:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-36633370",
+      "title": "awesome-selfhosted",
+      "category": "Open-Source & Dev",
+      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "tags": [
+        "github",
+        "popular",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "publishedAt": "2026-12-10T23:03:48Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -361,12 +360,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 4
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 10
     },
     {
       "id": "developer-articles",
