@@ -1,170 +1,187 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-12T05:23:05.157Z",
+    "lastUpdated": "2026-12-12T21:44:56.108Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 4,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50859326",
-    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "id": "hn-50867875",
+    "title": "The abc conjecture [pdf]",
     "category": "Tech News",
-    "summary": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "summary": "The abc conjecture [pdf]",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "publishedAt": "2026-12-11T21:12:51.000Z",
-    "hnScore": 340,
-    "hnComments": 145,
-    "trendingScore": 821,
+    "sourceUrl": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "publishedAt": "2026-12-12T18:11:14.000Z",
+    "hnScore": 372,
+    "hnComments": 366,
+    "trendingScore": 1245,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50859578",
-      "title": "Portable Markdown – A PDF Alternative",
+      "id": "hn-50864434",
+      "title": "Show HN: Building a peer to peer \"internet\"",
       "category": "Tech News",
-      "summary": "Portable Markdown – A PDF Alternative",
+      "summary": "Show HN: Building a peer to peer \"internet\"",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://portablemarkdown.com",
-      "publishedAt": "2026-12-11T21:32:56.000Z",
-      "hnScore": 292,
-      "hnComments": 134,
-      "trendingScore": 721,
+      "sourceUrl": "https://github.com/plainprince/pwb",
+      "publishedAt": "2026-12-12T10:35:10.000Z",
+      "hnScore": 185,
+      "hnComments": 109,
+      "trendingScore": 471,
       "isTrending": true
     },
     {
-      "id": "hn-50859662",
-      "title": "Detecting unreported random number generation in scientific papers",
+      "id": "hn-50865757",
+      "title": "Ask HN: What are your favorite niche books?",
       "category": "Tech News",
-      "summary": "Detecting unreported random number generation in scientific papers",
+      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)<p>A few that I like other than the ones above are<p>Pan by Knut Hamsun - fiction&#x2F;philosohy\nEmilia Galotti - Play&#x2F;fiction<p>Main criteria is overlo",
       "tags": [
         "hackernews",
         "tech",
-        "link"
+        "discussion"
       ],
-      "sourceUrl": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "publishedAt": "2026-12-11T21:40:53.000Z",
-      "hnScore": 220,
-      "hnComments": 31,
-      "trendingScore": 447,
+      "sourceUrl": "https://news.ycombinator.com/item?id=50865757",
+      "publishedAt": "2026-12-12T14:19:14.000Z",
+      "hnScore": 123,
+      "hnComments": 162,
+      "trendingScore": 451,
       "isTrending": true
     },
     {
-      "id": "hn-50860580",
-      "title": "Cosmopolitan v5.0",
+      "id": "hn-50867581",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "category": "Tech News",
-      "summary": "Cosmopolitan v5.0",
+      "summary": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "publishedAt": "2026-12-11T23:10:41.000Z",
-      "hnScore": 202,
-      "hnComments": 43,
-      "trendingScore": 438,
+      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "publishedAt": "2026-12-12T17:42:47.000Z",
+      "hnScore": 192,
+      "hnComments": 38,
+      "trendingScore": 422,
       "isTrending": true
     },
     {
-      "id": "hn-50859459",
-      "title": "A kind thing more people should do",
+      "id": "hn-50867196",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "category": "Tech News",
-      "summary": "A kind thing more people should do",
+      "summary": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "publishedAt": "2026-12-11T21:23:24.000Z",
-      "hnScore": 145,
+      "sourceUrl": "https://github.com/McFredward/TableTop-Beamer",
+      "publishedAt": "2026-12-12T17:02:50.000Z",
+      "hnScore": 191,
       "hnComments": 40,
-      "trendingScore": 321,
+      "trendingScore": 420,
       "isTrending": true
     },
     {
-      "id": "hn-50861500",
-      "title": "How Diplomats See the World",
+      "id": "hn-50867211",
+      "title": "Critical security update in Home Assistant 2026.12.2",
       "category": "Tech News",
-      "summary": "How Diplomats See the World",
+      "summary": "<a href=\"https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;</a><p><a href=\"https:&#x2F;&#x2F;blog.trailofbits.com&#x2F;2026&#x2F;12&#x2F;10&#x2F;unpatched-critical-vulnerabilities-in-orjson&#x2F;\" rel=\"nofollow\">https",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "publishedAt": "2026-12-12T01:09:04.000Z",
-      "hnScore": 93,
+      "sourceUrl": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "publishedAt": "2026-12-12T17:04:55.000Z",
+      "hnScore": 92,
+      "hnComments": 100,
+      "trendingScore": 318,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50866006",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "category": "Tech News",
+      "summary": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://github.com/dadanobel/ptolemy",
+      "publishedAt": "2026-12-12T14:46:13.000Z",
+      "hnScore": 79,
       "hnComments": 24,
-      "trendingScore": 212,
+      "trendingScore": 180,
       "isTrending": false
     },
     {
-      "id": "hn-50860741",
-      "title": "TensorFlow Enters Maintenance Mode",
+      "id": "hn-50869132",
+      "title": "Is your son giving his computer an allowance?",
       "category": "Tech News",
-      "summary": "TensorFlow Enters Maintenance Mode",
+      "summary": "Is your son giving his computer an allowance?",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-      "publishedAt": "2026-12-11T23:26:07.000Z",
-      "hnScore": 53,
-      "hnComments": 9,
-      "trendingScore": 112,
+      "sourceUrl": "https://dennis.text-incubation.com/",
+      "publishedAt": "2026-12-12T20:15:32.000Z",
+      "hnScore": 37,
+      "hnComments": 16,
+      "trendingScore": 96,
       "isTrending": false
     },
     {
-      "id": "hn-50861666",
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "id": "hn-50868134",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
       "category": "Tech News",
-      "summary": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "summary": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://eraofai.org/",
-      "publishedAt": "2026-12-12T01:34:36.000Z",
-      "hnScore": 31,
-      "hnComments": 12,
-      "trendingScore": 77,
+      "sourceUrl": "https://github.com/tuct/alpstuga-esphome",
+      "publishedAt": "2026-12-12T18:35:46.000Z",
+      "hnScore": 17,
+      "hnComments": 3,
+      "trendingScore": 37,
       "isTrending": false
     },
     {
-      "id": "hn-50861843",
-      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "id": "hn-50869674",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
       "category": "Tech News",
-      "summary": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "summary": "Zinc: An OCaml Bytecode CPU on FPGA",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://blue-continuum.com/the-invention-of-immortality",
-      "publishedAt": "2026-12-12T02:04:11.000Z",
-      "hnScore": 16,
+      "sourceUrl": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "publishedAt": "2026-12-12T21:13:04.000Z",
+      "hnScore": 6,
       "hnComments": 0,
-      "trendingScore": 31,
+      "trendingScore": 12,
       "isTrending": false
     },
     {
@@ -224,7 +241,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-12T05:21:30Z",
+      "publishedAt": "2026-12-12T21:44:14Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -240,7 +257,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-12T05:20:14Z",
+      "publishedAt": "2026-12-12T14:15:19Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -256,7 +273,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-12T03:15:21Z",
+      "publishedAt": "2026-12-12T13:53:00Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -315,34 +332,18 @@
       "isTrending": false
     },
     {
-      "id": "gh-1073224795",
-      "title": "superpowers",
+      "id": "gh-1148788086",
+      "title": "skills",
       "category": "Open-Source & Dev",
-      "summary": "An agentic skills framework & software development methodology that works.",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
       "tags": [
         "github",
         "popular",
         "Shell",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/obra/superpowers",
-      "publishedAt": "2026-12-12T00:33:23Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-85077558",
-      "title": "developer-roadmap",
-      "category": "Open-Source & Dev",
-      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
-      "publishedAt": "2026-12-11T23:38:25Z",
+      "sourceUrl": "https://github.com/mattpocock/skills",
+      "publishedAt": "2026-12-12T09:21:12Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -361,12 +362,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 4
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 10
     },
     {
       "id": "developer-articles",
