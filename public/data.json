@@ -1,187 +1,170 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-11T08:58:35.983Z",
+    "lastUpdated": "2026-12-12T05:23:05.157Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 4,
+    "openSourceReleases": 5,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50843712",
-    "title": "GitLab pushes a prompt injection to every instance",
+    "id": "hn-50859326",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
     "category": "Tech News",
-    "summary": "GitLab pushes a prompt injection to every instance",
+    "summary": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "publishedAt": "2026-12-10T20:13:06.000Z",
-    "hnScore": 612,
-    "hnComments": 327,
-    "trendingScore": 1487,
+    "sourceUrl": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "publishedAt": "2026-12-11T21:12:51.000Z",
+    "hnScore": 340,
+    "hnComments": 145,
+    "trendingScore": 821,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50847856",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "id": "hn-50859578",
+      "title": "Portable Markdown – A PDF Alternative",
       "category": "Tech News",
-      "summary": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "summary": "Portable Markdown – A PDF Alternative",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "publishedAt": "2026-12-11T02:39:54.000Z",
-      "hnScore": 544,
-      "hnComments": 270,
-      "trendingScore": 1395,
+      "sourceUrl": "https://portablemarkdown.com",
+      "publishedAt": "2026-12-11T21:32:56.000Z",
+      "hnScore": 292,
+      "hnComments": 134,
+      "trendingScore": 721,
       "isTrending": true
     },
     {
-      "id": "hn-50843521",
-      "title": "Attention really is all you need",
+      "id": "hn-50859662",
+      "title": "Detecting unreported random number generation in scientific papers",
       "category": "Tech News",
-      "summary": "Attention really is all you need",
+      "summary": "Detecting unreported random number generation in scientific papers",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "publishedAt": "2026-12-10T20:01:47.000Z",
-      "hnScore": 566,
-      "hnComments": 196,
-      "trendingScore": 1234,
+      "sourceUrl": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "publishedAt": "2026-12-11T21:40:53.000Z",
+      "hnScore": 220,
+      "hnComments": 31,
+      "trendingScore": 447,
       "isTrending": true
     },
     {
-      "id": "hn-50844197",
-      "title": "Bring back netbooks please",
+      "id": "hn-50860580",
+      "title": "Cosmopolitan v5.0",
       "category": "Tech News",
-      "summary": "Bring back netbooks please",
+      "summary": "Cosmopolitan v5.0",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://jetgirl.art/bring-back-netbooks-please/",
-      "publishedAt": "2026-12-10T20:48:43.000Z",
-      "hnScore": 384,
-      "hnComments": 391,
-      "trendingScore": 1183,
+      "sourceUrl": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "publishedAt": "2026-12-11T23:10:41.000Z",
+      "hnScore": 202,
+      "hnComments": 43,
+      "trendingScore": 438,
       "isTrending": true
     },
     {
-      "id": "hn-50848787",
-      "title": "Is your son an open source AI hacker?",
+      "id": "hn-50859459",
+      "title": "A kind thing more people should do",
       "category": "Tech News",
-      "summary": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
+      "summary": "A kind thing more people should do",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "publishedAt": "2026-12-11T05:00:21.000Z",
-      "hnScore": 351,
-      "hnComments": 67,
-      "trendingScore": 769,
+      "sourceUrl": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "publishedAt": "2026-12-11T21:23:24.000Z",
+      "hnScore": 145,
+      "hnComments": 40,
+      "trendingScore": 321,
       "isTrending": true
     },
     {
-      "id": "hn-50847550",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "id": "hn-50861500",
+      "title": "How Diplomats See the World",
       "category": "Tech News",
-      "summary": "<a href=\"https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secre...</a>",
+      "summary": "How Diplomats See the World",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "publishedAt": "2026-12-11T01:58:35.000Z",
-      "hnScore": 171,
-      "hnComments": 104,
-      "trendingScore": 462,
+      "sourceUrl": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "publishedAt": "2026-12-12T01:09:04.000Z",
+      "hnScore": 93,
+      "hnComments": 24,
+      "trendingScore": 212,
       "isTrending": false
     },
     {
-      "id": "hn-50847451",
-      "title": "Pretraining data can play a large role in misalignment",
+      "id": "hn-50860741",
+      "title": "TensorFlow Enters Maintenance Mode",
       "category": "Tech News",
-      "summary": "Pretraining data can play a large role in misalignment",
+      "summary": "TensorFlow Enters Maintenance Mode",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "publishedAt": "2026-12-11T01:42:06.000Z",
-      "hnScore": 158,
-      "hnComments": 117,
-      "trendingScore": 454,
+      "sourceUrl": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "publishedAt": "2026-12-11T23:26:07.000Z",
+      "hnScore": 53,
+      "hnComments": 9,
+      "trendingScore": 112,
       "isTrending": false
     },
     {
-      "id": "hn-50846306",
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "id": "hn-50861666",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
       "category": "Tech News",
-      "summary": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "summary": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "publishedAt": "2026-12-10T23:32:35.000Z",
-      "hnScore": 159,
-      "hnComments": 63,
-      "trendingScore": 372,
+      "sourceUrl": "https://eraofai.org/",
+      "publishedAt": "2026-12-12T01:34:36.000Z",
+      "hnScore": 31,
+      "hnComments": 12,
+      "trendingScore": 77,
       "isTrending": false
     },
     {
-      "id": "hn-50846892",
-      "title": "Artex: AI autonomous penetration testing system",
+      "id": "hn-50861843",
+      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
       "category": "Tech News",
-      "summary": "Artex: AI autonomous penetration testing system",
+      "summary": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/BaaRai/ARTEX",
-      "publishedAt": "2026-12-11T00:31:36.000Z",
-      "hnScore": 130,
-      "hnComments": 45,
-      "trendingScore": 299,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50849320",
-      "title": "How to Make Real Pixel Art Games with AI",
-      "category": "Tech News",
-      "summary": "How to Make Real Pixel Art Games with AI",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "publishedAt": "2026-12-11T06:19:26.000Z",
-      "hnScore": 91,
-      "hnComments": 33,
-      "trendingScore": 225,
+      "sourceUrl": "https://blue-continuum.com/the-invention-of-immortality",
+      "publishedAt": "2026-12-12T02:04:11.000Z",
+      "hnScore": 16,
+      "hnComments": 0,
+      "trendingScore": 31,
       "isTrending": false
     },
     {
@@ -241,7 +224,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-11T08:57:40Z",
+      "publishedAt": "2026-12-12T05:21:30Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -257,7 +240,77 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-11T08:56:17Z",
+      "publishedAt": "2026-12-12T05:20:14Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-12T03:15:21Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5234427",
+      "title": "Prompt Pad: Build an AI Tricorder with Gemma on the Arduino UNO Q",
+      "category": "Developer Articles",
+      "summary": "In our first long-form episode of Prompt Pad, @rosendo_pili turns the UNO Q into a tricorder. It runs...",
+      "tags": [
+        "devto",
+        "arduino",
+        "ai",
+        "gemma",
+        "opensource",
+        "arduino"
+      ],
+      "sourceUrl": "https://blog.mlh.com/prompt-pad-build-an-ai-tricorder-with-gemma-on-the-arduino-uno-q-20md",
+      "publishedAt": "2026-12-11T18:09:35Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5233404",
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+      "category": "Developer Articles",
+      "summary": "Gemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced and performance platform profiles, three passes each. The GPU reads prompts of 64 tokens or more 1.81x to 4.01x faster than the CPU; the two generate level at balanced and performance; at low-power the GPU's speed follows the clock it holds.",
+      "tags": [
+        "devto",
+        "gemma",
+        "intel",
+        "vulkan",
+        "llm",
+        "gemma"
+      ],
+      "sourceUrl": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2",
+      "publishedAt": "2026-12-11T16:32:03Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5241215",
+      "title": "Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics",
+      "category": "Developer Articles",
+      "summary": "Subtitle: Why keeping your cloud AI assistant thin—and offloading execution to isolated workstation...",
+      "tags": [
+        "devto",
+        "ai",
+        "agents",
+        "google",
+        "programming",
+        "ai"
+      ],
+      "sourceUrl": "https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e",
+      "publishedAt": "2026-12-11T15:43:14Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -273,75 +326,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/obra/superpowers",
-      "publishedAt": "2026-12-11T00:51:00Z",
+      "publishedAt": "2026-12-12T00:33:23Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5234366",
-      "title": "DuckDB, Meet Amazon Athena",
-      "category": "Developer Articles",
-      "summary": "\"The query you run locally today is the one your agent runs at scale tomorrow.\"   TL;DR: Amazon...",
-      "tags": [
-        "devto",
-        "data",
-        "duckdb",
-        "aws",
-        "athena",
-        "data"
-      ],
-      "sourceUrl": "https://dev.to/aws/duckdb-meet-amazon-athena-2lj4",
-      "publishedAt": "2026-12-10T21:26:28Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5233223",
-      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "category": "Developer Articles",
-      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to...",
-      "tags": [
-        "devto",
-        "presagechallenge",
-        "devchallenge",
-        "ai",
-        "presagechallenge"
-      ],
-      "sourceUrl": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
-      "publishedAt": "2026-12-10T19:42:55Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5178640",
-      "title": "Which Three Cypress Tests Would You Keep for Checkout?",
-      "category": "Developer Articles",
-      "summary": "Four travelers got a receipt headed Reservation created. Only one had the booking I would want to...",
-      "tags": [
-        "devto",
-        "cypress",
-        "testing",
-        "webdev",
-        "typescript",
-        "cypress"
-      ],
-      "sourceUrl": "https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m",
-      "publishedAt": "2026-12-10T14:58:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-36633370",
-      "title": "awesome-selfhosted",
+      "id": "gh-85077558",
+      "title": "developer-roadmap",
       "category": "Open-Source & Dev",
-      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "tags": [
         "github",
         "popular",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-10T23:03:48Z",
+      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
+      "publishedAt": "2026-12-11T23:38:25Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -360,12 +361,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 4
+      "count": 5
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 10
+      "count": 9
     },
     {
       "id": "developer-articles",
