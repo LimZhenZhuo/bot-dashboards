@@ -1,187 +1,170 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-12T21:44:56.108Z",
+    "lastUpdated": "2026-12-13T12:09:21.812Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 4,
+    "openSourceReleases": 5,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50867875",
-    "title": "The abc conjecture [pdf]",
+    "id": "hn-50872798",
+    "title": "Ask HN: What are you optimistic about?",
     "category": "Tech News",
-    "summary": "The abc conjecture [pdf]",
+    "summary": "I’m trying to do a Brockman&#x2F;edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-questions) style annual question series on HN.<p>Link to the question on edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-question&#x2F;what-are-you-optimistic-about)",
     "tags": [
       "hackernews",
       "tech",
-      "link",
+      "discussion",
       "featured"
     ],
-    "sourceUrl": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-    "publishedAt": "2026-12-12T18:11:14.000Z",
-    "hnScore": 372,
-    "hnComments": 366,
-    "trendingScore": 1245,
+    "sourceUrl": "https://news.ycombinator.com/item?id=50872798",
+    "publishedAt": "2026-12-13T04:16:47.000Z",
+    "hnScore": 203,
+    "hnComments": 385,
+    "trendingScore": 903,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50864434",
-      "title": "Show HN: Building a peer to peer \"internet\"",
+      "id": "hn-50873078",
+      "title": "Memory safe C and C++, checked at compile time",
       "category": "Tech News",
-      "summary": "Show HN: Building a peer to peer \"internet\"",
+      "summary": "Memory safe C and C++, checked at compile time",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/plainprince/pwb",
-      "publishedAt": "2026-12-12T10:35:10.000Z",
-      "hnScore": 185,
-      "hnComments": 109,
-      "trendingScore": 471,
+      "sourceUrl": "https://safe-c-project.github.io/",
+      "publishedAt": "2026-12-13T05:21:47.000Z",
+      "hnScore": 196,
+      "hnComments": 104,
+      "trendingScore": 509,
       "isTrending": true
     },
     {
-      "id": "hn-50865757",
-      "title": "Ask HN: What are your favorite niche books?",
+      "id": "hn-50871407",
+      "title": "Installing PWA just became way easier",
       "category": "Tech News",
-      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)<p>A few that I like other than the ones above are<p>Pan by Knut Hamsun - fiction&#x2F;philosohy\nEmilia Galotti - Play&#x2F;fiction<p>Main criteria is overlo",
+      "summary": "Installing PWA just became way easier",
       "tags": [
         "hackernews",
         "tech",
-        "discussion"
+        "link"
       ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50865757",
-      "publishedAt": "2026-12-12T14:19:14.000Z",
-      "hnScore": 123,
-      "hnComments": 162,
-      "trendingScore": 451,
+      "sourceUrl": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "publishedAt": "2026-12-13T00:21:40.000Z",
+      "hnScore": 218,
+      "hnComments": 85,
+      "trendingScore": 494,
       "isTrending": true
     },
     {
-      "id": "hn-50867581",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "id": "hn-50872883",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
       "category": "Tech News",
-      "summary": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "summary": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "publishedAt": "2026-12-12T17:42:47.000Z",
-      "hnScore": 192,
-      "hnComments": 38,
-      "trendingScore": 422,
+      "sourceUrl": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "publishedAt": "2026-12-13T04:34:55.000Z",
+      "hnScore": 111,
+      "hnComments": 8,
+      "trendingScore": 216,
       "isTrending": true
     },
     {
-      "id": "hn-50867196",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "id": "hn-50871717",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
       "category": "Tech News",
-      "summary": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "summary": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/McFredward/TableTop-Beamer",
-      "publishedAt": "2026-12-12T17:02:50.000Z",
-      "hnScore": 191,
-      "hnComments": 40,
-      "trendingScore": 420,
+      "sourceUrl": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "publishedAt": "2026-12-13T01:03:29.000Z",
+      "hnScore": 99,
+      "hnComments": 14,
+      "trendingScore": 194,
       "isTrending": true
     },
     {
-      "id": "hn-50867211",
-      "title": "Critical security update in Home Assistant 2026.12.2",
+      "id": "hn-50872936",
+      "title": "RScode: A VSCode Clone in Rust",
       "category": "Tech News",
-      "summary": "<a href=\"https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;</a><p><a href=\"https:&#x2F;&#x2F;blog.trailofbits.com&#x2F;2026&#x2F;12&#x2F;10&#x2F;unpatched-critical-vulnerabilities-in-orjson&#x2F;\" rel=\"nofollow\">https",
+      "summary": "RScode: A VSCode Clone in Rust",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "publishedAt": "2026-12-12T17:04:55.000Z",
-      "hnScore": 92,
-      "hnComments": 100,
-      "trendingScore": 318,
+      "sourceUrl": "https://github.com/rokartur/rscode",
+      "publishedAt": "2026-12-13T04:45:00.000Z",
+      "hnScore": 75,
+      "hnComments": 39,
+      "trendingScore": 192,
       "isTrending": false
     },
     {
-      "id": "hn-50866006",
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "id": "hn-50873458",
+      "title": "Oxford Handbooks",
       "category": "Tech News",
-      "summary": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "summary": "Oxford Handbooks",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/dadanobel/ptolemy",
-      "publishedAt": "2026-12-12T14:46:13.000Z",
-      "hnScore": 79,
-      "hnComments": 24,
-      "trendingScore": 180,
+      "sourceUrl": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "publishedAt": "2026-12-13T06:54:47.000Z",
+      "hnScore": 45,
+      "hnComments": 20,
+      "trendingScore": 113,
       "isTrending": false
     },
     {
-      "id": "hn-50869132",
-      "title": "Is your son giving his computer an allowance?",
+      "id": "hn-50874752",
+      "title": "Disappearing White Christmas",
       "category": "Tech News",
-      "summary": "Is your son giving his computer an allowance?",
+      "summary": "Disappearing White Christmas",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://dennis.text-incubation.com/",
-      "publishedAt": "2026-12-12T20:15:32.000Z",
-      "hnScore": 37,
-      "hnComments": 16,
-      "trendingScore": 96,
+      "sourceUrl": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "publishedAt": "2026-12-13T10:33:27.000Z",
+      "hnScore": 13,
+      "hnComments": 7,
+      "trendingScore": 36,
       "isTrending": false
     },
     {
-      "id": "hn-50868134",
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "id": "hn-50874099",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
       "category": "Tech News",
-      "summary": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "summary": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/tuct/alpstuga-esphome",
-      "publishedAt": "2026-12-12T18:35:46.000Z",
-      "hnScore": 17,
-      "hnComments": 3,
-      "trendingScore": 37,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50869674",
-      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "category": "Tech News",
-      "summary": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-      "publishedAt": "2026-12-12T21:13:04.000Z",
-      "hnScore": 6,
+      "sourceUrl": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "publishedAt": "2026-12-13T08:54:24.000Z",
+      "hnScore": 18,
       "hnComments": 0,
-      "trendingScore": 12,
+      "trendingScore": 35,
       "isTrending": false
     },
     {
@@ -241,23 +224,22 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-12T21:44:14Z",
+      "publishedAt": "2026-12-13T12:09:18Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-1209966933",
-      "title": "rea",
+      "id": "gh-36633370",
+      "title": "awesome-selfhosted",
       "category": "Open-Source & Dev",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "tags": [
         "github",
         "popular",
-        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-12T14:15:19Z",
+      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "publishedAt": "2026-12-13T11:57:48Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -273,7 +255,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-12T13:53:00Z",
+      "publishedAt": "2026-12-13T10:28:22Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -343,7 +325,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/mattpocock/skills",
-      "publishedAt": "2026-12-12T09:21:12Z",
+      "publishedAt": "2026-12-13T10:10:56Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1209966933",
+      "title": "rea",
+      "category": "Open-Source & Dev",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-13T07:46:58Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -362,12 +360,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 4
+      "count": 5
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 10
+      "count": 9
     },
     {
       "id": "developer-articles",
