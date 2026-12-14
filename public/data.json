@@ -1,214 +1,197 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-13T12:09:21.812Z",
+    "lastUpdated": "2026-12-14T07:27:47.775Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 6,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50872798",
-    "title": "Ask HN: What are you optimistic about?",
+    "id": "hn-50880426",
+    "title": "Ask HN: What are you working on? (December 2026)",
     "category": "Tech News",
-    "summary": "I’m trying to do a Brockman&#x2F;edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-questions) style annual question series on HN.<p>Link to the question on edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-question&#x2F;what-are-you-optimistic-about)",
+    "summary": "What are you working on? What have you been curious about lately?",
     "tags": [
       "hackernews",
       "tech",
       "discussion",
       "featured"
     ],
-    "sourceUrl": "https://news.ycombinator.com/item?id=50872798",
-    "publishedAt": "2026-12-13T04:16:47.000Z",
-    "hnScore": 203,
-    "hnComments": 385,
-    "trendingScore": 903,
+    "sourceUrl": "https://news.ycombinator.com/item?id=50880426",
+    "publishedAt": "2026-12-13T19:58:37.000Z",
+    "hnScore": 245,
+    "hnComments": 783,
+    "trendingScore": 1465,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50873078",
-      "title": "Memory safe C and C++, checked at compile time",
+      "id": "hn-50883914",
+      "title": "Young viewers are losing interest in AI-made content",
       "category": "Tech News",
-      "summary": "Memory safe C and C++, checked at compile time",
+      "summary": "Young viewers are losing interest in AI-made content",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://safe-c-project.github.io/",
-      "publishedAt": "2026-12-13T05:21:47.000Z",
-      "hnScore": 196,
-      "hnComments": 104,
-      "trendingScore": 509,
+      "sourceUrl": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "publishedAt": "2026-12-14T01:37:28.000Z",
+      "hnScore": 412,
+      "hnComments": 475,
+      "trendingScore": 1443,
       "isTrending": true
     },
     {
-      "id": "hn-50871407",
-      "title": "Installing PWA just became way easier",
+      "id": "hn-50882876",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
       "category": "Tech News",
-      "summary": "Installing PWA just became way easier",
+      "summary": "I’m leaving Canonical and planning to support open source software in Namibia",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "publishedAt": "2026-12-13T00:21:40.000Z",
-      "hnScore": 218,
-      "hnComments": 85,
-      "trendingScore": 494,
+      "sourceUrl": "https://vurt.org/articles/leaving-canonical/",
+      "publishedAt": "2026-12-13T23:31:19.000Z",
+      "hnScore": 304,
+      "hnComments": 68,
+      "trendingScore": 651,
       "isTrending": true
     },
     {
-      "id": "hn-50872883",
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "id": "hn-50883369",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
       "category": "Tech News",
-      "summary": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "summary": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "publishedAt": "2026-12-13T04:34:55.000Z",
-      "hnScore": 111,
-      "hnComments": 8,
-      "trendingScore": 216,
+      "sourceUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "publishedAt": "2026-12-14T00:31:21.000Z",
+      "hnScore": 245,
+      "hnComments": 86,
+      "trendingScore": 574,
       "isTrending": true
     },
     {
-      "id": "hn-50871717",
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "id": "hn-50881180",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
       "category": "Tech News",
-      "summary": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "summary": "Native macOS on OnePlus Pad 2 Pro",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "publishedAt": "2026-12-13T01:03:29.000Z",
-      "hnScore": 99,
-      "hnComments": 14,
-      "trendingScore": 194,
+      "sourceUrl": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "publishedAt": "2026-12-13T21:00:41.000Z",
+      "hnScore": 175,
+      "hnComments": 72,
+      "trendingScore": 408,
       "isTrending": true
     },
     {
-      "id": "hn-50872936",
-      "title": "RScode: A VSCode Clone in Rust",
+      "id": "hn-50883499",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
       "category": "Tech News",
-      "summary": "RScode: A VSCode Clone in Rust",
+      "summary": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/rokartur/rscode",
-      "publishedAt": "2026-12-13T04:45:00.000Z",
-      "hnScore": 75,
-      "hnComments": 39,
-      "trendingScore": 192,
+      "sourceUrl": "https://colo.to/vtv.html",
+      "publishedAt": "2026-12-14T00:45:48.000Z",
+      "hnScore": 69,
+      "hnComments": 10,
+      "trendingScore": 142,
       "isTrending": false
     },
     {
-      "id": "hn-50873458",
-      "title": "Oxford Handbooks",
+      "id": "hn-50886001",
+      "title": "Instagram, WhatsApp, Muse, and other Meta products down",
       "category": "Tech News",
-      "summary": "Oxford Handbooks",
+      "summary": "Instagram, WhatsApp, Muse, and other Meta products down",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-      "publishedAt": "2026-12-13T06:54:47.000Z",
-      "hnScore": 45,
-      "hnComments": 20,
-      "trendingScore": 113,
+      "sourceUrl": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+      "publishedAt": "2026-12-14T06:06:12.000Z",
+      "hnScore": 49,
+      "hnComments": 4,
+      "trendingScore": 103,
       "isTrending": false
     },
     {
-      "id": "hn-50874752",
-      "title": "Disappearing White Christmas",
+      "id": "hn-50885734",
+      "title": "High Disruption WhatsApp Business API",
       "category": "Tech News",
-      "summary": "Disappearing White Christmas",
+      "summary": "High Disruption WhatsApp Business API",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "publishedAt": "2026-12-13T10:33:27.000Z",
-      "hnScore": 13,
-      "hnComments": 7,
-      "trendingScore": 36,
+      "sourceUrl": "https://metastatus.com/whatsapp-business-api",
+      "publishedAt": "2026-12-14T05:34:22.000Z",
+      "hnScore": 31,
+      "hnComments": 16,
+      "trendingScore": 84,
       "isTrending": false
     },
     {
-      "id": "hn-50874099",
-      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "category": "Tech News",
-      "summary": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-      "publishedAt": "2026-12-13T08:54:24.000Z",
-      "hnScore": 18,
-      "hnComments": 0,
-      "trendingScore": 35,
-      "isTrending": false
-    },
-    {
-      "id": "arxiv-2612.17347v1",
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "id": "arxiv-2612.19038v1",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
       "category": "Research Papers",
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re",
+      "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence sy",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.17347v1",
-      "publishedAt": "2026-12-10T18:59:59Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.19038v1",
+      "publishedAt": "2026-12-11T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.17346v1",
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "id": "arxiv-2612.19037v1",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
       "category": "Research Papers",
-      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, co",
+      "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.17346v1",
-      "publishedAt": "2026-12-10T18:59:58Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.19037v1",
+      "publishedAt": "2026-12-11T18:59:57Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.17345v1",
-      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "id": "arxiv-2612.19034v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
       "category": "Research Papers",
-      "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, w",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.17345v1",
-      "publishedAt": "2026-12-10T18:59:56Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.19034v1",
+      "publishedAt": "2026-12-11T18:59:41Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -224,38 +207,39 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-13T12:09:18Z",
+      "publishedAt": "2026-12-14T07:27:42Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-36633370",
-      "title": "awesome-selfhosted",
+      "id": "gh-1209966933",
+      "title": "rea",
       "category": "Open-Source & Dev",
-      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "tags": [
-        "github",
-        "popular",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-13T11:57:48Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
-      "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "tags": [
         "github",
         "popular",
         "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-13T10:28:22Z",
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-14T07:23:39Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-14T04:56:25Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -314,6 +298,22 @@
       "isTrending": false
     },
     {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-14T01:16:12Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
       "id": "gh-1148788086",
       "title": "skills",
       "category": "Open-Source & Dev",
@@ -325,23 +325,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/mattpocock/skills",
-      "publishedAt": "2026-12-13T10:10:56Z",
+      "publishedAt": "2026-12-13T20:52:23Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-1209966933",
-      "title": "rea",
+      "id": "gh-54346799",
+      "title": "public-apis",
       "category": "Open-Source & Dev",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "A collective list of free APIs",
       "tags": [
         "github",
         "popular",
-        "TypeScript",
+        "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-13T07:46:58Z",
+      "sourceUrl": "https://github.com/public-apis/public-apis",
+      "publishedAt": "2026-12-13T19:53:29Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -360,12 +360,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 6
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 8
     },
     {
       "id": "developer-articles",
