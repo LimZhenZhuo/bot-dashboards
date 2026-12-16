@@ -1,136 +1,187 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-16T16:49:08.617Z",
+    "lastUpdated": "2026-12-16T23:50:01.745Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 4,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50921547",
-    "title": "Gemini Titanium",
+    "id": "hn-50924202",
+    "title": "The end of Anna's Archive",
     "category": "Tech News",
-    "summary": "Gemini Titanium",
+    "summary": "The end of Anna's Archive",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "publishedAt": "2026-12-16T16:03:28.000Z",
-    "hnScore": 144,
-    "hnComments": 68,
-    "trendingScore": 387,
+    "sourceUrl": "https://annas-archive.gl/",
+    "publishedAt": "2026-12-16T18:58:40.000Z",
+    "hnScore": 2013,
+    "hnComments": 454,
+    "trendingScore": 4469,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50920167",
-      "title": "Micron and Apple expand partnership with American-made memory",
+      "id": "hn-50925154",
+      "title": "Own Your Phone Initiative",
       "category": "Tech News",
-      "summary": "Micron and Apple expand partnership with American-made memory",
+      "summary": "Own Your Phone Initiative",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "publishedAt": "2026-12-16T14:29:14.000Z",
-      "hnScore": 163,
-      "hnComments": 47,
-      "trendingScore": 387,
+      "sourceUrl": "https://www.ownyourphone.org/",
+      "publishedAt": "2026-12-16T19:58:25.000Z",
+      "hnScore": 543,
+      "hnComments": 178,
+      "trendingScore": 1299,
       "isTrending": true
     },
     {
-      "id": "hn-50919789",
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "id": "hn-50924548",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "category": "Tech News",
-      "summary": "Decoupling the Unix Dynamic Linker from the C Library",
+      "summary": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://arxiv.org/abs/2612.23815",
-      "publishedAt": "2026-12-16T14:01:47.000Z",
+      "sourceUrl": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "publishedAt": "2026-12-16T19:19:40.000Z",
+      "hnScore": 285,
+      "hnComments": 80,
+      "trendingScore": 658,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50925298",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "category": "Tech News",
+      "summary": "Gemini Live 1 and Gemini Live Duplex 1",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "publishedAt": "2026-12-16T20:07:25.000Z",
+      "hnScore": 197,
+      "hnComments": 81,
+      "trendingScore": 496,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50924467",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "category": "Tech News",
+      "summary": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "publishedAt": "2026-12-16T19:15:05.000Z",
       "hnScore": 119,
-      "hnComments": 38,
-      "trendingScore": 286,
+      "hnComments": 73,
+      "trendingScore": 331,
       "isTrending": true
     },
     {
-      "id": "hn-50921426",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "id": "hn-50925118",
+      "title": "Xorg-Server 26.1.0",
       "category": "Tech News",
-      "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "summary": "Xorg-Server 26.1.0",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "publishedAt": "2026-12-16T15:54:59.000Z",
-      "hnScore": 120,
-      "hnComments": 27,
-      "trendingScore": 278,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50920909",
-      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
-      "category": "Tech News",
-      "summary": "Opensky – The best open-source alternative to OpenAI Skydive",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://github.com/saadkamal/opensky",
-      "publishedAt": "2026-12-16T15:19:06.000Z",
-      "hnScore": 103,
+      "sourceUrl": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "publishedAt": "2026-12-16T19:55:58.000Z",
+      "hnScore": 122,
       "hnComments": 35,
-      "trendingScore": 254,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50919046",
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "category": "Tech News",
-      "summary": "OpenAI: Dynamic Weird Machine Programming",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "publishedAt": "2026-12-16T13:05:07.000Z",
-      "hnScore": 45,
-      "hnComments": 21,
-      "trendingScore": 117,
+      "trendingScore": 284,
       "isTrending": false
     },
     {
-      "id": "hn-50921788",
-      "title": "Allstate has been attacked almost continuously by AI tools",
+      "id": "hn-50925648",
+      "title": "Muse Ember 1.1",
       "category": "Tech News",
-      "summary": "Allstate has been attacked almost continuously by AI tools",
+      "summary": "Muse Ember 1.1",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.allstate.com/serviceupdate",
-      "publishedAt": "2026-12-16T16:22:03.000Z",
-      "hnScore": 17,
-      "hnComments": 1,
-      "trendingScore": 35,
+      "sourceUrl": "https://dev.meta.ai/models/muse-ember",
+      "publishedAt": "2026-12-16T20:31:53.000Z",
+      "hnScore": 97,
+      "hnComments": 35,
+      "trendingScore": 238,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50927814",
+      "title": "I don't want your goddamn Claude output",
+      "category": "Tech News",
+      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude ",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50927814",
+      "publishedAt": "2026-12-16T23:28:40.000Z",
+      "hnScore": 39,
+      "hnComments": 5,
+      "trendingScore": 85,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50925121",
+      "title": "Upcoming Critical PHP Security Release",
+      "category": "Tech News",
+      "summary": "Upcoming Critical PHP Security Release",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.php.net/archive/2026.php",
+      "publishedAt": "2026-12-16T19:56:01.000Z",
+      "hnScore": 31,
+      "hnComments": 12,
+      "trendingScore": 77,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50927560",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "category": "Tech News",
+      "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://wisdomtable.ai/",
+      "publishedAt": "2026-12-16T23:02:25.000Z",
+      "hnScore": 21,
+      "hnComments": 3,
+      "trendingScore": 46,
       "isTrending": false
     },
     {
@@ -190,7 +241,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-16T16:48:34Z",
+      "publishedAt": "2026-12-16T23:49:37Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -206,7 +257,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-16T16:48:20Z",
+      "publishedAt": "2026-12-16T23:49:10Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -222,7 +273,43 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-16T16:13:37Z",
+      "publishedAt": "2026-12-16T21:17:47Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5276054",
+      "title": "Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!",
+      "category": "Developer Articles",
+      "summary": "We're excited to announce our newest challenge with OpenClaw!  Running through December 23, the...",
+      "tags": [
+        "devto",
+        "devchallenge",
+        "openclawchallenge",
+        "ai",
+        "openclaw",
+        "devchallenge"
+      ],
+      "sourceUrl": "https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c",
+      "publishedAt": "2026-12-16T20:01:51Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5286036",
+      "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
+      "category": "Developer Articles",
+      "summary": "Google's new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1.",
+      "tags": [
+        "devto",
+        "ai",
+        "googlecloud",
+        "gemini",
+        "agents",
+        "ai"
+      ],
+      "sourceUrl": "https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47",
+      "publishedAt": "2026-12-16T18:56:35Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -245,102 +332,18 @@
       "isTrending": false
     },
     {
-      "id": "devto-5178772",
-      "title": "No Flights Found, or Did One Search Source Never Answer?",
-      "category": "Developer Articles",
-      "summary": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
-      "tags": [
-        "devto",
-        "testing",
-        "ai",
-        "typescript",
-        "webdev",
-        "testing"
-      ],
-      "sourceUrl": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2",
-      "publishedAt": "2026-12-16T14:54:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5262294",
-      "title": "What Happens When 1,000 People Show Up?",
-      "category": "Developer Articles",
-      "summary": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
-      "tags": [
-        "devto",
-        "codenewbie",
-        "webperf",
-        "podcast",
-        "beginners",
-        "codenewbie"
-      ],
-      "sourceUrl": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
-      "publishedAt": "2026-12-16T14:07:03Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-36633370",
-      "title": "awesome-selfhosted",
+      "id": "gh-1073224795",
+      "title": "superpowers",
       "category": "Open-Source & Dev",
-      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "summary": "An agentic skills framework & software development methodology that works.",
       "tags": [
         "github",
         "popular",
+        "Shell",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-16T16:01:48Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-85077558",
-      "title": "developer-roadmap",
-      "category": "Open-Source & Dev",
-      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
-      "publishedAt": "2026-12-16T14:58:13Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5170133",
-      "title": "Welcome Thread - v406",
-      "category": "Developer Articles",
-      "summary": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "tags": [
-        "devto",
-        "welcome",
-        "welcome"
-      ],
-      "sourceUrl": "https://dev.to/devteam/welcome-thread-v406-4a3b",
-      "publishedAt": "2026-12-16T14:00:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5278455",
-      "title": "A multicloud control tower for AI agents: Backstage, AGNTCY and auto-discovery",
-      "category": "Developer Articles",
-      "summary": "AI agents appear in many places at once. We find them from the root of each cloud, publish them to a federated AGNTCY directory, and govern them from Backstage with Git as the desired state: four planes, one control tower, across Google Cloud and Azure.",
-      "tags": [
-        "devto",
-        "googlecloud",
-        "azure",
-        "ai",
-        "architecture",
-        "googlecloud"
-      ],
-      "sourceUrl": "https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn",
-      "publishedAt": "2026-12-16T12:59:43Z",
+      "sourceUrl": "https://github.com/obra/superpowers",
+      "publishedAt": "2026-12-16T18:56:55Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -359,17 +362,17 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 4
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 7
+      "count": 10
     },
     {
       "id": "developer-articles",
       "label": "Developer Articles",
-      "count": 5
+      "count": 3
     }
   ]
 }
