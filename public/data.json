@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-16T05:40:03.560Z",
+    "lastUpdated": "2026-12-16T16:49:08.617Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -12,159 +12,125 @@
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50913048",
-    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "id": "hn-50921547",
+    "title": "Gemini Titanium",
     "category": "Tech News",
-    "summary": "<a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintelligence.foundation&#x2F;protect-open-models&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...</a>",
+    "summary": "Gemini Titanium",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://openintelligence.foundation/protect-open-models/",
-    "publishedAt": "2026-12-16T00:36:57.000Z",
-    "hnScore": 586,
-    "hnComments": 230,
-    "trendingScore": 1437,
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "publishedAt": "2026-12-16T16:03:28.000Z",
+    "hnScore": 144,
+    "hnComments": 68,
+    "trendingScore": 387,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50912948",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "id": "hn-50920167",
+      "title": "Micron and Apple expand partnership with American-made memory",
       "category": "Tech News",
-      "summary": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "summary": "Micron and Apple expand partnership with American-made memory",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "publishedAt": "2026-12-16T00:26:59.000Z",
-      "hnScore": 416,
-      "hnComments": 86,
-      "trendingScore": 909,
+      "sourceUrl": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "publishedAt": "2026-12-16T14:29:14.000Z",
+      "hnScore": 163,
+      "hnComments": 47,
+      "trendingScore": 387,
       "isTrending": true
     },
     {
-      "id": "hn-50911482",
-      "title": "Gemini Decision 2",
+      "id": "hn-50919789",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
       "category": "Tech News",
-      "summary": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysis-decision-index\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...</a>",
+      "summary": "Decoupling the Unix Dynamic Linker from the C Library",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "publishedAt": "2026-12-15T22:07:20.000Z",
-      "hnScore": 318,
-      "hnComments": 93,
-      "trendingScore": 715,
+      "sourceUrl": "https://arxiv.org/abs/2612.23815",
+      "publishedAt": "2026-12-16T14:01:47.000Z",
+      "hnScore": 119,
+      "hnComments": 38,
+      "trendingScore": 286,
       "isTrending": true
     },
     {
-      "id": "hn-50912733",
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "id": "hn-50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "category": "Tech News",
-      "summary": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "publishedAt": "2026-12-16T00:03:43.000Z",
-      "hnScore": 81,
-      "hnComments": 64,
-      "trendingScore": 243,
+      "sourceUrl": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "publishedAt": "2026-12-16T15:54:59.000Z",
+      "hnScore": 120,
+      "hnComments": 27,
+      "trendingScore": 278,
       "isTrending": true
     },
     {
-      "id": "hn-50914441",
-      "title": "AI attack tools are making margin calls on tech debt",
+      "id": "hn-50920909",
+      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
       "category": "Tech News",
-      "summary": "AI attack tools are making margin calls on tech debt",
+      "summary": "Opensky – The best open-source alternative to OpenAI Skydive",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "publishedAt": "2026-12-16T03:26:39.000Z",
-      "hnScore": 85,
-      "hnComments": 49,
-      "trendingScore": 238,
+      "sourceUrl": "https://github.com/saadkamal/opensky",
+      "publishedAt": "2026-12-16T15:19:06.000Z",
+      "hnScore": 103,
+      "hnComments": 35,
+      "trendingScore": 254,
       "isTrending": true
     },
     {
-      "id": "hn-50913660",
-      "title": "Way faster lossless compression with LLMs",
+      "id": "hn-50919046",
+      "title": "OpenAI: Dynamic Weird Machine Programming",
       "category": "Tech News",
-      "summary": "Way faster lossless compression with LLMs",
+      "summary": "OpenAI: Dynamic Weird Machine Programming",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "publishedAt": "2026-12-16T01:42:12.000Z",
-      "hnScore": 83,
-      "hnComments": 30,
-      "trendingScore": 202,
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "publishedAt": "2026-12-16T13:05:07.000Z",
+      "hnScore": 45,
+      "hnComments": 21,
+      "trendingScore": 117,
       "isTrending": false
     },
     {
-      "id": "hn-50914597",
-      "title": "MacKenzie Scott donates $1B to Feeding America",
+      "id": "hn-50921788",
+      "title": "Allstate has been attacked almost continuously by AI tools",
       "category": "Tech News",
-      "summary": "MacKenzie Scott donates $1B to Feeding America",
+      "summary": "Allstate has been attacked almost continuously by AI tools",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-      "publishedAt": "2026-12-16T03:48:44.000Z",
-      "hnScore": 65,
-      "hnComments": 32,
-      "trendingScore": 175,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50915069",
-      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-      "category": "Tech News",
-      "summary": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "publishedAt": "2026-12-16T04:54:00.000Z",
-      "hnScore": 23,
-      "hnComments": 15,
-      "trendingScore": 68,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50914988",
-      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "category": "Tech News",
-      "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc t",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://sparkyniner.github.io/undertone/",
-      "publishedAt": "2026-12-16T04:43:43.000Z",
-      "hnScore": 7,
+      "sourceUrl": "https://www.allstate.com/serviceupdate",
+      "publishedAt": "2026-12-16T16:22:03.000Z",
+      "hnScore": 17,
       "hnComments": 1,
-      "trendingScore": 15,
+      "trendingScore": 35,
       "isTrending": false
     },
     {
@@ -224,7 +190,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-16T05:39:23Z",
+      "publishedAt": "2026-12-16T16:48:34Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -240,7 +206,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-16T05:37:43Z",
+      "publishedAt": "2026-12-16T16:48:20Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -256,91 +222,125 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-16T04:47:50Z",
+      "publishedAt": "2026-12-16T16:13:37Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5178768",
-      "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
+      "id": "devto-5257997",
+      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
       "category": "Developer Articles",
-      "summary": "Cypress accepted my command to run a broken spec. The command exited with code zero. A moment later...",
+      "summary": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-adk 2.16.1, with every count computed in code and a 95% range on every pass rate.",
       "tags": [
         "devto",
-        "cypress",
+        "adk",
+        "gemini",
+        "python",
+        "ai",
+        "adk"
+      ],
+      "sourceUrl": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
+      "publishedAt": "2026-12-16T15:30:02Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5178772",
+      "title": "No Flights Found, or Did One Search Source Never Answer?",
+      "category": "Developer Articles",
+      "summary": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
+      "tags": [
+        "devto",
         "testing",
+        "ai",
+        "typescript",
         "webdev",
-        "debugging",
-        "cypress"
+        "testing"
       ],
-      "sourceUrl": "https://dev.to/gde/how-do-you-diagnose-a-headless-cypress-session-that-never-reaches-a-test-43d3",
-      "publishedAt": "2026-12-15T14:54:00Z",
+      "sourceUrl": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2",
+      "publishedAt": "2026-12-16T14:54:00Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5264967",
-      "title": "Top 7 Featured DEV Posts of the Week",
+      "id": "devto-5262294",
+      "title": "What Happens When 1,000 People Show Up?",
       "category": "Developer Articles",
-      "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "summary": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
       "tags": [
         "devto",
-        "top7",
-        "discuss",
-        "top7"
+        "codenewbie",
+        "webperf",
+        "podcast",
+        "beginners",
+        "codenewbie"
       ],
-      "sourceUrl": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
-      "publishedAt": "2026-12-15T13:00:00Z",
+      "sourceUrl": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+      "publishedAt": "2026-12-16T14:07:03Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5268294",
-      "title": "Help us Develop a Resource List API for Developers!",
-      "category": "Developer Articles",
-      "summary": "This is a re-upload since there were issues on dev.to when publishing. To those who are trying to...",
-      "tags": [
-        "devto",
-        "discuss",
-        "community",
-        "api",
-        "opensource",
-        "discuss"
-      ],
-      "sourceUrl": "https://dev.to/devengers/help-us-develop-a-resource-list-api-for-developers-16hm",
-      "publishedAt": "2026-12-15T11:00:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1136590548",
-      "title": "ECC",
+      "id": "gh-36633370",
+      "title": "awesome-selfhosted",
       "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "tags": [
         "github",
         "popular",
-        "JavaScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-16T02:51:03Z",
+      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "publishedAt": "2026-12-16T16:01:48Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-1073224795",
-      "title": "superpowers",
+      "id": "gh-85077558",
+      "title": "developer-roadmap",
       "category": "Open-Source & Dev",
-      "summary": "An agentic skills framework & software development methodology that works.",
+      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "tags": [
         "github",
         "popular",
-        "Shell",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/obra/superpowers",
-      "publishedAt": "2026-12-15T23:21:03Z",
+      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
+      "publishedAt": "2026-12-16T14:58:13Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5170133",
+      "title": "Welcome Thread - v406",
+      "category": "Developer Articles",
+      "summary": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
+      "tags": [
+        "devto",
+        "welcome",
+        "welcome"
+      ],
+      "sourceUrl": "https://dev.to/devteam/welcome-thread-v406-4a3b",
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5278455",
+      "title": "A multicloud control tower for AI agents: Backstage, AGNTCY and auto-discovery",
+      "category": "Developer Articles",
+      "summary": "AI agents appear in many places at once. We find them from the root of each cloud, publish them to a federated AGNTCY directory, and govern them from Backstage with Git as the desired state: four planes, one control tower, across Google Cloud and Azure.",
+      "tags": [
+        "devto",
+        "googlecloud",
+        "azure",
+        "ai",
+        "architecture",
+        "googlecloud"
+      ],
+      "sourceUrl": "https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn",
+      "publishedAt": "2026-12-16T12:59:43Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -364,12 +364,12 @@
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 7
     },
     {
       "id": "developer-articles",
       "label": "Developer Articles",
-      "count": 3
+      "count": 5
     }
   ]
 }
