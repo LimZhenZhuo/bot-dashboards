@@ -1,197 +1,214 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-15T09:40:52.868Z",
+    "lastUpdated": "2026-12-16T05:40:03.560Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 6,
+    "openSourceReleases": 5,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50895017",
-    "title": "Skydive",
+    "id": "hn-50913048",
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
     "category": "Tech News",
-    "summary": "Skydive",
+    "summary": "<a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintelligence.foundation&#x2F;protect-open-models&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...</a>",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://openai.com/index/meet-skydive/",
-    "publishedAt": "2026-12-14T19:02:44.000Z",
-    "hnScore": 1406,
-    "hnComments": 1189,
-    "trendingScore": 3895,
+    "sourceUrl": "https://openintelligence.foundation/protect-open-models/",
+    "publishedAt": "2026-12-16T00:36:57.000Z",
+    "hnScore": 586,
+    "hnComments": 230,
+    "trendingScore": 1437,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50899404",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "id": "hn-50912948",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "category": "Tech News",
-      "summary": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "publishedAt": "2026-12-15T00:41:50.000Z",
-      "hnScore": 598,
-      "hnComments": 267,
-      "trendingScore": 1447,
+      "sourceUrl": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "publishedAt": "2026-12-16T00:26:59.000Z",
+      "hnScore": 416,
+      "hnComments": 86,
+      "trendingScore": 909,
       "isTrending": true
     },
     {
-      "id": "hn-50895419",
-      "title": "Technical Review at Oxide",
+      "id": "hn-50911482",
+      "title": "Gemini Decision 2",
       "category": "Tech News",
-      "summary": "Technical Review at Oxide",
+      "summary": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysis-decision-index\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...</a>",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://rfd.shared.oxide.computer/rfd/0801",
-      "publishedAt": "2026-12-14T19:25:33.000Z",
-      "hnScore": 363,
-      "hnComments": 109,
-      "trendingScore": 757,
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "publishedAt": "2026-12-15T22:07:20.000Z",
+      "hnScore": 318,
+      "hnComments": 93,
+      "trendingScore": 715,
       "isTrending": true
     },
     {
-      "id": "hn-50896804",
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "id": "hn-50912733",
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
       "category": "Tech News",
-      "summary": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "summary": "Hospital closures cut patient mortality by shifting patients to better hospitals",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/ds-kimi/keytremor",
-      "publishedAt": "2026-12-14T20:43:21.000Z",
-      "hnScore": 324,
-      "hnComments": 96,
-      "trendingScore": 685,
+      "sourceUrl": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "publishedAt": "2026-12-16T00:03:43.000Z",
+      "hnScore": 81,
+      "hnComments": 64,
+      "trendingScore": 243,
       "isTrending": true
     },
     {
-      "id": "hn-50897197",
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "id": "hn-50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
       "category": "Tech News",
-      "summary": "Unauthorized access to the information system of France's Ministry of Finance",
+      "summary": "AI attack tools are making margin calls on tech debt",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "publishedAt": "2026-12-14T21:12:33.000Z",
-      "hnScore": 226,
-      "hnComments": 57,
-      "trendingScore": 468,
+      "sourceUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "publishedAt": "2026-12-16T03:26:39.000Z",
+      "hnScore": 85,
+      "hnComments": 49,
+      "trendingScore": 238,
       "isTrending": true
     },
     {
-      "id": "hn-50899866",
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "id": "hn-50913660",
+      "title": "Way faster lossless compression with LLMs",
       "category": "Tech News",
-      "summary": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "summary": "Way faster lossless compression with LLMs",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://taggart-tech.com/edge/",
-      "publishedAt": "2026-12-15T01:44:10.000Z",
-      "hnScore": 102,
-      "hnComments": 40,
-      "trendingScore": 242,
+      "sourceUrl": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "publishedAt": "2026-12-16T01:42:12.000Z",
+      "hnScore": 83,
+      "hnComments": 30,
+      "trendingScore": 202,
       "isTrending": false
     },
     {
-      "id": "hn-50902382",
-      "title": "Beal's Conjecture Solved [pdf]",
+      "id": "hn-50914597",
+      "title": "MacKenzie Scott donates $1B to Feeding America",
       "category": "Tech News",
-      "summary": "Beal's Conjecture Solved [pdf]",
+      "summary": "MacKenzie Scott donates $1B to Feeding America",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-      "publishedAt": "2026-12-15T08:37:12.000Z",
-      "hnScore": 35,
-      "hnComments": 17,
-      "trendingScore": 94,
+      "sourceUrl": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+      "publishedAt": "2026-12-16T03:48:44.000Z",
+      "hnScore": 65,
+      "hnComments": 32,
+      "trendingScore": 175,
       "isTrending": false
     },
     {
-      "id": "hn-50901760",
-      "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+      "id": "hn-50915069",
+      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
       "category": "Tech News",
-      "summary": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+      "summary": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-      "publishedAt": "2026-12-15T06:54:54.000Z",
-      "hnScore": 17,
-      "hnComments": 22,
-      "trendingScore": 65,
+      "sourceUrl": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "publishedAt": "2026-12-16T04:54:00.000Z",
+      "hnScore": 23,
+      "hnComments": 15,
+      "trendingScore": 68,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.22962v1",
-      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "id": "hn-50914988",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "category": "Tech News",
+      "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc t",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://sparkyniner.github.io/undertone/",
+      "publishedAt": "2026-12-16T04:43:43.000Z",
+      "hnScore": 7,
+      "hnComments": 1,
+      "trendingScore": 15,
+      "isTrending": false
+    },
+    {
+      "id": "arxiv-2612.25148v1",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
       "category": "Research Papers",
-      "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant s",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.22962v1",
-      "publishedAt": "2026-12-14T18:59:51Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.25148v1",
+      "publishedAt": "2026-12-15T18:59:39Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.22960v1",
-      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "id": "arxiv-2612.25145v1",
+      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
       "category": "Research Papers",
-      "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving",
+      "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no sig",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.22960v1",
-      "publishedAt": "2026-12-14T18:59:41Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.25145v1",
+      "publishedAt": "2026-12-15T18:59:02Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.22959v1",
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "id": "arxiv-2612.25144v1",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
       "category": "Research Papers",
-      "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. Ho",
+      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.22959v1",
-      "publishedAt": "2026-12-14T18:59:36Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.25144v1",
+      "publishedAt": "2026-12-15T18:59:02Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -207,109 +224,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-15T09:40:45Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1136590548",
-      "title": "ECC",
-      "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "tags": [
-        "github",
-        "popular",
-        "JavaScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-15T09:34:51Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1148788086",
-      "title": "skills",
-      "category": "Open-Source & Dev",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "tags": [
-        "github",
-        "popular",
-        "Shell",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/mattpocock/skills",
-      "publishedAt": "2026-12-15T09:21:39Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5264173",
-      "title": "Command-Z: Undo for AI Agents on Google Cloud",
-      "category": "Developer Articles",
-      "summary": "Most cloud infrastructure was built for human users, not AI agents. Why reversibility matters, why database rollback isn't enough, and how per-run undo holds up on Google Cloud.",
-      "tags": [
-        "devto",
-        "ai",
-        "googlecloud",
-        "agents",
-        "opensource",
-        "ai"
-      ],
-      "sourceUrl": "https://dev.to/googleai/command-z-undo-for-ai-agents-on-google-cloud-8h4",
-      "publishedAt": "2026-12-14T15:59:57Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5178691",
-      "title": "Trace One Agent Decision Back to Two Independent Events",
-      "category": "Developer Articles",
-      "summary": "A flight changes gates. Separately, a travel policy changes who needs assistance. One decision...",
-      "tags": [
-        "devto",
-        "observability",
-        "opentelemetry",
-        "typescript",
-        "ai",
-        "observability"
-      ],
-      "sourceUrl": "https://dev.to/gde/trace-one-agent-decision-back-to-two-independent-events-2loe",
-      "publishedAt": "2026-12-14T14:53:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5241554",
-      "title": "With Thinking On, Gemma 4 E2B Reads Diagrams Like E4B on an 8 GB GPU",
-      "category": "Developer Articles",
-      "summary": "With thinking on, Gemma 4 E2B answered 348 of 500 AI2D diagram questions on an 8 GB RTX 3050, against 235 with it off and level with E4B's 346. The 12B gains on charts, 318 against 285, but on diagrams it thought until the limit on 106 questions.",
-      "tags": [
-        "devto",
-        "gemma",
-        "llm",
-        "vision",
-        "reasoning",
-        "gemma"
-      ],
-      "sourceUrl": "https://dev.to/gde/with-thinking-on-gemma-4-e2b-reads-diagrams-like-e4b-on-an-8-gb-gpu-52c0",
-      "publishedAt": "2026-12-14T14:49:10Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
-      "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-15T08:54:39Z",
+      "publishedAt": "2026-12-16T05:39:23Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -325,23 +240,107 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-15T07:21:05Z",
+      "publishedAt": "2026-12-16T05:37:43Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-13491895",
-      "title": "free-programming-books",
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
       "category": "Open-Source & Dev",
-      "summary": ":books: Freely available programming books",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "tags": [
         "github",
         "popular",
-        "Python",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
-      "publishedAt": "2026-12-15T03:03:35Z",
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-16T04:47:50Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5178768",
+      "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
+      "category": "Developer Articles",
+      "summary": "Cypress accepted my command to run a broken spec. The command exited with code zero. A moment later...",
+      "tags": [
+        "devto",
+        "cypress",
+        "testing",
+        "webdev",
+        "debugging",
+        "cypress"
+      ],
+      "sourceUrl": "https://dev.to/gde/how-do-you-diagnose-a-headless-cypress-session-that-never-reaches-a-test-43d3",
+      "publishedAt": "2026-12-15T14:54:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5264967",
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "category": "Developer Articles",
+      "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "tags": [
+        "devto",
+        "top7",
+        "discuss",
+        "top7"
+      ],
+      "sourceUrl": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+      "publishedAt": "2026-12-15T13:00:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5268294",
+      "title": "Help us Develop a Resource List API for Developers!",
+      "category": "Developer Articles",
+      "summary": "This is a re-upload since there were issues on dev.to when publishing. To those who are trying to...",
+      "tags": [
+        "devto",
+        "discuss",
+        "community",
+        "api",
+        "opensource",
+        "discuss"
+      ],
+      "sourceUrl": "https://dev.to/devengers/help-us-develop-a-resource-list-api-for-developers-16hm",
+      "publishedAt": "2026-12-15T11:00:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-16T02:51:03Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1073224795",
+      "title": "superpowers",
+      "category": "Open-Source & Dev",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "tags": [
+        "github",
+        "popular",
+        "Shell",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/obra/superpowers",
+      "publishedAt": "2026-12-15T23:21:03Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -360,12 +359,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 6
+      "count": 5
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 8
+      "count": 9
     },
     {
       "id": "developer-articles",
