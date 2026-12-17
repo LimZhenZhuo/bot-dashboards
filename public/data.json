@@ -1,153 +1,170 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-17T12:34:41.036Z",
+    "lastUpdated": "2026-12-17T21:52:35.511Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 6,
+    "openSourceReleases": 5,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50927980",
-    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "id": "hn-50936183",
+    "title": "Bill C-22's passage is a generational mistake",
     "category": "Tech News",
-    "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever",
+    "summary": "See also <a href=\"https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-c",
     "tags": [
       "hackernews",
       "tech",
-      "discussion",
+      "link",
       "featured"
     ],
-    "sourceUrl": "https://news.ycombinator.com/item?id=50927980",
-    "publishedAt": "2026-12-16T23:44:46.000Z",
-    "hnScore": 1804,
-    "hnComments": 695,
-    "trendingScore": 4029,
+    "sourceUrl": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "publishedAt": "2026-12-17T14:24:52.000Z",
+    "hnScore": 1077,
+    "hnComments": 292,
+    "trendingScore": 2391,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50925154",
-      "title": "Own Your Phone",
+      "id": "hn-50936753",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
       "category": "Tech News",
-      "summary": "Own Your Phone",
+      "summary": "Goodbye Electron: Native desktop and web on Rune",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.ownyourphone.org/",
-      "publishedAt": "2026-12-16T19:58:25.000Z",
-      "hnScore": 1368,
-      "hnComments": 371,
-      "trendingScore": 2723,
+      "sourceUrl": "https://opencode.ai/changelog/v2.6.0",
+      "publishedAt": "2026-12-17T15:01:06.000Z",
+      "hnScore": 713,
+      "hnComments": 397,
+      "trendingScore": 1877,
       "isTrending": true
     },
     {
-      "id": "hn-50928210",
-      "title": "Linux privilege escalation on every kernel from v4.20",
+      "id": "hn-50940325",
+      "title": "Mistral 5 Nano and Flash",
       "category": "Tech News",
-      "summary": "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap</a>",
+      "summary": "Mistral 5 Nano and Flash",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://seclists.org/oss-sec/2026/q4/1214",
-      "publishedAt": "2026-12-17T00:04:32.000Z",
-      "hnScore": 483,
-      "hnComments": 186,
-      "trendingScore": 1083,
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "hnScore": 592,
+      "hnComments": 188,
+      "trendingScore": 1415,
       "isTrending": true
     },
     {
-      "id": "hn-50926931",
-      "title": "Windscribe Is Leaving Canada",
+      "id": "hn-50938868",
+      "title": "Claude Conjectures",
       "category": "Tech News",
-      "summary": "Windscribe Is Leaving Canada",
+      "summary": "Claude Conjectures",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "publishedAt": "2026-12-16T22:05:48.000Z",
-      "hnScore": 527,
-      "hnComments": 107,
-      "trendingScore": 1031,
+      "sourceUrl": "https://www.anthropic.com/conjectures",
+      "publishedAt": "2026-12-17T17:05:34.000Z",
+      "hnScore": 380,
+      "hnComments": 218,
+      "trendingScore": 1033,
       "isTrending": true
     },
     {
-      "id": "hn-50927560",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "id": "hn-50939439",
+      "title": "1Password autofill leaked name, email and partial card numbers",
       "category": "Tech News",
-      "summary": "Hi HN. I&#x27;m 80. Over a long life I&#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&#x27;s lineage. I&#x27;m not a programmer. I built this over a few months on my iPad, by talking it through w",
+      "summary": "1Password autofill leaked name, email and partial card numbers",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://wisdomtable.ai/",
-      "publishedAt": "2026-12-16T23:02:25.000Z",
-      "hnScore": 343,
-      "hnComments": 89,
-      "trendingScore": 704,
+      "sourceUrl": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "publishedAt": "2026-12-17T17:43:42.000Z",
+      "hnScore": 188,
+      "hnComments": 94,
+      "trendingScore": 495,
       "isTrending": true
     },
     {
-      "id": "hn-50933107",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "id": "hn-50942394",
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
       "category": "Tech News",
-      "summary": "My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already a",
+      "summary": "9.6 CVE in RedHat's Keycloak actively being exploited",
       "tags": [
         "hackernews",
         "tech",
-        "discussion"
+        "link"
       ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50933107",
-      "publishedAt": "2026-12-17T09:18:12.000Z",
-      "hnScore": 214,
-      "hnComments": 95,
-      "trendingScore": 551,
+      "sourceUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "publishedAt": "2026-12-17T20:44:55.000Z",
+      "hnScore": 95,
+      "hnComments": 18,
+      "trendingScore": 214,
       "isTrending": false
     },
     {
-      "id": "hn-50928992",
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "id": "hn-50940786",
+      "title": "Mojo v1.3.0",
       "category": "Tech News",
-      "summary": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "summary": "Mojo v1.3.0",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "publishedAt": "2026-12-17T01:12:08.000Z",
-      "hnScore": 221,
-      "hnComments": 57,
-      "trendingScore": 465,
+      "sourceUrl": "https://mojolang.org/releases/v1.3.0/",
+      "publishedAt": "2026-12-17T19:02:31.000Z",
+      "hnScore": 64,
+      "hnComments": 21,
+      "trendingScore": 155,
       "isTrending": false
     },
     {
-      "id": "hn-50933620",
-      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "id": "hn-50943084",
+      "title": "AI companies said the quiet part out loud",
       "category": "Tech News",
-      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I&#x27;m wondering if nation states or regular cybercriminals will use the break to see how much they can get away with.<p>Anyone else nervous for the per",
+      "summary": "AI companies said the quiet part out loud",
       "tags": [
         "hackernews",
         "tech",
-        "discussion"
+        "link"
       ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50933620",
-      "publishedAt": "2026-12-17T10:19:50.000Z",
-      "hnScore": 82,
-      "hnComments": 103,
-      "trendingScore": 311,
+      "sourceUrl": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "publishedAt": "2026-12-17T21:33:07.000Z",
+      "hnScore": 23,
+      "hnComments": 4,
+      "trendingScore": 52,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50942629",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "category": "Tech News",
+      "summary": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.workatastartup.com/jobs/131519",
+      "publishedAt": "2026-12-17T21:00:10.000Z",
+      "hnScore": 1,
+      "hnComments": 0,
+      "trendingScore": 2,
       "isTrending": false
     },
     {
@@ -196,22 +213,6 @@
       "isTrending": false
     },
     {
-      "id": "gh-1209966933",
-      "title": "rea",
-      "category": "Open-Source & Dev",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-17T12:34:30Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
       "id": "gh-1103012935",
       "title": "openclaw",
       "category": "Open-Source & Dev",
@@ -223,93 +224,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-17T12:34:24Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1136590548",
-      "title": "ECC",
-      "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "tags": [
-        "github",
-        "popular",
-        "JavaScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-17T12:01:39Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5276054",
-      "title": "Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!",
-      "category": "Developer Articles",
-      "summary": "We're excited to announce our newest challenge with OpenClaw!  Running through December 23, the...",
-      "tags": [
-        "devto",
-        "devchallenge",
-        "openclawchallenge",
-        "ai",
-        "openclaw",
-        "devchallenge"
-      ],
-      "sourceUrl": "https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c",
-      "publishedAt": "2026-12-16T20:01:51Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5286036",
-      "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
-      "category": "Developer Articles",
-      "summary": "Google's new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1.",
-      "tags": [
-        "devto",
-        "ai",
-        "googlecloud",
-        "gemini",
-        "agents",
-        "ai"
-      ],
-      "sourceUrl": "https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47",
-      "publishedAt": "2026-12-16T18:56:35Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5257997",
-      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
-      "category": "Developer Articles",
-      "summary": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-adk 2.16.1, with every count computed in code and a 95% range on every pass rate.",
-      "tags": [
-        "devto",
-        "adk",
-        "gemini",
-        "python",
-        "ai",
-        "adk"
-      ],
-      "sourceUrl": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
-      "publishedAt": "2026-12-16T15:30:02Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1148788086",
-      "title": "skills",
-      "category": "Open-Source & Dev",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "tags": [
-        "github",
-        "popular",
-        "Shell",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/mattpocock/skills",
-      "publishedAt": "2026-12-17T12:00:34Z",
+      "publishedAt": "2026-12-17T21:52:17Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -325,23 +240,109 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-17T08:23:45Z",
+      "publishedAt": "2026-12-17T20:46:57Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-13491895",
-      "title": "free-programming-books",
+      "id": "gh-54346799",
+      "title": "public-apis",
       "category": "Open-Source & Dev",
-      "summary": ":books: Freely available programming books",
+      "summary": "A collective list of free APIs",
       "tags": [
         "github",
         "popular",
         "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
-      "publishedAt": "2026-12-17T04:14:19Z",
+      "sourceUrl": "https://github.com/public-apis/public-apis",
+      "publishedAt": "2026-12-17T18:44:15Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5295013",
+      "title": "How to generate a parallax game with Gemini Nano Banana and Antigravity",
+      "category": "Developer Articles",
+      "summary": "Building a 16-bit parallax game using Gemini Nano Banana 3 SVG layering and Google Antigravity.",
+      "tags": [
+        "devto",
+        "gemini",
+        "antigravity",
+        "nanobanana",
+        "gamedev",
+        "gemini"
+      ],
+      "sourceUrl": "https://dev.to/googleai/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-5djg",
+      "publishedAt": "2026-12-17T16:31:16Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5178814",
+      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+      "category": "Developer Articles",
+      "summary": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
+      "tags": [
+        "devto",
+        "ai",
+        "gemini",
+        "testing",
+        "typescript",
+        "ai"
+      ],
+      "sourceUrl": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+      "publishedAt": "2026-12-17T14:55:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5287441",
+      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+      "category": "Developer Articles",
+      "summary": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI.",
+      "tags": [
+        "devto",
+        "gemini",
+        "adk",
+        "ai",
+        "machinelearning",
+        "gemini"
+      ],
+      "sourceUrl": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+      "publishedAt": "2026-12-16T22:04:09Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1209966933",
+      "title": "rea",
+      "category": "Open-Source & Dev",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-17T17:20:44Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-17T16:35:03Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -360,12 +361,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 6
+      "count": 5
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 8
+      "count": 9
     },
     {
       "id": "developer-articles",
