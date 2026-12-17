@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-16T23:50:01.745Z",
+    "lastUpdated": "2026-12-17T05:02:23.794Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -12,30 +12,30 @@
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50924202",
-    "title": "The end of Anna's Archive",
+    "id": "hn-50927980",
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
     "category": "Tech News",
-    "summary": "The end of Anna's Archive",
+    "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever",
     "tags": [
       "hackernews",
       "tech",
-      "link",
+      "discussion",
       "featured"
     ],
-    "sourceUrl": "https://annas-archive.gl/",
-    "publishedAt": "2026-12-16T18:58:40.000Z",
-    "hnScore": 2013,
-    "hnComments": 454,
-    "trendingScore": 4469,
+    "sourceUrl": "https://news.ycombinator.com/item?id=50927980",
+    "publishedAt": "2026-12-16T23:44:46.000Z",
+    "hnScore": 826,
+    "hnComments": 328,
+    "trendingScore": 2026,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
       "id": "hn-50925154",
-      "title": "Own Your Phone Initiative",
+      "title": "Own Your Phone",
       "category": "Tech News",
-      "summary": "Own Your Phone Initiative",
+      "summary": "Own Your Phone",
       "tags": [
         "hackernews",
         "tech",
@@ -43,9 +43,9 @@
       ],
       "sourceUrl": "https://www.ownyourphone.org/",
       "publishedAt": "2026-12-16T19:58:25.000Z",
-      "hnScore": 543,
-      "hnComments": 178,
-      "trendingScore": 1299,
+      "hnScore": 863,
+      "hnComments": 256,
+      "trendingScore": 1911,
       "isTrending": true
     },
     {
@@ -60,9 +60,9 @@
       ],
       "sourceUrl": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
       "publishedAt": "2026-12-16T19:19:40.000Z",
-      "hnScore": 285,
-      "hnComments": 80,
-      "trendingScore": 658,
+      "hnScore": 387,
+      "hnComments": 110,
+      "trendingScore": 844,
       "isTrending": true
     },
     {
@@ -77,78 +77,27 @@
       ],
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "publishedAt": "2026-12-16T20:07:25.000Z",
-      "hnScore": 197,
-      "hnComments": 81,
-      "trendingScore": 496,
+      "hnScore": 267,
+      "hnComments": 105,
+      "trendingScore": 627,
       "isTrending": true
     },
     {
-      "id": "hn-50924467",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "id": "hn-50928210",
+      "title": "Linux privilege escalation on every kernel from v4.20",
       "category": "Tech News",
-      "summary": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "summary": "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap</a>",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "publishedAt": "2026-12-16T19:15:05.000Z",
-      "hnScore": 119,
-      "hnComments": 73,
-      "trendingScore": 331,
+      "sourceUrl": "https://seclists.org/oss-sec/2026/q4/1214",
+      "publishedAt": "2026-12-17T00:04:32.000Z",
+      "hnScore": 226,
+      "hnComments": 71,
+      "trendingScore": 530,
       "isTrending": true
-    },
-    {
-      "id": "hn-50925118",
-      "title": "Xorg-Server 26.1.0",
-      "category": "Tech News",
-      "summary": "Xorg-Server 26.1.0",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "publishedAt": "2026-12-16T19:55:58.000Z",
-      "hnScore": 122,
-      "hnComments": 35,
-      "trendingScore": 284,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50925648",
-      "title": "Muse Ember 1.1",
-      "category": "Tech News",
-      "summary": "Muse Ember 1.1",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://dev.meta.ai/models/muse-ember",
-      "publishedAt": "2026-12-16T20:31:53.000Z",
-      "hnScore": 97,
-      "hnComments": 35,
-      "trendingScore": 238,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50927814",
-      "title": "I don't want your goddamn Claude output",
-      "category": "Tech News",
-      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude ",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50927814",
-      "publishedAt": "2026-12-16T23:28:40.000Z",
-      "hnScore": 39,
-      "hnComments": 5,
-      "trendingScore": 85,
-      "isTrending": false
     },
     {
       "id": "hn-50925121",
@@ -162,16 +111,16 @@
       ],
       "sourceUrl": "https://www.php.net/archive/2026.php",
       "publishedAt": "2026-12-16T19:56:01.000Z",
-      "hnScore": 31,
-      "hnComments": 12,
-      "trendingScore": 77,
+      "hnScore": 181,
+      "hnComments": 113,
+      "trendingScore": 481,
       "isTrending": false
     },
     {
       "id": "hn-50927560",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "category": "Tech News",
-      "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary": "Hi HN. I&#x27;m 80. Over a long life I&#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&#x27;s lineage. I&#x27;m not a programmer. I built this over a few months on my iPad, by talking it through w",
       "tags": [
         "hackernews",
         "tech",
@@ -179,53 +128,104 @@
       ],
       "sourceUrl": "https://wisdomtable.ai/",
       "publishedAt": "2026-12-16T23:02:25.000Z",
-      "hnScore": 21,
+      "hnScore": 196,
+      "hnComments": 45,
+      "trendingScore": 431,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50926931",
+      "title": "Windscribe Is Leaving Canada",
+      "category": "Tech News",
+      "summary": "Windscribe Is Leaving Canada",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "publishedAt": "2026-12-16T22:05:48.000Z",
+      "hnScore": 202,
+      "hnComments": 22,
+      "trendingScore": 405,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50928992",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "category": "Tech News",
+      "summary": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "publishedAt": "2026-12-17T01:12:08.000Z",
+      "hnScore": 91,
+      "hnComments": 11,
+      "trendingScore": 191,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50929378",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "category": "Tech News",
+      "summary": "A woman buried in France 23k years ago carried Siberian DNA",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "publishedAt": "2026-12-17T01:49:38.000Z",
+      "hnScore": 29,
       "hnComments": 3,
-      "trendingScore": 46,
+      "trendingScore": 60,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.25148v1",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "id": "arxiv-2612.26367v1",
+      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
       "category": "Research Papers",
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr",
+      "summary": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models.",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.25148v1",
-      "publishedAt": "2026-12-15T18:59:39Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.26367v1",
+      "publishedAt": "2026-12-16T11:06:54Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.25145v1",
-      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+      "id": "arxiv-2612.26362v1",
+      "title": "EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
       "category": "Research Papers",
-      "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no sig",
+      "summary": "Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate robotic assistance. During collaborative manipulation, task-directed human behavior provides visual cues about unexpressed assistance needs. In dynamic workspaces, background motion can obscure task-",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.25145v1",
-      "publishedAt": "2026-12-15T18:59:02Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.26362v1",
+      "publishedAt": "2026-12-16T11:01:12Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.25144v1",
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "id": "arxiv-2612.26359v1",
+      "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
       "category": "Research Papers",
-      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon",
+      "summary": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation perturbs and recombines expressions at random. Large language models (LLMs) offer a way to make this searc",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.25144v1",
-      "publishedAt": "2026-12-15T18:59:02Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.26359v1",
+      "publishedAt": "2026-12-16T10:59:22Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -241,7 +241,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-16T23:49:37Z",
+      "publishedAt": "2026-12-17T04:57:25Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -257,7 +257,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-16T23:49:10Z",
+      "publishedAt": "2026-12-17T04:54:03Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -273,7 +273,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-16T21:17:47Z",
+      "publishedAt": "2026-12-17T04:31:14Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -332,18 +332,18 @@
       "isTrending": false
     },
     {
-      "id": "gh-1073224795",
-      "title": "superpowers",
+      "id": "gh-13491895",
+      "title": "free-programming-books",
       "category": "Open-Source & Dev",
-      "summary": "An agentic skills framework & software development methodology that works.",
+      "summary": ":books: Freely available programming books",
       "tags": [
         "github",
         "popular",
-        "Shell",
+        "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/obra/superpowers",
-      "publishedAt": "2026-12-16T18:56:55Z",
+      "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
+      "publishedAt": "2026-12-17T04:14:19Z",
       "trendingScore": 0,
       "isTrending": false
     }
