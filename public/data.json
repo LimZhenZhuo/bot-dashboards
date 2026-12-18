@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-18T12:09:59.653Z",
+    "lastUpdated": "2026-12-18T21:41:22.415Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -12,142 +12,142 @@
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50947153",
-    "title": "The Hacker News community in your city",
+    "id": "hn-50953587",
+    "title": "Gemini Helium",
     "category": "Tech News",
-    "summary": "Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125</a> - Sept 2024 (372 comments)",
+    "summary": "Gemini Helium",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://meet.hn",
-    "publishedAt": "2026-12-18T04:55:30.000Z",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "publishedAt": "2026-12-18T16:33:12.000Z",
     "hnScore": 487,
-    "hnComments": 161,
-    "trendingScore": 1124,
+    "hnComments": 417,
+    "trendingScore": 1514,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50947421",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "id": "hn-50955002",
+      "title": "Anna's Archive Torrent Swarm Triage",
       "category": "Tech News",
-      "summary": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "summary": "Anna's Archive Torrent Swarm Triage",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/jonathanmuller/NoModem",
-      "publishedAt": "2026-12-18T05:40:48.000Z",
-      "hnScore": 312,
-      "hnComments": 84,
-      "trendingScore": 699,
+      "sourceUrl": "https://project-elyx.github.io/ATor/",
+      "publishedAt": "2026-12-18T18:06:01.000Z",
+      "hnScore": 616,
+      "hnComments": 200,
+      "trendingScore": 1475,
       "isTrending": true
     },
     {
-      "id": "hn-50947359",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "id": "hn-50953345",
+      "title": "Anthropic's Rattle Language",
       "category": "Tech News",
-      "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "summary": "Anthropic's Rattle Language",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/web-casa/divemakeup",
-      "publishedAt": "2026-12-18T05:30:04.000Z",
-      "hnScore": 145,
-      "hnComments": 71,
-      "trendingScore": 369,
+      "sourceUrl": "https://github.com/anthropics/rattle",
+      "publishedAt": "2026-12-18T16:15:01.000Z",
+      "hnScore": 454,
+      "hnComments": 318,
+      "trendingScore": 1307,
       "isTrending": true
     },
     {
-      "id": "hn-50946561",
-      "title": "My first hardware project in Shenzhen",
+      "id": "hn-50955223",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
       "category": "Tech News",
-      "summary": "My first hardware project in Shenzhen",
+      "summary": "British tax agency was hacked and never told 8.5M people their data was stolen",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "publishedAt": "2026-12-18T03:26:32.000Z",
-      "hnScore": 117,
-      "hnComments": 50,
-      "trendingScore": 281,
+      "sourceUrl": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "publishedAt": "2026-12-18T18:20:59.000Z",
+      "hnScore": 234,
+      "hnComments": 49,
+      "trendingScore": 523,
       "isTrending": true
     },
     {
-      "id": "hn-50948647",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "id": "hn-50954980",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
       "category": "Tech News",
-      "summary": "Lies, Damned Lies, and AI Benchmarks",
+      "summary": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it n",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://hamel.dev/blog/posts/benchmarks/",
-      "publishedAt": "2026-12-18T08:44:07.000Z",
-      "hnScore": 115,
-      "hnComments": 40,
-      "trendingScore": 280,
+      "sourceUrl": "https://github.com/emberian/swarmholler",
+      "publishedAt": "2026-12-18T18:04:36.000Z",
+      "hnScore": 125,
+      "hnComments": 7,
+      "trendingScore": 251,
       "isTrending": true
     },
     {
-      "id": "hn-50946331",
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "id": "hn-50956530",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
       "category": "Tech News",
-      "summary": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://arxiv.org/abs/2612.26424",
-      "publishedAt": "2026-12-18T02:53:49.000Z",
-      "hnScore": 122,
-      "hnComments": 26,
-      "trendingScore": 256,
+      "sourceUrl": "https://github.com/V3sr/chonk.cpp",
+      "publishedAt": "2026-12-18T19:57:18.000Z",
+      "hnScore": 84,
+      "hnComments": 27,
+      "trendingScore": 205,
       "isTrending": false
     },
     {
-      "id": "hn-50950000",
-      "title": "IP address retention by ISPs approved in Germany",
+      "id": "hn-50957123",
+      "title": "New versions of CockroachDB are going to be closed source",
       "category": "Tech News",
-      "summary": "IP address retention by ISPs approved in Germany",
+      "summary": "New versions of CockroachDB are going to be closed source",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "publishedAt": "2026-12-18T11:30:32.000Z",
-      "hnScore": 74,
-      "hnComments": 36,
-      "trendingScore": 201,
+      "sourceUrl": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "publishedAt": "2026-12-18T20:50:26.000Z",
+      "hnScore": 40,
+      "hnComments": 30,
+      "trendingScore": 124,
       "isTrending": false
     },
     {
-      "id": "hn-50950255",
-      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "id": "hn-50957204",
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
       "category": "Tech News",
-      "summary": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "summary": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-      "publishedAt": "2026-12-18T12:01:11.000Z",
-      "hnScore": 1,
-      "hnComments": 0,
-      "trendingScore": 2,
+      "sourceUrl": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "publishedAt": "2026-12-18T20:56:56.000Z",
+      "hnScore": 35,
+      "hnComments": 3,
+      "trendingScore": 74,
       "isTrending": false
     },
     {
@@ -207,7 +207,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-18T12:09:31Z",
+      "publishedAt": "2026-12-18T21:40:42Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -223,7 +223,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-18T12:08:26Z",
+      "publishedAt": "2026-12-18T21:40:20Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -239,92 +239,61 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-18T12:08:16Z",
+      "publishedAt": "2026-12-18T21:05:53Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5296922",
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "id": "devto-5306125",
+      "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
       "category": "Developer Articles",
-      "summary": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "summary": "Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0 alpha shows you the same runs, traces, and evals, so you control the loop.",
       "tags": [
         "devto",
+        "agents",
         "ai",
-        "gemini",
-        "machinelearning",
-        "python",
-        "ai"
+        "cli",
+        "opensource",
+        "agents"
       ],
-      "sourceUrl": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
-      "publishedAt": "2026-12-17T21:24:34Z",
+      "sourceUrl": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf",
+      "publishedAt": "2026-12-18T19:06:17Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5295013",
-      "title": "How to generate a parallax game with Gemini Nano Banana and Antigravity",
+      "id": "devto-5305948",
+      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
       "category": "Developer Articles",
-      "summary": "Building a 16-bit parallax game using Gemini Nano Banana 3 SVG layering and Google Antigravity.",
+      "summary": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma models measured before. It scores level with every Gemini 4 model, costs a quarter of Neon on short problems and a third on hard ones, and answers hard problems faster than Neon on every one.",
       "tags": [
         "devto",
         "gemini",
-        "antigravity",
-        "nanobanana",
-        "gamedev",
+        "gemma",
+        "benchmark",
+        "ai",
         "gemini"
       ],
-      "sourceUrl": "https://dev.to/googleai/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-5djg",
-      "publishedAt": "2026-12-17T16:31:16Z",
+      "sourceUrl": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l",
+      "publishedAt": "2026-12-18T18:54:25Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5178814",
-      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+      "id": "devto-5258015",
+      "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
       "category": "Developer Articles",
-      "summary": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
+      "summary": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scored by code over 200 sessions, it answers right 200 times in 200, at 1.27 seconds per question.",
       "tags": [
         "devto",
-        "ai",
-        "gemini",
-        "testing",
-        "typescript",
-        "ai"
+        "gemma",
+        "adk",
+        "tpu",
+        "vllm",
+        "gemma"
       ],
-      "sourceUrl": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
-      "publishedAt": "2026-12-17T14:55:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1136590548",
-      "title": "ECC",
-      "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "tags": [
-        "github",
-        "popular",
-        "JavaScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-18T12:02:06Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-36633370",
-      "title": "awesome-selfhosted",
-      "category": "Open-Source & Dev",
-      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "tags": [
-        "github",
-        "popular",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-18T11:44:27Z",
+      "sourceUrl": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b",
+      "publishedAt": "2026-12-18T17:38:30Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -340,7 +309,39 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/obra/superpowers",
-      "publishedAt": "2026-12-18T01:26:20Z",
+      "publishedAt": "2026-12-18T17:52:18Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-85077558",
+      "title": "developer-roadmap",
+      "category": "Open-Source & Dev",
+      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
+      "publishedAt": "2026-12-18T17:30:58Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-18T17:17:26Z",
       "trendingScore": 0,
       "isTrending": false
     }
