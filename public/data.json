@@ -1,70 +1,36 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-17T21:52:35.511Z",
+    "lastUpdated": "2026-12-18T04:25:03.450Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 6,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50936183",
-    "title": "Bill C-22's passage is a generational mistake",
+    "id": "hn-50940325",
+    "title": "Mistral 5 Nano and Flash",
     "category": "Tech News",
-    "summary": "See also <a href=\"https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-c",
+    "summary": "Mistral 5 Nano and Flash",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-    "publishedAt": "2026-12-17T14:24:52.000Z",
-    "hnScore": 1077,
-    "hnComments": 292,
-    "trendingScore": 2391,
+    "sourceUrl": "https://mistral.ai/news/mistral-5/",
+    "publishedAt": "2026-12-17T18:33:57.000Z",
+    "hnScore": 1097,
+    "hnComments": 305,
+    "trendingScore": 2379,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
-    {
-      "id": "hn-50936753",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "category": "Tech News",
-      "summary": "Goodbye Electron: Native desktop and web on Rune",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://opencode.ai/changelog/v2.6.0",
-      "publishedAt": "2026-12-17T15:01:06.000Z",
-      "hnScore": 713,
-      "hnComments": 397,
-      "trendingScore": 1877,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50940325",
-      "title": "Mistral 5 Nano and Flash",
-      "category": "Tech News",
-      "summary": "Mistral 5 Nano and Flash",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://mistral.ai/news/mistral-5/",
-      "publishedAt": "2026-12-17T18:33:57.000Z",
-      "hnScore": 592,
-      "hnComments": 188,
-      "trendingScore": 1415,
-      "isTrending": true
-    },
     {
       "id": "hn-50938868",
       "title": "Claude Conjectures",
@@ -77,9 +43,9 @@
       ],
       "sourceUrl": "https://www.anthropic.com/conjectures",
       "publishedAt": "2026-12-17T17:05:34.000Z",
-      "hnScore": 380,
-      "hnComments": 218,
-      "trendingScore": 1033,
+      "hnScore": 532,
+      "hnComments": 313,
+      "trendingScore": 1353,
       "isTrending": true
     },
     {
@@ -94,16 +60,16 @@
       ],
       "sourceUrl": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "publishedAt": "2026-12-17T17:43:42.000Z",
-      "hnScore": 188,
-      "hnComments": 94,
-      "trendingScore": 495,
+      "hnScore": 385,
+      "hnComments": 186,
+      "trendingScore": 932,
       "isTrending": true
     },
     {
       "id": "hn-50942394",
-      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
       "category": "Tech News",
-      "summary": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-029\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a>",
       "tags": [
         "hackernews",
         "tech",
@@ -111,104 +77,121 @@
       ],
       "sourceUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "publishedAt": "2026-12-17T20:44:55.000Z",
-      "hnScore": 95,
-      "hnComments": 18,
-      "trendingScore": 214,
-      "isTrending": false
+      "hnScore": 309,
+      "hnComments": 85,
+      "trendingScore": 686,
+      "isTrending": true
     },
     {
-      "id": "hn-50940786",
-      "title": "Mojo v1.3.0",
+      "id": "hn-50942178",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
       "category": "Tech News",
-      "summary": "Mojo v1.3.0",
+      "summary": "Magnolia, a free post-quantum CA operated in Europe",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://mojolang.org/releases/v1.3.0/",
-      "publishedAt": "2026-12-17T19:02:31.000Z",
-      "hnScore": 64,
-      "hnComments": 21,
-      "trendingScore": 155,
-      "isTrending": false
+      "sourceUrl": "https://blog.magnolia-ca.eu/hello/",
+      "publishedAt": "2026-12-17T20:30:57.000Z",
+      "hnScore": 203,
+      "hnComments": 31,
+      "trendingScore": 415,
+      "isTrending": true
     },
     {
-      "id": "hn-50943084",
-      "title": "AI companies said the quiet part out loud",
+      "id": "hn-50945279",
+      "title": "Mathocalypse Tracker",
       "category": "Tech News",
-      "summary": "AI companies said the quiet part out loud",
+      "summary": "Mathocalypse Tracker",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "publishedAt": "2026-12-17T21:33:07.000Z",
-      "hnScore": 23,
-      "hnComments": 4,
-      "trendingScore": 52,
+      "sourceUrl": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "publishedAt": "2026-12-18T00:33:39.000Z",
+      "hnScore": 90,
+      "hnComments": 70,
+      "trendingScore": 274,
       "isTrending": false
     },
     {
-      "id": "hn-50942629",
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "id": "hn-50945268",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
       "category": "Tech News",
-      "summary": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "summary": "Π1: Expanding the Horizon of Physical Autonomy",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.workatastartup.com/jobs/131519",
-      "publishedAt": "2026-12-17T21:00:10.000Z",
-      "hnScore": 1,
+      "sourceUrl": "https://www.pi.website/blog/pi1",
+      "publishedAt": "2026-12-18T00:32:18.000Z",
+      "hnScore": 65,
+      "hnComments": 14,
+      "trendingScore": 145,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50946331",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "category": "Tech News",
+      "summary": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2612.26424",
+      "publishedAt": "2026-12-18T02:53:49.000Z",
+      "hnScore": 8,
       "hnComments": 0,
-      "trendingScore": 2,
+      "trendingScore": 16,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.27231v1",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "id": "arxiv-2612.29072v1",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
       "category": "Research Papers",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ",
+      "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no p",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.27231v1",
-      "publishedAt": "2026-12-16T18:59:56Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.29072v1",
+      "publishedAt": "2026-12-17T16:26:37Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.27229v1",
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "id": "arxiv-2612.29065v1",
+      "title": "Stability of deep test-time-training memories: divergence and silent collapse",
       "category": "Research Papers",
-      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much ",
+      "summary": "Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed c",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.27229v1",
-      "publishedAt": "2026-12-16T18:59:53Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.29065v1",
+      "publishedAt": "2026-12-17T16:22:51Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.27228v1",
-      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "id": "arxiv-2612.29063v1",
+      "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
       "category": "Research Papers",
-      "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize t",
+      "summary": "Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptan",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.27228v1",
-      "publishedAt": "2026-12-16T18:59:37Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.29063v1",
+      "publishedAt": "2026-12-17T16:22:08Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -224,7 +207,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-17T21:52:17Z",
+      "publishedAt": "2026-12-18T04:24:52Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1209966933",
+      "title": "rea",
+      "category": "Open-Source & Dev",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-18T04:23:30Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -240,23 +239,25 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-17T20:46:57Z",
+      "publishedAt": "2026-12-18T02:17:32Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-54346799",
-      "title": "public-apis",
-      "category": "Open-Source & Dev",
-      "summary": "A collective list of free APIs",
+      "id": "devto-5296922",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "category": "Developer Articles",
+      "summary": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
       "tags": [
-        "github",
-        "popular",
-        "Python",
-        "open-source"
+        "devto",
+        "ai",
+        "gemini",
+        "machinelearning",
+        "python",
+        "ai"
       ],
-      "sourceUrl": "https://github.com/public-apis/public-apis",
-      "publishedAt": "2026-12-17T18:44:15Z",
+      "sourceUrl": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "publishedAt": "2026-12-17T21:24:34Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -297,36 +298,34 @@
       "isTrending": false
     },
     {
-      "id": "devto-5287441",
-      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
-      "category": "Developer Articles",
-      "summary": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI.",
+      "id": "gh-1073224795",
+      "title": "superpowers",
+      "category": "Open-Source & Dev",
+      "summary": "An agentic skills framework & software development methodology that works.",
       "tags": [
-        "devto",
-        "gemini",
-        "adk",
-        "ai",
-        "machinelearning",
-        "gemini"
+        "github",
+        "popular",
+        "Shell",
+        "open-source"
       ],
-      "sourceUrl": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
-      "publishedAt": "2026-12-16T22:04:09Z",
+      "sourceUrl": "https://github.com/obra/superpowers",
+      "publishedAt": "2026-12-18T01:26:20Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-1209966933",
-      "title": "rea",
+      "id": "gh-54346799",
+      "title": "public-apis",
       "category": "Open-Source & Dev",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "A collective list of free APIs",
       "tags": [
         "github",
         "popular",
-        "TypeScript",
+        "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-17T17:20:44Z",
+      "sourceUrl": "https://github.com/public-apis/public-apis",
+      "publishedAt": "2026-12-17T18:44:15Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -361,12 +360,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 6
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 8
     },
     {
       "id": "developer-articles",
