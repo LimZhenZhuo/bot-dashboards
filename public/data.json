@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-18T04:25:03.450Z",
+    "lastUpdated": "2026-12-18T12:09:59.653Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -12,126 +12,92 @@
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50940325",
-    "title": "Mistral 5 Nano and Flash",
+    "id": "hn-50947153",
+    "title": "The Hacker News community in your city",
     "category": "Tech News",
-    "summary": "Mistral 5 Nano and Flash",
+    "summary": "Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125</a> - Sept 2024 (372 comments)",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://mistral.ai/news/mistral-5/",
-    "publishedAt": "2026-12-17T18:33:57.000Z",
-    "hnScore": 1097,
-    "hnComments": 305,
-    "trendingScore": 2379,
+    "sourceUrl": "https://meet.hn",
+    "publishedAt": "2026-12-18T04:55:30.000Z",
+    "hnScore": 487,
+    "hnComments": 161,
+    "trendingScore": 1124,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50938868",
-      "title": "Claude Conjectures",
+      "id": "hn-50947421",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
       "category": "Tech News",
-      "summary": "Claude Conjectures",
+      "summary": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.anthropic.com/conjectures",
-      "publishedAt": "2026-12-17T17:05:34.000Z",
-      "hnScore": 532,
-      "hnComments": 313,
-      "trendingScore": 1353,
+      "sourceUrl": "https://github.com/jonathanmuller/NoModem",
+      "publishedAt": "2026-12-18T05:40:48.000Z",
+      "hnScore": 312,
+      "hnComments": 84,
+      "trendingScore": 699,
       "isTrending": true
     },
     {
-      "id": "hn-50939439",
-      "title": "1Password autofill leaked name, email and partial card numbers",
+      "id": "hn-50947359",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "category": "Tech News",
-      "summary": "1Password autofill leaked name, email and partial card numbers",
+      "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "publishedAt": "2026-12-17T17:43:42.000Z",
-      "hnScore": 385,
-      "hnComments": 186,
-      "trendingScore": 932,
+      "sourceUrl": "https://github.com/web-casa/divemakeup",
+      "publishedAt": "2026-12-18T05:30:04.000Z",
+      "hnScore": 145,
+      "hnComments": 71,
+      "trendingScore": 369,
       "isTrending": true
     },
     {
-      "id": "hn-50942394",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "id": "hn-50946561",
+      "title": "My first hardware project in Shenzhen",
       "category": "Tech News",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-029\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a>",
+      "summary": "My first hardware project in Shenzhen",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "publishedAt": "2026-12-17T20:44:55.000Z",
-      "hnScore": 309,
-      "hnComments": 85,
-      "trendingScore": 686,
+      "sourceUrl": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "publishedAt": "2026-12-18T03:26:32.000Z",
+      "hnScore": 117,
+      "hnComments": 50,
+      "trendingScore": 281,
       "isTrending": true
     },
     {
-      "id": "hn-50942178",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "id": "hn-50948647",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
       "category": "Tech News",
-      "summary": "Magnolia, a free post-quantum CA operated in Europe",
+      "summary": "Lies, Damned Lies, and AI Benchmarks",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://blog.magnolia-ca.eu/hello/",
-      "publishedAt": "2026-12-17T20:30:57.000Z",
-      "hnScore": 203,
-      "hnComments": 31,
-      "trendingScore": 415,
+      "sourceUrl": "https://hamel.dev/blog/posts/benchmarks/",
+      "publishedAt": "2026-12-18T08:44:07.000Z",
+      "hnScore": 115,
+      "hnComments": 40,
+      "trendingScore": 280,
       "isTrending": true
-    },
-    {
-      "id": "hn-50945279",
-      "title": "Mathocalypse Tracker",
-      "category": "Tech News",
-      "summary": "Mathocalypse Tracker",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "publishedAt": "2026-12-18T00:33:39.000Z",
-      "hnScore": 90,
-      "hnComments": 70,
-      "trendingScore": 274,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50945268",
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "category": "Tech News",
-      "summary": "Π1: Expanding the Horizon of Physical Autonomy",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.pi.website/blog/pi1",
-      "publishedAt": "2026-12-18T00:32:18.000Z",
-      "hnScore": 65,
-      "hnComments": 14,
-      "trendingScore": 145,
-      "isTrending": false
     },
     {
       "id": "hn-50946331",
@@ -145,69 +111,87 @@
       ],
       "sourceUrl": "https://arxiv.org/abs/2612.26424",
       "publishedAt": "2026-12-18T02:53:49.000Z",
-      "hnScore": 8,
+      "hnScore": 122,
+      "hnComments": 26,
+      "trendingScore": 256,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50950000",
+      "title": "IP address retention by ISPs approved in Germany",
+      "category": "Tech News",
+      "summary": "IP address retention by ISPs approved in Germany",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "publishedAt": "2026-12-18T11:30:32.000Z",
+      "hnScore": 74,
+      "hnComments": 36,
+      "trendingScore": 201,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50950255",
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "category": "Tech News",
+      "summary": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "publishedAt": "2026-12-18T12:01:11.000Z",
+      "hnScore": 1,
       "hnComments": 0,
-      "trendingScore": 16,
+      "trendingScore": 2,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.29072v1",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "id": "arxiv-2612.29449v1",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
       "category": "Research Papers",
-      "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no p",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.29072v1",
-      "publishedAt": "2026-12-17T16:26:37Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.29449v1",
+      "publishedAt": "2026-12-17T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.29065v1",
-      "title": "Stability of deep test-time-training memories: divergence and silent collapse",
+      "id": "arxiv-2612.29450v1",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
       "category": "Research Papers",
-      "summary": "Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed c",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.29065v1",
-      "publishedAt": "2026-12-17T16:22:51Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.29450v1",
+      "publishedAt": "2026-12-17T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.29063v1",
-      "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
+      "id": "arxiv-2612.29448v1",
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
       "category": "Research Papers",
-      "summary": "Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptan",
+      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and th",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.29063v1",
-      "publishedAt": "2026-12-17T16:22:08Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1103012935",
-      "title": "openclaw",
-      "category": "Open-Source & Dev",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-18T04:24:52Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.29448v1",
+      "publishedAt": "2026-12-17T18:59:58Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -223,7 +207,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-18T04:23:30Z",
+      "publishedAt": "2026-12-18T12:09:31Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1103012935",
+      "title": "openclaw",
+      "category": "Open-Source & Dev",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/openclaw/openclaw",
+      "publishedAt": "2026-12-18T12:08:26Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -239,7 +239,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-18T02:17:32Z",
+      "publishedAt": "2026-12-18T12:08:16Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -298,6 +298,37 @@
       "isTrending": false
     },
     {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-18T12:02:06Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-36633370",
+      "title": "awesome-selfhosted",
+      "category": "Open-Source & Dev",
+      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "tags": [
+        "github",
+        "popular",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "publishedAt": "2026-12-18T11:44:27Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
       "id": "gh-1073224795",
       "title": "superpowers",
       "category": "Open-Source & Dev",
@@ -310,38 +341,6 @@
       ],
       "sourceUrl": "https://github.com/obra/superpowers",
       "publishedAt": "2026-12-18T01:26:20Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-54346799",
-      "title": "public-apis",
-      "category": "Open-Source & Dev",
-      "summary": "A collective list of free APIs",
-      "tags": [
-        "github",
-        "popular",
-        "Python",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/public-apis/public-apis",
-      "publishedAt": "2026-12-17T18:44:15Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1136590548",
-      "title": "ECC",
-      "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "tags": [
-        "github",
-        "popular",
-        "JavaScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-17T16:35:03Z",
       "trendingScore": 0,
       "isTrending": false
     }
