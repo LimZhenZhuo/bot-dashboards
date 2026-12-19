@@ -1,21 +1,21 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-19T16:39:42.407Z",
+    "lastUpdated": "2026-12-19T20:58:00.707Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 7,
+    "openSourceReleases": 4,
     "actionableTools": 0
   },
   "featured": {
     "id": "hn-50965083",
     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
     "category": "Tech News",
-    "summary": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "summary": "<a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256</a>",
     "tags": [
       "hackernews",
       "tech",
@@ -24,52 +24,18 @@
     ],
     "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
     "publishedAt": "2026-12-19T14:06:24.000Z",
-    "hnScore": 509,
-    "hnComments": 177,
-    "trendingScore": 1249,
+    "hnScore": 1477,
+    "hnComments": 578,
+    "trendingScore": 3548,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50964784",
-      "title": "The Wastefulness of Tech",
-      "category": "Tech News",
-      "summary": "The Wastefulness of Tech",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "publishedAt": "2026-12-19T13:30:02.000Z",
-      "hnScore": 258,
-      "hnComments": 175,
-      "trendingScore": 753,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50964854",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "category": "Tech News",
-      "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "publishedAt": "2026-12-19T13:39:22.000Z",
-      "hnScore": 155,
-      "hnComments": 111,
-      "trendingScore": 462,
-      "isTrending": true
-    },
-    {
       "id": "hn-50966598",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "category": "Tech News",
-      "summary": "Mitnc – MIT for everyone except Anthropic license",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
       "tags": [
         "hackernews",
         "tech",
@@ -77,43 +43,77 @@
       ],
       "sourceUrl": "https://github.com/the-shop/mitnc",
       "publishedAt": "2026-12-19T16:14:51.000Z",
-      "hnScore": 58,
-      "hnComments": 4,
-      "trendingScore": 121,
+      "hnScore": 1279,
+      "hnComments": 348,
+      "trendingScore": 2929,
       "isTrending": true
     },
     {
-      "id": "hn-50966333",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "id": "hn-50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
       "category": "Tech News",
-      "summary": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "summary": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where ",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50968353",
+      "publishedAt": "2026-12-19T18:29:30.000Z",
+      "hnScore": 493,
+      "hnComments": 193,
+      "trendingScore": 1243,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50965782",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "category": "Tech News",
+      "summary": "1Password to stop using Linux devices after fake job interview led to breach",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "publishedAt": "2026-12-19T15:58:33.000Z",
-      "hnScore": 26,
-      "hnComments": 2,
-      "trendingScore": 55,
+      "sourceUrl": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "publishedAt": "2026-12-19T15:15:45.000Z",
+      "hnScore": 141,
+      "hnComments": 137,
+      "trendingScore": 459,
       "isTrending": true
     },
     {
-      "id": "hn-50966255",
-      "title": "Semantic Versioning Is Dead",
+      "id": "hn-50968901",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
       "category": "Tech News",
-      "summary": "Semantic Versioning Is Dead",
+      "summary": "I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; serv",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50968901",
+      "publishedAt": "2026-12-19T19:18:21.000Z",
+      "hnScore": 119,
+      "hnComments": 17,
+      "trendingScore": 259,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50967977",
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "category": "Tech News",
+      "summary": "Brilliant Computer Chip Diné Weaving",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "publishedAt": "2026-12-19T15:53:34.000Z",
-      "hnScore": 7,
-      "hnComments": 8,
-      "trendingScore": 26,
+      "sourceUrl": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "publishedAt": "2026-12-19T17:58:06.000Z",
+      "hnScore": 81,
+      "hnComments": 10,
+      "trendingScore": 171,
       "isTrending": false
     },
     {
@@ -128,24 +128,60 @@
       ],
       "sourceUrl": "https://emreed.net/LowTech_Directory",
       "publishedAt": "2026-12-19T16:16:56.000Z",
-      "hnScore": 12,
-      "hnComments": 1,
-      "trendingScore": 25,
+      "hnScore": 70,
+      "hnComments": 22,
+      "trendingScore": 165,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.29449v1",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "category": "Research Papers",
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob",
+      "id": "hn-50969015",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "category": "Tech News",
+      "summary": "License plate cameras appear to violate Pennsylvania law against surveillance",
       "tags": [
-        "arxiv",
-        "research",
-        "paper"
+        "hackernews",
+        "tech",
+        "link"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.29449v1",
-      "publishedAt": "2026-12-17T18:59:59Z",
-      "trendingScore": 0,
+      "sourceUrl": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "publishedAt": "2026-12-19T19:26:41.000Z",
+      "hnScore": 58,
+      "hnComments": 12,
+      "trendingScore": 132,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50967788",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "category": "Tech News",
+      "summary": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "publishedAt": "2026-12-19T17:41:33.000Z",
+      "hnScore": 39,
+      "hnComments": 3,
+      "trendingScore": 80,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50965110",
+      "title": "What code looks like when you're blind",
+      "category": "Tech News",
+      "summary": "What code looks like when you're blind",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://quin.fyi/posts/what-code-looks-like.html",
+      "publishedAt": "2026-12-19T14:10:05.000Z",
+      "hnScore": 11,
+      "hnComments": 0,
+      "trendingScore": 20,
       "isTrending": false
     },
     {
@@ -159,6 +195,21 @@
         "paper"
       ],
       "sourceUrl": "http://arxiv.org/abs/2612.29450v1",
+      "publishedAt": "2026-12-17T18:59:59Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "arxiv-2612.29449v1",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "category": "Research Papers",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.29449v1",
       "publishedAt": "2026-12-17T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
@@ -179,22 +230,6 @@
       "isTrending": false
     },
     {
-      "id": "gh-1209966933",
-      "title": "rea",
-      "category": "Open-Source & Dev",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-19T16:39:25Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
       "id": "gh-1103012935",
       "title": "openclaw",
       "category": "Open-Source & Dev",
@@ -206,23 +241,39 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-19T16:39:01Z",
+      "publishedAt": "2026-12-19T20:54:25Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-21289110",
-      "title": "awesome-python",
+      "id": "gh-1209966933",
+      "title": "rea",
       "category": "Open-Source & Dev",
-      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-19T20:33:46Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-54346799",
+      "title": "public-apis",
+      "category": "Open-Source & Dev",
+      "summary": "A collective list of free APIs",
       "tags": [
         "github",
         "popular",
         "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-19T14:27:41Z",
+      "sourceUrl": "https://github.com/public-apis/public-apis",
+      "publishedAt": "2026-12-19T20:31:26Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -281,65 +332,18 @@
       "isTrending": false
     },
     {
-      "id": "gh-1148788086",
-      "title": "skills",
+      "id": "gh-21289110",
+      "title": "awesome-python",
       "category": "Open-Source & Dev",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "tags": [
         "github",
         "popular",
-        "Shell",
+        "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/mattpocock/skills",
-      "publishedAt": "2026-12-19T13:36:11Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
-      "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-19T11:51:26Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-36633370",
-      "title": "awesome-selfhosted",
-      "category": "Open-Source & Dev",
-      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "tags": [
-        "github",
-        "popular",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-19T10:32:48Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1136590548",
-      "title": "ECC",
-      "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "tags": [
-        "github",
-        "popular",
-        "JavaScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-19T10:14:38Z",
+      "sourceUrl": "https://github.com/vinta/awesome-python",
+      "publishedAt": "2026-12-19T14:27:41Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -358,12 +362,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 7
+      "count": 4
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 7
+      "count": 10
     },
     {
       "id": "developer-articles",
