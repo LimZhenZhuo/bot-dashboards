@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-19T11:37:54.042Z",
+    "lastUpdated": "2026-12-19T16:39:42.407Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -12,140 +12,125 @@
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50957790",
-    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "id": "hn-50965083",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
     "category": "Tech News",
-    "summary": "GTA VI Now Playable at 30 FPS on Linux",
+    "summary": "Anthropic is becoming one of the greatest threats to scientific freedom",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://portwatch-vi.xyz/",
-    "publishedAt": "2026-12-18T21:47:17.000Z",
-    "hnScore": 481,
-    "hnComments": 421,
-    "trendingScore": 1364,
+    "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+    "publishedAt": "2026-12-19T14:06:24.000Z",
+    "hnScore": 509,
+    "hnComments": 177,
+    "trendingScore": 1249,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50957517",
-      "title": "Muse Glimmer 1.5",
+      "id": "hn-50964784",
+      "title": "The Wastefulness of Tech",
       "category": "Tech News",
-      "summary": "<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a>",
+      "summary": "The Wastefulness of Tech",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://dev.meta.ai/models/muse-glimmer",
-      "publishedAt": "2026-12-18T21:24:54.000Z",
-      "hnScore": 577,
-      "hnComments": 177,
-      "trendingScore": 1209,
+      "sourceUrl": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "publishedAt": "2026-12-19T13:30:02.000Z",
+      "hnScore": 258,
+      "hnComments": 175,
+      "trendingScore": 753,
       "isTrending": true
     },
     {
-      "id": "hn-50960211",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "id": "hn-50964854",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
       "category": "Tech News",
-      "summary": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "publishedAt": "2026-12-19T01:31:44.000Z",
-      "hnScore": 271,
-      "hnComments": 146,
-      "trendingScore": 681,
+      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "publishedAt": "2026-12-19T13:39:22.000Z",
+      "hnScore": 155,
+      "hnComments": 111,
+      "trendingScore": 462,
       "isTrending": true
     },
     {
-      "id": "hn-50957204",
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "id": "hn-50966598",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
       "category": "Tech News",
-      "summary": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "summary": "Mitnc – MIT for everyone except Anthropic license",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "publishedAt": "2026-12-18T20:56:56.000Z",
-      "hnScore": 286,
-      "hnComments": 114,
-      "trendingScore": 629,
+      "sourceUrl": "https://github.com/the-shop/mitnc",
+      "publishedAt": "2026-12-19T16:14:51.000Z",
+      "hnScore": 58,
+      "hnComments": 4,
+      "trendingScore": 121,
       "isTrending": true
     },
     {
-      "id": "hn-50960937",
-      "title": "Ask HN: How can one help improve open models?",
+      "id": "hn-50966333",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
       "category": "Tech News",
-      "summary": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "summary": "Self-hosting your own media considered harmful according to YouTube (2025)",
       "tags": [
         "hackernews",
         "tech",
-        "discussion"
+        "link"
       ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50960937",
-      "publishedAt": "2026-12-19T03:07:18.000Z",
-      "hnScore": 272,
-      "hnComments": 89,
-      "trendingScore": 617,
+      "sourceUrl": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "publishedAt": "2026-12-19T15:58:33.000Z",
+      "hnScore": 26,
+      "hnComments": 2,
+      "trendingScore": 55,
       "isTrending": true
     },
     {
-      "id": "hn-50962809",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "id": "hn-50966255",
+      "title": "Semantic Versioning Is Dead",
       "category": "Tech News",
-      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
+      "summary": "Semantic Versioning Is Dead",
       "tags": [
         "hackernews",
         "tech",
-        "discussion"
+        "link"
       ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50962809",
-      "publishedAt": "2026-12-19T08:04:59.000Z",
-      "hnScore": 164,
-      "hnComments": 21,
-      "trendingScore": 346,
+      "sourceUrl": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "publishedAt": "2026-12-19T15:53:34.000Z",
+      "hnScore": 7,
+      "hnComments": 8,
+      "trendingScore": 26,
       "isTrending": false
     },
     {
-      "id": "hn-50961089",
-      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "id": "hn-50966622",
+      "title": "Low Tech Webring Directory",
       "category": "Tech News",
-      "summary": "Gitlab.com now supports post-quantum SSH keys",
+      "summary": "Low Tech Webring Directory",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "publishedAt": "2026-12-19T03:32:27.000Z",
-      "hnScore": 106,
-      "hnComments": 10,
-      "trendingScore": 208,
-      "isTrending": false
-    },
-    {
-      "id": "arxiv-2612.29450v1",
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-      "category": "Research Papers",
-      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ",
-      "tags": [
-        "arxiv",
-        "research",
-        "paper"
-      ],
-      "sourceUrl": "http://arxiv.org/abs/2612.29450v1",
-      "publishedAt": "2026-12-17T18:59:59Z",
-      "trendingScore": 0,
+      "sourceUrl": "https://emreed.net/LowTech_Directory",
+      "publishedAt": "2026-12-19T16:16:56.000Z",
+      "hnScore": 12,
+      "hnComments": 1,
+      "trendingScore": 25,
       "isTrending": false
     },
     {
@@ -159,6 +144,21 @@
         "paper"
       ],
       "sourceUrl": "http://arxiv.org/abs/2612.29449v1",
+      "publishedAt": "2026-12-17T18:59:59Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "arxiv-2612.29450v1",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "category": "Research Papers",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.29450v1",
       "publishedAt": "2026-12-17T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
@@ -190,7 +190,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-19T11:37:49Z",
+      "publishedAt": "2026-12-19T16:39:25Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -206,7 +206,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-19T11:37:36Z",
+      "publishedAt": "2026-12-19T16:39:01Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -222,7 +222,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-19T10:39:15Z",
+      "publishedAt": "2026-12-19T14:27:41Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -281,6 +281,38 @@
       "isTrending": false
     },
     {
+      "id": "gh-1148788086",
+      "title": "skills",
+      "category": "Open-Source & Dev",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "tags": [
+        "github",
+        "popular",
+        "Shell",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/mattpocock/skills",
+      "publishedAt": "2026-12-19T13:36:11Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-19T11:51:26Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
       "id": "gh-36633370",
       "title": "awesome-selfhosted",
       "category": "Open-Source & Dev",
@@ -308,38 +340,6 @@
       ],
       "sourceUrl": "https://github.com/affaan-m/ECC",
       "publishedAt": "2026-12-19T10:14:38Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1148788086",
-      "title": "skills",
-      "category": "Open-Source & Dev",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "tags": [
-        "github",
-        "popular",
-        "Shell",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/mattpocock/skills",
-      "publishedAt": "2026-12-19T08:55:17Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
-      "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-19T03:58:10Z",
       "trendingScore": 0,
       "isTrending": false
     }
