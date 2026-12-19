@@ -1,120 +1,69 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-18T21:41:22.415Z",
+    "lastUpdated": "2026-12-19T04:19:20.827Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 6,
+    "openSourceReleases": 3,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50953587",
-    "title": "Gemini Helium",
+    "id": "hn-50955002",
+    "title": "Anna's Archive Torrent Swarm Triage",
     "category": "Tech News",
-    "summary": "Gemini Helium",
+    "summary": "Anna's Archive Torrent Swarm Triage",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "publishedAt": "2026-12-18T16:33:12.000Z",
-    "hnScore": 487,
-    "hnComments": 417,
-    "trendingScore": 1514,
+    "sourceUrl": "https://project-elyx.github.io/ATor/",
+    "publishedAt": "2026-12-18T18:06:01.000Z",
+    "hnScore": 960,
+    "hnComments": 288,
+    "trendingScore": 2102,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50955002",
-      "title": "Anna's Archive Torrent Swarm Triage",
+      "id": "hn-50957517",
+      "title": "Muse Glimmer 1.5",
       "category": "Tech News",
-      "summary": "Anna's Archive Torrent Swarm Triage",
+      "summary": "<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a>",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://project-elyx.github.io/ATor/",
-      "publishedAt": "2026-12-18T18:06:01.000Z",
-      "hnScore": 616,
-      "hnComments": 200,
-      "trendingScore": 1475,
+      "sourceUrl": "https://dev.meta.ai/models/muse-glimmer",
+      "publishedAt": "2026-12-18T21:24:54.000Z",
+      "hnScore": 395,
+      "hnComments": 120,
+      "trendingScore": 900,
       "isTrending": true
     },
     {
-      "id": "hn-50953345",
-      "title": "Anthropic's Rattle Language",
+      "id": "hn-50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
       "category": "Tech News",
-      "summary": "Anthropic's Rattle Language",
+      "summary": "Three bugs in Anthropic's verified Rattle parser",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/anthropics/rattle",
-      "publishedAt": "2026-12-18T16:15:01.000Z",
-      "hnScore": 454,
-      "hnComments": 318,
-      "trendingScore": 1307,
+      "sourceUrl": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "publishedAt": "2026-12-18T23:17:24.000Z",
+      "hnScore": 356,
+      "hnComments": 84,
+      "trendingScore": 794,
       "isTrending": true
-    },
-    {
-      "id": "hn-50955223",
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "category": "Tech News",
-      "summary": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "publishedAt": "2026-12-18T18:20:59.000Z",
-      "hnScore": 234,
-      "hnComments": 49,
-      "trendingScore": 523,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50954980",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "category": "Tech News",
-      "summary": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it n",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://github.com/emberian/swarmholler",
-      "publishedAt": "2026-12-18T18:04:36.000Z",
-      "hnScore": 125,
-      "hnComments": 7,
-      "trendingScore": 251,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50956530",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "category": "Tech News",
-      "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://github.com/V3sr/chonk.cpp",
-      "publishedAt": "2026-12-18T19:57:18.000Z",
-      "hnScore": 84,
-      "hnComments": 27,
-      "trendingScore": 205,
-      "isTrending": false
     },
     {
       "id": "hn-50957123",
@@ -128,16 +77,33 @@
       ],
       "sourceUrl": "https://www.cockroachlabs.com/blog/source-code-protection/",
       "publishedAt": "2026-12-18T20:50:26.000Z",
-      "hnScore": 40,
-      "hnComments": 30,
-      "trendingScore": 124,
-      "isTrending": false
+      "hnScore": 263,
+      "hnComments": 174,
+      "trendingScore": 726,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50956530",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "category": "Tech News",
+      "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://github.com/V3sr/chonk.cpp",
+      "publishedAt": "2026-12-18T19:57:18.000Z",
+      "hnScore": 242,
+      "hnComments": 79,
+      "trendingScore": 550,
+      "isTrending": true
     },
     {
       "id": "hn-50957204",
-      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "category": "Tech News",
-      "summary": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "summary": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "tags": [
         "hackernews",
         "tech",
@@ -145,24 +111,94 @@
       ],
       "sourceUrl": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "publishedAt": "2026-12-18T20:56:56.000Z",
-      "hnScore": 35,
-      "hnComments": 3,
-      "trendingScore": 74,
+      "hnScore": 213,
+      "hnComments": 82,
+      "trendingScore": 507,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.29449v1",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "category": "Research Papers",
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob",
+      "id": "hn-50956647",
+      "title": "Bongo Cat",
+      "category": "Tech News",
+      "summary": "Bongo Cat",
       "tags": [
-        "arxiv",
-        "research",
-        "paper"
+        "hackernews",
+        "tech",
+        "link"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.29449v1",
-      "publishedAt": "2026-12-17T18:59:59Z",
-      "trendingScore": 0,
+      "sourceUrl": "https://bongo.cat/",
+      "publishedAt": "2026-12-18T20:06:49.000Z",
+      "hnScore": 193,
+      "hnComments": 28,
+      "trendingScore": 391,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50960211",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "category": "Tech News",
+      "summary": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "publishedAt": "2026-12-19T01:31:44.000Z",
+      "hnScore": 88,
+      "hnComments": 58,
+      "trendingScore": 255,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50960160",
+      "title": "Muse Video 2",
+      "category": "Tech News",
+      "summary": "Muse Video 2",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://dev.meta.ai/models/muse-video",
+      "publishedAt": "2026-12-19T01:23:13.000Z",
+      "hnScore": 71,
+      "hnComments": 48,
+      "trendingScore": 207,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50960937",
+      "title": "Ask HN: How can one help improve open models?",
+      "category": "Tech News",
+      "summary": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50960937",
+      "publishedAt": "2026-12-19T03:07:18.000Z",
+      "hnScore": 46,
+      "hnComments": 14,
+      "trendingScore": 112,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50958326",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "category": "Tech News",
+      "summary": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2612.28930",
+      "publishedAt": "2026-12-18T22:32:29.000Z",
+      "hnScore": 57,
+      "hnComments": 2,
+      "trendingScore": 110,
       "isTrending": false
     },
     {
@@ -176,6 +212,21 @@
         "paper"
       ],
       "sourceUrl": "http://arxiv.org/abs/2612.29450v1",
+      "publishedAt": "2026-12-17T18:59:59Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "arxiv-2612.29449v1",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "category": "Research Papers",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob",
+      "tags": [
+        "arxiv",
+        "research",
+        "paper"
+      ],
+      "sourceUrl": "http://arxiv.org/abs/2612.29449v1",
       "publishedAt": "2026-12-17T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
@@ -207,7 +258,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-18T21:40:42Z",
+      "publishedAt": "2026-12-19T04:18:51Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -223,7 +274,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-18T21:40:20Z",
+      "publishedAt": "2026-12-19T04:18:14Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -239,7 +290,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-18T21:05:53Z",
+      "publishedAt": "2026-12-19T03:58:10Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -296,54 +347,6 @@
       "publishedAt": "2026-12-18T17:38:30Z",
       "trendingScore": 0,
       "isTrending": false
-    },
-    {
-      "id": "gh-1073224795",
-      "title": "superpowers",
-      "category": "Open-Source & Dev",
-      "summary": "An agentic skills framework & software development methodology that works.",
-      "tags": [
-        "github",
-        "popular",
-        "Shell",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/obra/superpowers",
-      "publishedAt": "2026-12-18T17:52:18Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-85077558",
-      "title": "developer-roadmap",
-      "category": "Open-Source & Dev",
-      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
-      "publishedAt": "2026-12-18T17:30:58Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1136590548",
-      "title": "ECC",
-      "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "tags": [
-        "github",
-        "popular",
-        "JavaScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-18T17:17:26Z",
-      "trendingScore": 0,
-      "isTrending": false
     }
   ],
   "categories": [
@@ -360,12 +363,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 6
+      "count": 3
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 8
+      "count": 11
     },
     {
       "id": "developer-articles",
