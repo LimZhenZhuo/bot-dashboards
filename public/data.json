@@ -1,32 +1,32 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-19T04:19:20.827Z",
+    "lastUpdated": "2026-12-19T11:37:54.042Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 3,
+    "openSourceReleases": 7,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50955002",
-    "title": "Anna's Archive Torrent Swarm Triage",
+    "id": "hn-50957790",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
     "category": "Tech News",
-    "summary": "Anna's Archive Torrent Swarm Triage",
+    "summary": "GTA VI Now Playable at 30 FPS on Linux",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://project-elyx.github.io/ATor/",
-    "publishedAt": "2026-12-18T18:06:01.000Z",
-    "hnScore": 960,
-    "hnComments": 288,
-    "trendingScore": 2102,
+    "sourceUrl": "https://portwatch-vi.xyz/",
+    "publishedAt": "2026-12-18T21:47:17.000Z",
+    "hnScore": 481,
+    "hnComments": 421,
+    "trendingScore": 1364,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
@@ -43,60 +43,26 @@
       ],
       "sourceUrl": "https://dev.meta.ai/models/muse-glimmer",
       "publishedAt": "2026-12-18T21:24:54.000Z",
-      "hnScore": 395,
-      "hnComments": 120,
-      "trendingScore": 900,
+      "hnScore": 577,
+      "hnComments": 177,
+      "trendingScore": 1209,
       "isTrending": true
     },
     {
-      "id": "hn-50958822",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "id": "hn-50960211",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "category": "Tech News",
-      "summary": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "publishedAt": "2026-12-18T23:17:24.000Z",
-      "hnScore": 356,
-      "hnComments": 84,
-      "trendingScore": 794,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50957123",
-      "title": "New versions of CockroachDB are going to be closed source",
-      "category": "Tech News",
-      "summary": "New versions of CockroachDB are going to be closed source",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "publishedAt": "2026-12-18T20:50:26.000Z",
-      "hnScore": 263,
-      "hnComments": 174,
-      "trendingScore": 726,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50956530",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "category": "Tech News",
-      "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://github.com/V3sr/chonk.cpp",
-      "publishedAt": "2026-12-18T19:57:18.000Z",
-      "hnScore": 242,
-      "hnComments": 79,
-      "trendingScore": 550,
+      "sourceUrl": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "publishedAt": "2026-12-19T01:31:44.000Z",
+      "hnScore": 271,
+      "hnComments": 146,
+      "trendingScore": 681,
       "isTrending": true
     },
     {
@@ -111,61 +77,10 @@
       ],
       "sourceUrl": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "publishedAt": "2026-12-18T20:56:56.000Z",
-      "hnScore": 213,
-      "hnComments": 82,
-      "trendingScore": 507,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50956647",
-      "title": "Bongo Cat",
-      "category": "Tech News",
-      "summary": "Bongo Cat",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://bongo.cat/",
-      "publishedAt": "2026-12-18T20:06:49.000Z",
-      "hnScore": 193,
-      "hnComments": 28,
-      "trendingScore": 391,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50960211",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "category": "Tech News",
-      "summary": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "publishedAt": "2026-12-19T01:31:44.000Z",
-      "hnScore": 88,
-      "hnComments": 58,
-      "trendingScore": 255,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50960160",
-      "title": "Muse Video 2",
-      "category": "Tech News",
-      "summary": "Muse Video 2",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://dev.meta.ai/models/muse-video",
-      "publishedAt": "2026-12-19T01:23:13.000Z",
-      "hnScore": 71,
-      "hnComments": 48,
-      "trendingScore": 207,
-      "isTrending": false
+      "hnScore": 286,
+      "hnComments": 114,
+      "trendingScore": 629,
+      "isTrending": true
     },
     {
       "id": "hn-50960937",
@@ -179,26 +94,43 @@
       ],
       "sourceUrl": "https://news.ycombinator.com/item?id=50960937",
       "publishedAt": "2026-12-19T03:07:18.000Z",
-      "hnScore": 46,
-      "hnComments": 14,
-      "trendingScore": 112,
+      "hnScore": 272,
+      "hnComments": 89,
+      "trendingScore": 617,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50962809",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "category": "Tech News",
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50962809",
+      "publishedAt": "2026-12-19T08:04:59.000Z",
+      "hnScore": 164,
+      "hnComments": 21,
+      "trendingScore": 346,
       "isTrending": false
     },
     {
-      "id": "hn-50958326",
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "id": "hn-50961089",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
       "category": "Tech News",
-      "summary": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "summary": "Gitlab.com now supports post-quantum SSH keys",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://arxiv.org/abs/2612.28930",
-      "publishedAt": "2026-12-18T22:32:29.000Z",
-      "hnScore": 57,
-      "hnComments": 2,
-      "trendingScore": 110,
+      "sourceUrl": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "publishedAt": "2026-12-19T03:32:27.000Z",
+      "hnScore": 106,
+      "hnComments": 10,
+      "trendingScore": 208,
       "isTrending": false
     },
     {
@@ -258,7 +190,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-19T04:18:51Z",
+      "publishedAt": "2026-12-19T11:37:49Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -274,23 +206,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-19T04:18:14Z",
+      "publishedAt": "2026-12-19T11:37:36Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
+      "id": "gh-21289110",
+      "title": "awesome-python",
       "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "tags": [
         "github",
         "popular",
-        "TypeScript",
+        "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-19T03:58:10Z",
+      "sourceUrl": "https://github.com/vinta/awesome-python",
+      "publishedAt": "2026-12-19T10:39:15Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -347,6 +279,69 @@
       "publishedAt": "2026-12-18T17:38:30Z",
       "trendingScore": 0,
       "isTrending": false
+    },
+    {
+      "id": "gh-36633370",
+      "title": "awesome-selfhosted",
+      "category": "Open-Source & Dev",
+      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "tags": [
+        "github",
+        "popular",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "publishedAt": "2026-12-19T10:32:48Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-19T10:14:38Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1148788086",
+      "title": "skills",
+      "category": "Open-Source & Dev",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "tags": [
+        "github",
+        "popular",
+        "Shell",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/mattpocock/skills",
+      "publishedAt": "2026-12-19T08:55:17Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-19T03:58:10Z",
+      "trendingScore": 0,
+      "isTrending": false
     }
   ],
   "categories": [
@@ -363,12 +358,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 3
+      "count": 7
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 11
+      "count": 7
     },
     {
       "id": "developer-articles",
