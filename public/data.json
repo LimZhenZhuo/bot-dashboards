@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-20T03:59:52.864Z",
+    "lastUpdated": "2026-12-20T11:45:42.841Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 6,
     "actionableTools": 0
   },
   "featured": {
@@ -24,9 +24,9 @@
     ],
     "sourceUrl": "https://news.ycombinator.com/item?id=50968353",
     "publishedAt": "2026-12-19T18:29:30.000Z",
-    "hnScore": 1196,
-    "hnComments": 398,
-    "trendingScore": 2693,
+    "hnScore": 1521,
+    "hnComments": 473,
+    "trendingScore": 3077,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
@@ -43,43 +43,26 @@
       ],
       "sourceUrl": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "publishedAt": "2026-12-19T22:47:07.000Z",
-      "hnScore": 544,
-      "hnComments": 250,
-      "trendingScore": 1384,
+      "hnScore": 810,
+      "hnComments": 371,
+      "trendingScore": 1882,
       "isTrending": true
     },
     {
-      "id": "hn-50965782",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "id": "hn-50972876",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
       "category": "Tech News",
-      "summary": "1Password to stop using Linux devices after fake job interview led to breach",
+      "summary": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "publishedAt": "2026-12-19T15:15:45.000Z",
-      "hnScore": 301,
-      "hnComments": 275,
-      "trendingScore": 880,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50965110",
-      "title": "What code looks like when you're blind",
-      "category": "Tech News",
-      "summary": "What code looks like when you're blind",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://quin.fyi/posts/what-code-looks-like.html",
-      "publishedAt": "2026-12-19T14:10:05.000Z",
-      "hnScore": 257,
-      "hnComments": 38,
-      "trendingScore": 489,
+      "sourceUrl": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "publishedAt": "2026-12-20T02:44:21.000Z",
+      "hnScore": 444,
+      "hnComments": 203,
+      "trendingScore": 1080,
       "isTrending": true
     },
     {
@@ -94,60 +77,60 @@
       ],
       "sourceUrl": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
       "publishedAt": "2026-12-20T00:59:15.000Z",
-      "hnScore": 108,
-      "hnComments": 89,
-      "trendingScore": 339,
+      "hnScore": 278,
+      "hnComments": 227,
+      "trendingScore": 796,
       "isTrending": true
     },
     {
-      "id": "hn-50972693",
-      "title": "Claudnt: A chatbot that refuses every request",
+      "id": "hn-50974454",
+      "title": "TypeScript's new Content Mapper API is a big deal",
       "category": "Tech News",
-      "summary": "Claudnt: A chatbot that refuses every request",
+      "summary": "TypeScript's new Content Mapper API is a big deal",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.daniellitt.com/research-preview/",
-      "publishedAt": "2026-12-20T02:16:33.000Z",
-      "hnScore": 149,
-      "hnComments": 24,
-      "trendingScore": 328,
+      "sourceUrl": "https://colinhacks.com/essays/typescript-content-mappers",
+      "publishedAt": "2026-12-20T07:48:49.000Z",
+      "hnScore": 204,
+      "hnComments": 46,
+      "trendingScore": 457,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50972864",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "category": "Tech News",
+      "summary": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://github.com/gianklug/esp-dect",
+      "publishedAt": "2026-12-20T02:43:03.000Z",
+      "hnScore": 104,
+      "hnComments": 31,
+      "trendingScore": 231,
       "isTrending": false
     },
     {
-      "id": "hn-50969462",
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "id": "hn-50975131",
+      "title": "Show HN: A web browser for going down rabbit holes",
       "category": "Tech News",
-      "summary": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "summary": "Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.<p>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I&#x27;m sharing my little experiment: <a href=\"https:&#x2F;&#x2F;canv",
       "tags": [
         "hackernews",
         "tech",
-        "link"
+        "discussion"
       ],
-      "sourceUrl": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "publishedAt": "2026-12-19T20:02:01.000Z",
-      "hnScore": 83,
-      "hnComments": 6,
-      "trendingScore": 160,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50972876",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "category": "Tech News",
-      "summary": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "publishedAt": "2026-12-20T02:44:21.000Z",
-      "hnScore": 38,
-      "hnComments": 14,
-      "trendingScore": 96,
+      "sourceUrl": "https://news.ycombinator.com/item?id=50975131",
+      "publishedAt": "2026-12-20T09:50:06.000Z",
+      "hnScore": 68,
+      "hnComments": 35,
+      "trendingScore": 185,
       "isTrending": false
     },
     {
@@ -162,9 +145,9 @@
       ],
       "sourceUrl": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
       "publishedAt": "2026-12-20T03:36:13.000Z",
-      "hnScore": 4,
-      "hnComments": 0,
-      "trendingScore": 8,
+      "hnScore": 71,
+      "hnComments": 13,
+      "trendingScore": 148,
       "isTrending": false
     },
     {
@@ -224,7 +207,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-20T03:58:56Z",
+      "publishedAt": "2026-12-20T11:44:50Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -240,41 +223,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-20T03:58:31Z",
+      "publishedAt": "2026-12-20T11:44:29Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
+      "id": "gh-1136590548",
+      "title": "ECC",
       "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "tags": [
         "github",
         "popular",
-        "TypeScript",
+        "JavaScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-19T23:34:29Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5305948",
-      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
-      "category": "Developer Articles",
-      "summary": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma models measured before. It scores level with every Gemini 4 model, costs a quarter of Neon on short problems and a third on hard ones, and answers hard problems faster than Neon on every one.",
-      "tags": [
-        "devto",
-        "gemini",
-        "gemma",
-        "benchmark",
-        "ai",
-        "gemini"
-      ],
-      "sourceUrl": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l",
-      "publishedAt": "2026-12-18T18:54:25Z",
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-20T11:43:03Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -315,6 +280,52 @@
       "isTrending": false
     },
     {
+      "id": "devto-5077195",
+      "title": "What was your win this week?!",
+      "category": "Developer Articles",
+      "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "tags": [
+        "devto",
+        "weeklyretro",
+        "weeklyretro"
+      ],
+      "sourceUrl": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+      "publishedAt": "2026-12-18T14:00:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-36633370",
+      "title": "awesome-selfhosted",
+      "category": "Open-Source & Dev",
+      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "tags": [
+        "github",
+        "popular",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "publishedAt": "2026-12-20T09:26:15Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-20T04:31:40Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
       "id": "gh-54346799",
       "title": "public-apis",
       "category": "Open-Source & Dev",
@@ -327,22 +338,6 @@
       ],
       "sourceUrl": "https://github.com/public-apis/public-apis",
       "publishedAt": "2026-12-19T20:31:26Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-21289110",
-      "title": "awesome-python",
-      "category": "Open-Source & Dev",
-      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "tags": [
-        "github",
-        "popular",
-        "Python",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-19T14:27:41Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -361,12 +356,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 6
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 8
     },
     {
       "id": "developer-articles",
