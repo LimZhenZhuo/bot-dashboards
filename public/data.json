@@ -1,68 +1,51 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-19T20:58:00.707Z",
+    "lastUpdated": "2026-12-20T03:59:52.864Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 4,
+    "openSourceReleases": 5,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50965083",
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "id": "hn-50968353",
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "category": "Tech News",
-    "summary": "<a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256</a>",
+    "summary": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where ",
     "tags": [
       "hackernews",
       "tech",
-      "link",
+      "discussion",
       "featured"
     ],
-    "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
-    "publishedAt": "2026-12-19T14:06:24.000Z",
-    "hnScore": 1477,
-    "hnComments": 578,
-    "trendingScore": 3548,
+    "sourceUrl": "https://news.ycombinator.com/item?id=50968353",
+    "publishedAt": "2026-12-19T18:29:30.000Z",
+    "hnScore": 1196,
+    "hnComments": 398,
+    "trendingScore": 2693,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50966598",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "id": "hn-50971112",
+      "title": "Don't pay Claude API rates",
       "category": "Tech News",
-      "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "Don't pay Claude API rates",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/the-shop/mitnc",
-      "publishedAt": "2026-12-19T16:14:51.000Z",
-      "hnScore": 1279,
-      "hnComments": 348,
-      "trendingScore": 2929,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50968353",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "category": "Tech News",
-      "summary": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where ",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50968353",
-      "publishedAt": "2026-12-19T18:29:30.000Z",
-      "hnScore": 493,
-      "hnComments": 193,
-      "trendingScore": 1243,
+      "sourceUrl": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "hnScore": 544,
+      "hnComments": 250,
+      "trendingScore": 1384,
       "isTrending": true
     },
     {
@@ -77,95 +60,10 @@
       ],
       "sourceUrl": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "publishedAt": "2026-12-19T15:15:45.000Z",
-      "hnScore": 141,
-      "hnComments": 137,
-      "trendingScore": 459,
+      "hnScore": 301,
+      "hnComments": 275,
+      "trendingScore": 880,
       "isTrending": true
-    },
-    {
-      "id": "hn-50968901",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "category": "Tech News",
-      "summary": "I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; serv",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50968901",
-      "publishedAt": "2026-12-19T19:18:21.000Z",
-      "hnScore": 119,
-      "hnComments": 17,
-      "trendingScore": 259,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50967977",
-      "title": "Brilliant Computer Chip Diné Weaving",
-      "category": "Tech News",
-      "summary": "Brilliant Computer Chip Diné Weaving",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "publishedAt": "2026-12-19T17:58:06.000Z",
-      "hnScore": 81,
-      "hnComments": 10,
-      "trendingScore": 171,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50966622",
-      "title": "Low Tech Webring Directory",
-      "category": "Tech News",
-      "summary": "Low Tech Webring Directory",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://emreed.net/LowTech_Directory",
-      "publishedAt": "2026-12-19T16:16:56.000Z",
-      "hnScore": 70,
-      "hnComments": 22,
-      "trendingScore": 165,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50969015",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "category": "Tech News",
-      "summary": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "publishedAt": "2026-12-19T19:26:41.000Z",
-      "hnScore": 58,
-      "hnComments": 12,
-      "trendingScore": 132,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50967788",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "category": "Tech News",
-      "summary": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "publishedAt": "2026-12-19T17:41:33.000Z",
-      "hnScore": 39,
-      "hnComments": 3,
-      "trendingScore": 80,
-      "isTrending": false
     },
     {
       "id": "hn-50965110",
@@ -179,9 +77,94 @@
       ],
       "sourceUrl": "https://quin.fyi/posts/what-code-looks-like.html",
       "publishedAt": "2026-12-19T14:10:05.000Z",
-      "hnScore": 11,
+      "hnScore": 257,
+      "hnComments": 38,
+      "trendingScore": 489,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50972208",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "category": "Tech News",
+      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899d24403885c3dd1bf&#x2F;preprints&#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "publishedAt": "2026-12-20T00:59:15.000Z",
+      "hnScore": 108,
+      "hnComments": 89,
+      "trendingScore": 339,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50972693",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "category": "Tech News",
+      "summary": "Claudnt: A chatbot that refuses every request",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.daniellitt.com/research-preview/",
+      "publishedAt": "2026-12-20T02:16:33.000Z",
+      "hnScore": 149,
+      "hnComments": 24,
+      "trendingScore": 328,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50969462",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "category": "Tech News",
+      "summary": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "publishedAt": "2026-12-19T20:02:01.000Z",
+      "hnScore": 83,
+      "hnComments": 6,
+      "trendingScore": 160,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50972876",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "category": "Tech News",
+      "summary": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "publishedAt": "2026-12-20T02:44:21.000Z",
+      "hnScore": 38,
+      "hnComments": 14,
+      "trendingScore": 96,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50973175",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "category": "Tech News",
+      "summary": "AMD's Venice SoC: Navigating the Data Canals",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "publishedAt": "2026-12-20T03:36:13.000Z",
+      "hnScore": 4,
       "hnComments": 0,
-      "trendingScore": 20,
+      "trendingScore": 8,
       "isTrending": false
     },
     {
@@ -230,22 +213,6 @@
       "isTrending": false
     },
     {
-      "id": "gh-1103012935",
-      "title": "openclaw",
-      "category": "Open-Source & Dev",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-19T20:54:25Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
       "id": "gh-1209966933",
       "title": "rea",
       "category": "Open-Source & Dev",
@@ -257,41 +224,39 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-19T20:33:46Z",
+      "publishedAt": "2026-12-20T03:58:56Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-54346799",
-      "title": "public-apis",
+      "id": "gh-1103012935",
+      "title": "openclaw",
       "category": "Open-Source & Dev",
-      "summary": "A collective list of free APIs",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "tags": [
         "github",
         "popular",
-        "Python",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/public-apis/public-apis",
-      "publishedAt": "2026-12-19T20:31:26Z",
+      "sourceUrl": "https://github.com/openclaw/openclaw",
+      "publishedAt": "2026-12-20T03:58:31Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "devto-5306125",
-      "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
-      "category": "Developer Articles",
-      "summary": "Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0 alpha shows you the same runs, traces, and evals, so you control the loop.",
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "tags": [
-        "devto",
-        "agents",
-        "ai",
-        "cli",
-        "opensource",
-        "agents"
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
       ],
-      "sourceUrl": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf",
-      "publishedAt": "2026-12-18T19:06:17Z",
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-19T23:34:29Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -332,6 +297,40 @@
       "isTrending": false
     },
     {
+      "id": "devto-5178815",
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "category": "Developer Articles",
+      "summary": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
+      "tags": [
+        "devto",
+        "testing",
+        "docker",
+        "postgres",
+        "devops",
+        "testing"
+      ],
+      "sourceUrl": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
+      "publishedAt": "2026-12-18T14:55:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-54346799",
+      "title": "public-apis",
+      "category": "Open-Source & Dev",
+      "summary": "A collective list of free APIs",
+      "tags": [
+        "github",
+        "popular",
+        "Python",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/public-apis/public-apis",
+      "publishedAt": "2026-12-19T20:31:26Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
       "id": "gh-21289110",
       "title": "awesome-python",
       "category": "Open-Source & Dev",
@@ -362,12 +361,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 4
+      "count": 5
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 10
+      "count": 9
     },
     {
       "id": "developer-articles",
