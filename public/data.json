@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-20T16:58:13.131Z",
+    "lastUpdated": "2026-12-20T21:12:39.886Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 7,
+    "openSourceReleases": 5,
     "actionableTools": 0
   },
   "featured": {
@@ -24,45 +24,28 @@
     ],
     "sourceUrl": "https://github.com/LEXUGE/robotic",
     "publishedAt": "2026-12-20T12:37:23.000Z",
-    "hnScore": 914,
-    "hnComments": 393,
-    "trendingScore": 2308,
+    "hnScore": 1273,
+    "hnComments": 538,
+    "trendingScore": 3053,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50975635",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "id": "hn-50977627",
+      "title": "Ask HN: What are your predictions for 2027?",
       "category": "Tech News",
-      "summary": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:<p>2026: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348</a><p>2025: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=424",
       "tags": [
         "hackernews",
         "tech",
-        "link"
+        "discussion"
       ],
-      "sourceUrl": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "publishedAt": "2026-12-20T11:13:15.000Z",
-      "hnScore": 387,
-      "hnComments": 217,
-      "trendingScore": 1034,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50974454",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "category": "Tech News",
-      "summary": "TypeScript's new Content Mapper API is a big deal",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://colinhacks.com/essays/typescript-content-mappers",
-      "publishedAt": "2026-12-20T07:48:49.000Z",
-      "hnScore": 390,
-      "hnComments": 101,
-      "trendingScore": 843,
+      "sourceUrl": "https://news.ycombinator.com/item?id=50977627",
+      "publishedAt": "2026-12-20T15:06:01.000Z",
+      "hnScore": 204,
+      "hnComments": 460,
+      "trendingScore": 1028,
       "isTrending": true
     },
     {
@@ -77,26 +60,43 @@
       ],
       "sourceUrl": "https://news.ycombinator.com/item?id=50975131",
       "publishedAt": "2026-12-20T09:50:06.000Z",
-      "hnScore": 248,
-      "hnComments": 126,
-      "trendingScore": 634,
+      "hnScore": 368,
+      "hnComments": 164,
+      "trendingScore": 866,
       "isTrending": true
     },
     {
-      "id": "hn-50975293",
-      "title": "40C3 – Schedule Calendar",
+      "id": "hn-50979897",
+      "title": "3FS: High Performance Distributed Filesystem",
       "category": "Tech News",
-      "summary": "40C3 – Schedule Calendar",
+      "summary": "3FS: High Performance Distributed Filesystem",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "publishedAt": "2026-12-20T10:20:00.000Z",
-      "hnScore": 127,
-      "hnComments": 11,
-      "trendingScore": 252,
+      "sourceUrl": "https://github.com/deepseek-ai/3fs",
+      "publishedAt": "2026-12-20T18:22:56.000Z",
+      "hnScore": 170,
+      "hnComments": 36,
+      "trendingScore": 382,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50979750",
+      "title": "A 17 year old macOS bug",
+      "category": "Tech News",
+      "summary": "A 17 year old macOS bug",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "publishedAt": "2026-12-20T18:11:16.000Z",
+      "hnScore": 83,
+      "hnComments": 9,
+      "trendingScore": 174,
       "isTrending": true
     },
     {
@@ -111,26 +111,60 @@
       ],
       "sourceUrl": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
       "publishedAt": "2026-12-20T15:23:44.000Z",
-      "hnScore": 14,
-      "hnComments": 1,
-      "trendingScore": 29,
+      "hnScore": 68,
+      "hnComments": 29,
+      "trendingScore": 169,
       "isTrending": false
     },
     {
-      "id": "hn-50978627",
-      "title": "It's (Already) Too Late",
+      "id": "hn-50980867",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
       "category": "Tech News",
-      "summary": "It's (Already) Too Late",
+      "summary": "I Got a Live Feed of Everyone's Gemini Chat Titles",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "publishedAt": "2026-12-20T16:41:00.000Z",
-      "hnScore": 12,
-      "hnComments": 1,
-      "trendingScore": 25,
+      "sourceUrl": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "publishedAt": "2026-12-20T19:52:05.000Z",
+      "hnScore": 59,
+      "hnComments": 13,
+      "trendingScore": 136,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50979538",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "category": "Tech News",
+      "summary": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://luxir.org/",
+      "publishedAt": "2026-12-20T17:54:24.000Z",
+      "hnScore": 57,
+      "hnComments": 8,
+      "trendingScore": 122,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50979374",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "category": "Tech News",
+      "summary": "Lode Runner 2099 (now with online vs/coop play)",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://loderunner2099.techpique.com",
+      "publishedAt": "2026-12-20T17:41:43.000Z",
+      "hnScore": 34,
+      "hnComments": 11,
+      "trendingScore": 81,
       "isTrending": false
     },
     {
@@ -179,22 +213,6 @@
       "isTrending": false
     },
     {
-      "id": "gh-1209966933",
-      "title": "rea",
-      "category": "Open-Source & Dev",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-20T16:57:11Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
       "id": "gh-1103012935",
       "title": "openclaw",
       "category": "Open-Source & Dev",
@@ -206,23 +224,57 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-20T16:57:08Z",
+      "publishedAt": "2026-12-20T21:12:25Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-1136590548",
-      "title": "ECC",
+      "id": "gh-1209966933",
+      "title": "rea",
       "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "tags": [
         "github",
         "popular",
-        "JavaScript",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-20T15:03:28Z",
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-20T21:12:16Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-54346799",
+      "title": "public-apis",
+      "category": "Open-Source & Dev",
+      "summary": "A collective list of free APIs",
+      "tags": [
+        "github",
+        "popular",
+        "Python",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/public-apis/public-apis",
+      "publishedAt": "2026-12-20T21:01:36Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5305948",
+      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
+      "category": "Developer Articles",
+      "summary": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma models measured before. It scores level with every Gemini 4 model, costs a quarter of Neon on short problems and a third on hard ones, and answers hard problems faster than Neon on every one.",
+      "tags": [
+        "devto",
+        "gemini",
+        "gemma",
+        "benchmark",
+        "ai",
+        "gemini"
+      ],
+      "sourceUrl": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l",
+      "publishedAt": "2026-12-18T18:54:25Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -245,24 +297,6 @@
       "isTrending": false
     },
     {
-      "id": "devto-5178815",
-      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "category": "Developer Articles",
-      "summary": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
-      "tags": [
-        "devto",
-        "testing",
-        "docker",
-        "postgres",
-        "devops",
-        "testing"
-      ],
-      "sourceUrl": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
-      "publishedAt": "2026-12-18T14:55:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
       "id": "devto-5077195",
       "title": "What was your win this week?!",
       "category": "Developer Articles",
@@ -278,6 +312,22 @@
       "isTrending": false
     },
     {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-20T15:03:28Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
       "id": "gh-36633370",
       "title": "awesome-selfhosted",
       "category": "Open-Source & Dev",
@@ -289,54 +339,6 @@
       ],
       "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "publishedAt": "2026-12-20T13:57:17Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
-      "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-20T04:31:40Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-54346799",
-      "title": "public-apis",
-      "category": "Open-Source & Dev",
-      "summary": "A collective list of free APIs",
-      "tags": [
-        "github",
-        "popular",
-        "Python",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/public-apis/public-apis",
-      "publishedAt": "2026-12-19T20:31:26Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-21289110",
-      "title": "awesome-python",
-      "category": "Open-Source & Dev",
-      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "tags": [
-        "github",
-        "popular",
-        "Python",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-19T14:27:41Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -355,12 +357,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 7
+      "count": 5
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 7
+      "count": 9
     },
     {
       "id": "developer-articles",
