@@ -65,7 +65,7 @@ describe('SearchFilter', () => {
   });
 
   it('highlights active category', () => {
-    render(<SearchFilter {...defaultProps, activeCategory: 'ai-models'} />);
+    render(<SearchFilter {...defaultProps} activeCategory={'ai-models'} />);
     const aiButton = screen.getByRole('button', { name: /ai & models/i });
     expect(aiButton).toHaveAttribute('aria-pressed', 'true');
   });
@@ -96,35 +96,35 @@ describe('SearchFilter', () => {
   });
 
   it('shows selected tags as pills', () => {
-    render(<SearchFilter {...defaultProps, selectedTags: ['ai', 'research']} />);
+    render(<SearchFilter {...defaultProps} selectedTags={['ai', 'research']} />);
     expect(screen.getByText('#ai')).toBeInTheDocument();
     expect(screen.getByText('#research')).toBeInTheDocument();
   });
 
   it('removes tag when close button clicked', () => {
-    render(<SearchFilter {...defaultProps, selectedTags: ['ai']} />);
+    render(<SearchFilter {...defaultProps} selectedTags={['ai']} />);
     const closeButton = screen.getByRole('button', { name: /remove tag filter: ai/i });
     fireEvent.click(closeButton);
     expect(defaultProps.onTagToggle).toHaveBeenCalledWith('ai');
   });
 
   it('shows clear all button when tags selected', () => {
-    render(<SearchFilter {...defaultProps, selectedTags: ['ai']} />);
+    render(<SearchFilter {...defaultProps} selectedTags={['ai']} />);
     expect(screen.getByRole('button', { name: /clear all/i })).toBeInTheDocument();
   });
 
   it('clears all tags when clear all clicked', () => {
-    render(<SearchFilter {...defaultProps, selectedTags: ['ai', 'research']} />);
+    render(<SearchFilter {...defaultProps} selectedTags={['ai', 'research']} />);
     const clearButton = screen.getByRole('button', { name: /clear all/i });
     fireEvent.click(clearButton);
     expect(defaultProps.onClearTags).toHaveBeenCalled();
   });
 
   it('shows correct results count', () => {
-    render(<SearchFilter {...defaultProps, resultsCount: 1} />);
+    render(<SearchFilter {...defaultProps} resultsCount={1} />);
     expect(screen.getByText('1 brief found')).toBeInTheDocument();
     
-    render(<SearchFilter {...defaultProps, resultsCount: 5} />);
+    render(<SearchFilter {...defaultProps} resultsCount={5} />);
     expect(screen.getByText('5 briefs found')).toBeInTheDocument();
   });
 });

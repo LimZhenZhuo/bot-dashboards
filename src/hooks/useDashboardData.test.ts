@@ -1,4 +1,4 @@
-import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderHook, act, waitFor } from '@testing-library/react';
 import { useDashboardData } from './useDashboardData';
 
@@ -60,16 +60,11 @@ describe('useDashboardData', () => {
   };
 
   beforeEach(() => {
-    vi.useFakeTimers();
     mockFetch.mockReset();
     mockFetch.mockResolvedValue({
       ok: true,
       json: async () => mockData,
     });
-  });
-
-  afterEach(() => {
-    vi.useRealTimers();
   });
 
   it('fetches data on mount', async () => {

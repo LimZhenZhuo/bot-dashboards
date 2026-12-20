@@ -2,9 +2,26 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { renderHook, act } from '@testing-library/react';
 import { useTheme } from './useTheme';
 
+// The global setup mocks matchMedia with matches: false (light preference).
+// Tests that expect the dark default override it here.
+const matchMediaMock = vi.mocked(window.matchMedia);
+
+function setSystemPrefersDark(prefersDark: boolean) {
+  matchMediaMock.mockImplementation(query => ({
+    matches: prefersDark,
+    media: query,
+    onchange: null,
+    addListener: vi.fn(),
+    removeListener: vi.fn(),
+    addEventListener: vi.fn(),
+    removeEventListener: vi.fn(),
+    dispatchEvent: vi.fn(),
+  }));
+}
+
 describe('useTheme', () => {
   beforeEach(() => {
-    vi.useFakeTimers();
+    setSystemPrefersDark(true);
     localStorage.clear();
     document.documentElement.classList.remove('dark', 'light');
   });
@@ -26,6 +43,12 @@ describe('useTheme', () => {
     const { result } = renderHook(() => useTheme());
     expect(result.current.theme).toBe('light');
     expect(document.documentElement.classList.contains('light')).toBe(true);
+  });
+
+  it('falls back to system preference when no localStorage', () => {
+    setSystemPrefersDark(false);
+    const { result } = renderHook(() => useTheme());
+    expect(result.current.theme).toBe('light');
   });
 
   it('toggles theme', () => {

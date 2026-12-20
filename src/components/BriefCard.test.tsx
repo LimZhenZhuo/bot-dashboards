@@ -9,7 +9,8 @@ const mockBrief = {
   summary: 'This is a test summary for the article.',
   tags: ['ai', 'machine-learning', 'tech'],
   sourceUrl: 'https://example.com/article',
-  publishedAt: '2026-12-07T10:30:00Z',
+  // 2 hours ago — keeps relative-time output stable regardless of test run date
+  publishedAt: new Date(Date.now() - 2 * 60 * 60 * 1000).toISOString(),
 };
 
 const mockOnTagClick = vi.fn();
@@ -87,7 +88,9 @@ describe('BriefCard', () => {
   it('applies animation delay based on index', () => {
     const { container } = render(<BriefCard brief={mockBrief} index={2} onTagClick={mockOnTagClick} />);
     const article = container.querySelector('article');
-    expect(article).toHaveStyle({ animationDelay: '100ms' });
+    // jsdom's getComputedStyle does not reflect inline animation-delay,
+    // so assert on the inline style attribute directly.
+    expect(article?.getAttribute('style')).toContain('animation-delay: 100ms');
   });
 
   it('shows +N more for tags beyond 5', () => {

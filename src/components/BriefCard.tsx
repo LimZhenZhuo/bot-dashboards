@@ -107,7 +107,6 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
                   onTagClick(tag);
                 }}
                 className="inline-flex items-center gap-1 rounded-full border border-border bg-background px-2.5 py-0.5 text-xs font-medium text-foreground hover:bg-accent hover:border-primary/50 transition-colors"
-                role="listitem"
                 aria-label={`Filter by tag: ${tag}`}
               >
                 <Tag className="h-2.5 w-2.5" />
