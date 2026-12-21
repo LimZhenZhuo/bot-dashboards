@@ -1,102 +1,51 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-21T04:33:54.045Z",
+    "lastUpdated": "2026-12-21T13:00:27.911Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 4,
+    "openSourceReleases": 7,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50983207",
-    "title": "Goodbye, Anthropic",
+    "id": "hn-50982847",
+    "title": "Unexpected goal drift during use of an internal model",
     "category": "Tech News",
-    "summary": "Goodbye, Anthropic",
+    "summary": "<a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-...</a>",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://verne.sh/goodbye-anthropic/",
-    "publishedAt": "2026-12-20T23:50:36.000Z",
-    "hnScore": 627,
-    "hnComments": 292,
-    "trendingScore": 1609,
+    "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "publishedAt": "2026-12-20T23:00:07.000Z",
+    "hnScore": 405,
+    "hnComments": 425,
+    "trendingScore": 1236,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50980867",
-      "title": "I got a live feed of everyone's Gemini chat titles",
+      "id": "hn-50988103",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
       "category": "Tech News",
-      "summary": "I got a live feed of everyone's Gemini chat titles",
+      "summary": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "publishedAt": "2026-12-20T19:52:05.000Z",
-      "hnScore": 570,
-      "hnComments": 170,
-      "trendingScore": 1269,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50983734",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "category": "Tech News",
-      "summary": "Anthropic's developer backlash has officially broken a GitHub record",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "publishedAt": "2026-12-21T00:50:08.000Z",
-      "hnScore": 306,
-      "hnComments": 154,
-      "trendingScore": 810,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50983657",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "category": "Tech News",
-      "summary": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "publishedAt": "2026-12-21T00:41:17.000Z",
-      "hnScore": 314,
-      "hnComments": 89,
-      "trendingScore": 731,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50984048",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "category": "Tech News",
-      "summary": "Anthropic to block Claude from being used to pretrain new AI models",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "publishedAt": "2026-12-21T01:30:52.000Z",
-      "hnScore": 216,
-      "hnComments": 45,
-      "trendingScore": 484,
+      "sourceUrl": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "publishedAt": "2026-12-21T09:32:34.000Z",
+      "hnScore": 493,
+      "hnComments": 197,
+      "trendingScore": 1235,
       "isTrending": true
     },
     {
@@ -111,27 +60,27 @@
       ],
       "sourceUrl": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
       "publishedAt": "2026-12-21T00:22:16.000Z",
-      "hnScore": 100,
-      "hnComments": 35,
-      "trendingScore": 241,
-      "isTrending": false
+      "hnScore": 237,
+      "hnComments": 92,
+      "trendingScore": 531,
+      "isTrending": true
     },
     {
-      "id": "hn-50984235",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "id": "hn-50988234",
+      "title": "Working on Servo and improving the web platform for everyone",
       "category": "Tech News",
-      "summary": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "summary": "Working on Servo and improving the web platform for everyone",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "publishedAt": "2026-12-21T01:58:31.000Z",
-      "hnScore": 91,
-      "hnComments": 43,
-      "trendingScore": 240,
-      "isTrending": false
+      "sourceUrl": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "publishedAt": "2026-12-21T09:47:28.000Z",
+      "hnScore": 181,
+      "hnComments": 41,
+      "trendingScore": 409,
+      "isTrending": true
     },
     {
       "id": "hn-50982646",
@@ -145,87 +94,87 @@
       ],
       "sourceUrl": "https://arxiv.org/abs/2611.34923",
       "publishedAt": "2026-12-20T22:37:03.000Z",
-      "hnScore": 63,
+      "hnScore": 136,
+      "hnComments": 7,
+      "trendingScore": 240,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50984249",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "category": "Tech News",
+      "summary": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://words.filippo.io/yubikey-agent-pqc/",
+      "publishedAt": "2026-12-21T01:59:29.000Z",
+      "hnScore": 112,
+      "hnComments": 26,
+      "trendingScore": 233,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50989370",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "category": "Tech News",
+      "summary": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://actionmeshv2.rsabathier.com/",
+      "publishedAt": "2026-12-21T12:01:44.000Z",
+      "hnScore": 28,
       "hnComments": 2,
-      "trendingScore": 121,
+      "trendingScore": 58,
       "isTrending": false
     },
     {
-      "id": "hn-50984976",
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "category": "Tech News",
-      "summary": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-      "publishedAt": "2026-12-21T03:14:44.000Z",
-      "hnScore": 34,
-      "hnComments": 16,
-      "trendingScore": 91,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50984568",
-      "title": "MIT IAP 2027",
-      "category": "Tech News",
-      "summary": "MIT IAP 2027",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-      "publishedAt": "2026-12-21T02:36:01.000Z",
-      "hnScore": 12,
-      "hnComments": 0,
-      "trendingScore": 24,
-      "isTrending": false
-    },
-    {
-      "id": "arxiv-2612.30538v1",
-      "title": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
+      "id": "arxiv-2612.31363v1",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
       "category": "Research Papers",
-      "summary": "Data-to-text (D2T) generation describes the task of verbalizing data, often given as attribute-value pairs. While this task is relevant for many different data domains beyond the traditionally well-explored tasks of weather forecasting, restaurant recommendations, and sports reporting, a major chall",
+      "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challeng",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.30538v1",
-      "publishedAt": "2026-12-18T11:23:55Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.31363v1",
+      "publishedAt": "2026-12-18T18:59:56Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.30536v1",
-      "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
+      "id": "arxiv-2612.31362v1",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
       "category": "Research Papers",
-      "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We introduce a framework for evaluating Persian literary allusions through (1) classical poetry annotations ",
+      "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.30536v1",
-      "publishedAt": "2026-12-18T11:22:06Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.31362v1",
+      "publishedAt": "2026-12-18T18:59:52Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.30534v1",
-      "title": "When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques",
+      "id": "arxiv-2612.31361v1",
+      "title": "CaRP: Confidence and Reliability in Parsing",
       "category": "Research Papers",
-      "summary": "Alarm-based prescriptive process monitoring techniques augment process-aware information systems with proactive decision support. They raise alarms during ongoing process executions that in turn may trigger process adaptations to prevent or mitigate undesirable outcomes. To balance alarm earliness a",
+      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong.  ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.30534v1",
-      "publishedAt": "2026-12-18T11:20:29Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.31361v1",
+      "publishedAt": "2026-12-18T18:59:47Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -241,7 +190,109 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-21T04:31:34Z",
+      "publishedAt": "2026-12-21T12:59:15Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-21T12:51:29Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1148788086",
+      "title": "skills",
+      "category": "Open-Source & Dev",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "tags": [
+        "github",
+        "popular",
+        "Shell",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/mattpocock/skills",
+      "publishedAt": "2026-12-21T11:32:25Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5324167",
+      "title": "Benchmarking Gemini Decisions API on Othello and Chess Against Token Generation",
+      "category": "Developer Articles",
+      "summary": "Can zero-output-token AI compete in 60 games? Speed, cost, strength, and thinking-cap traps        ...",
+      "tags": [
+        "devto",
+        "gemini",
+        "ai",
+        "python",
+        "softwareengineering",
+        "gemini"
+      ],
+      "sourceUrl": "https://dev.to/gde/benchmarking-gemini-decisions-api-on-othello-and-chess-against-token-generation-57g8",
+      "publishedAt": "2026-12-21T04:37:39Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5178830",
+      "title": "Can Modern Web Guidance Improve a Booking Dialog?",
+      "category": "Developer Articles",
+      "summary": "In Chrome, the confirmation dialog opened on Cancel, closed on Escape, and returned focus to its...",
+      "tags": [
+        "devto",
+        "webdev",
+        "a11y",
+        "ai",
+        "testing",
+        "webdev"
+      ],
+      "sourceUrl": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947",
+      "publishedAt": "2026-12-20T13:56:00Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5257798",
+      "title": "The ADK Hello World on a Laptop CPU, With Gemma 4 on a Cloud TPU",
+      "category": "Developer Articles",
+      "summary": "The ADK 2.x hello world agent runs on a laptop CPU and sends every model call to Gemma 4 E2B on vLLM on one Cloud TPU v5e chip. Scored by code over 200 sessions, it answers right 199 times in 200, at 1.42 seconds per question.",
+      "tags": [
+        "devto",
+        "gemma",
+        "adk",
+        "tpu",
+        "vllm",
+        "gemma"
+      ],
+      "sourceUrl": "https://dev.to/gde/the-adk-hello-world-on-a-laptop-cpu-with-gemma-4-on-a-cloud-tpu-2ijk",
+      "publishedAt": "2026-12-20T13:05:05Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-132750724",
+      "title": "build-your-own-x",
+      "category": "Open-Source & Dev",
+      "summary": "Master programming by recreating your favorite technologies from scratch.",
+      "tags": [
+        "github",
+        "popular",
+        "Markdown",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/codecrafters-io/build-your-own-x",
+      "publishedAt": "2026-12-21T10:50:25Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -257,7 +308,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-21T02:46:44Z",
+      "publishedAt": "2026-12-21T06:39:09Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-21T05:55:05Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -276,76 +343,6 @@
       "publishedAt": "2026-12-20T22:23:14Z",
       "trendingScore": 0,
       "isTrending": false
-    },
-    {
-      "id": "devto-5306125",
-      "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
-      "category": "Developer Articles",
-      "summary": "Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0 alpha shows you the same runs, traces, and evals, so you control the loop.",
-      "tags": [
-        "devto",
-        "agents",
-        "ai",
-        "cli",
-        "opensource",
-        "agents"
-      ],
-      "sourceUrl": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf",
-      "publishedAt": "2026-12-18T19:06:17Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5305948",
-      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
-      "category": "Developer Articles",
-      "summary": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma models measured before. It scores level with every Gemini 4 model, costs a quarter of Neon on short problems and a third on hard ones, and answers hard problems faster than Neon on every one.",
-      "tags": [
-        "devto",
-        "gemini",
-        "gemma",
-        "benchmark",
-        "ai",
-        "gemini"
-      ],
-      "sourceUrl": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l",
-      "publishedAt": "2026-12-18T18:54:25Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5258015",
-      "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
-      "category": "Developer Articles",
-      "summary": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scored by code over 200 sessions, it answers right 200 times in 200, at 1.27 seconds per question.",
-      "tags": [
-        "devto",
-        "gemma",
-        "adk",
-        "tpu",
-        "vllm",
-        "gemma"
-      ],
-      "sourceUrl": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b",
-      "publishedAt": "2026-12-18T17:38:30Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-54346799",
-      "title": "public-apis",
-      "category": "Open-Source & Dev",
-      "summary": "A collective list of free APIs",
-      "tags": [
-        "github",
-        "popular",
-        "Python",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/public-apis/public-apis",
-      "publishedAt": "2026-12-20T21:01:36Z",
-      "trendingScore": 0,
-      "isTrending": false
     }
   ],
   "categories": [
@@ -362,12 +359,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 4
+      "count": 7
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 10
+      "count": 7
     },
     {
       "id": "developer-articles",
