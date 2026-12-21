@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-21T13:58:37.422Z",
+    "lastUpdated": "2026-12-21T14:31:10.833Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -24,9 +24,9 @@
     ],
     "sourceUrl": "https://twitter.com/arthurmensch/status/2134902728568774739",
     "publishedAt": "2026-12-21T09:32:34.000Z",
-    "hnScore": 665,
-    "hnComments": 265,
-    "trendingScore": 1648,
+    "hnScore": 755,
+    "hnComments": 313,
+    "trendingScore": 1877,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
@@ -43,26 +43,9 @@
       ],
       "sourceUrl": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
       "publishedAt": "2026-12-21T09:47:28.000Z",
-      "hnScore": 217,
-      "hnComments": 59,
-      "trendingScore": 500,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50984249",
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "category": "Tech News",
-      "summary": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://words.filippo.io/yubikey-agent-pqc/",
-      "publishedAt": "2026-12-21T01:59:29.000Z",
-      "hnScore": 133,
-      "hnComments": 27,
-      "trendingScore": 268,
+      "hnScore": 238,
+      "hnComments": 75,
+      "trendingScore": 560,
       "isTrending": true
     },
     {
@@ -77,26 +60,26 @@
       ],
       "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "publishedAt": "2026-12-21T12:23:01.000Z",
-      "hnScore": 82,
-      "hnComments": 31,
-      "trendingScore": 207,
+      "hnScore": 132,
+      "hnComments": 56,
+      "trendingScore": 340,
       "isTrending": true
     },
     {
-      "id": "hn-50989370",
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "id": "hn-50984249",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
       "category": "Tech News",
-      "summary": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "summary": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://actionmeshv2.rsabathier.com/",
-      "publishedAt": "2026-12-21T12:01:44.000Z",
-      "hnScore": 57,
-      "hnComments": 8,
-      "trendingScore": 123,
+      "sourceUrl": "https://words.filippo.io/yubikey-agent-pqc/",
+      "publishedAt": "2026-12-21T01:59:29.000Z",
+      "hnScore": 144,
+      "hnComments": 30,
+      "trendingScore": 290,
       "isTrending": true
     },
     {
@@ -111,26 +94,43 @@
       ],
       "sourceUrl": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
       "publishedAt": "2026-12-21T12:54:46.000Z",
-      "hnScore": 36,
-      "hnComments": 5,
-      "trendingScore": 79,
-      "isTrending": false
+      "hnScore": 73,
+      "hnComments": 23,
+      "trendingScore": 177,
+      "isTrending": true
     },
     {
-      "id": "hn-50987260",
-      "title": "Free the Firmware",
+      "id": "hn-50989370",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
       "category": "Tech News",
-      "summary": "Free the Firmware",
+      "summary": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://freethefirmware.org/",
-      "publishedAt": "2026-12-21T07:45:21.000Z",
-      "hnScore": 30,
-      "hnComments": 9,
-      "trendingScore": 69,
+      "sourceUrl": "https://actionmeshv2.rsabathier.com/",
+      "publishedAt": "2026-12-21T12:01:44.000Z",
+      "hnScore": 69,
+      "hnComments": 13,
+      "trendingScore": 153,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50990681",
+      "title": "OpenAI Voyager announced",
+      "category": "Tech News",
+      "summary": "OpenAI Voyager announced",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://openai.com/index/voyager/",
+      "publishedAt": "2026-12-21T13:58:01.000Z",
+      "hnScore": 40,
+      "hnComments": 15,
+      "trendingScore": 102,
       "isTrending": false
     },
     {
@@ -190,39 +190,39 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-21T13:57:17Z",
+      "publishedAt": "2026-12-21T14:30:59Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-85077558",
-      "title": "developer-roadmap",
+      "id": "gh-1136590548",
+      "title": "ECC",
       "category": "Open-Source & Dev",
-      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-21T14:30:43Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "tags": [
         "github",
         "popular",
         "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
-      "publishedAt": "2026-12-21T13:57:10Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1209966933",
-      "title": "rea",
-      "category": "Open-Source & Dev",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-21T13:56:42Z",
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-21T14:28:58Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -281,18 +281,34 @@
       "isTrending": false
     },
     {
-      "id": "gh-1136590548",
-      "title": "ECC",
+      "id": "gh-1209966933",
+      "title": "rea",
       "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "tags": [
         "github",
         "popular",
-        "JavaScript",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-21T13:56:40Z",
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-21T14:18:22Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-85077558",
+      "title": "developer-roadmap",
+      "category": "Open-Source & Dev",
+      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
+      "publishedAt": "2026-12-21T14:09:41Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -325,22 +341,6 @@
       ],
       "sourceUrl": "https://github.com/codecrafters-io/build-your-own-x",
       "publishedAt": "2026-12-21T10:50:25Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
-      "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-21T05:55:05Z",
       "trendingScore": 0,
       "isTrending": false
     }
