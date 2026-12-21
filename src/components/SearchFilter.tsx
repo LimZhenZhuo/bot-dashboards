@@ -57,7 +57,7 @@ export function SearchFilter({
   };
 
   return (
-    <section className="border-b border-border/50 glass-panel" aria-labelledby="filter-heading">
+    <section className="relative z-30 border-b border-border/50 glass-panel" aria-labelledby="filter-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4">
         <div className="space-y-4">
           {/* Filter Presets */}

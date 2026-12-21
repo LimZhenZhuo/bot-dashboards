@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 import { cn } from '../lib/utils';
 import { useFilterPresets } from '../hooks/useFilterPresets';
@@ -19,6 +19,26 @@ export function FilterPresets({
   const [newPresetName, setNewPresetName] = useState('');
   const [showDeleteConfirm, setShowDeleteConfirm] = useState<string | null>(null);
   const [expandedPresetId, setExpandedPresetId] = useState<string | null>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  // Close the presets dropdown when clicking outside it
+  useEffect(() => {
+    if (expandedPresetId !== 'presets') return;
+    const handleClickOutside = (event: MouseEvent) => {
+      if (containerRef.current && !containerRef.current.contains(event.target as Node)) {
+        setExpandedPresetId(null);
+      }
+    };
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setExpandedPresetId(null);
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [expandedPresetId]);
 
   const currentPreset = getPreset(activeCategory);
 
@@ -37,7 +57,7 @@ export function FilterPresets({
   return (
     <div className="space-y-4">
       {/* Presets Dropdown */}
-      <div className="relative">
+      <div className="relative" ref={containerRef}>
         <button
           onClick={() => setExpandedPresetId(expandedPresetId === 'presets' ? null : 'presets')}
           className={cn(
