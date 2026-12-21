@@ -55,9 +55,9 @@ describe('utils', () => {
       expect(result).toBe('3d ago');
     });
 
-    it('falls back to formatDate for very old dates', () => {
+    it('falls back to compact date for very old dates', () => {
       const result = formatRelativeTime('2026-11-01T12:00:00Z');
-      expect(result).toMatch(/Nov 1, 2026/);
+      expect(result).toMatch(/Nov 1/);
     });
   });
 

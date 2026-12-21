@@ -8,6 +8,9 @@ interface FeaturedCardProps {
 }
 
 export function FeaturedCard({ featured }: FeaturedCardProps) {
+  // Hide the summary when it merely repeats the title
+  const summary = featured.summary.trim() === featured.title.trim() ? '' : featured.summary;
+
   return (
     <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6" aria-labelledby="featured-heading">
       <div className="grid gap-6 md:grid-cols-12">
@@ -19,12 +22,12 @@ export function FeaturedCard({ featured }: FeaturedCardProps) {
 
             {/* Category Badge */}
             <div className="mb-4 flex items-center gap-2">
-              <span className={cn('inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium', getCategoryColor(featured.category))}>
+              <span className={cn('inline-flex shrink-0 items-center rounded-full px-3 py-1 text-xs font-medium', getCategoryColor(featured.category))}>
                 {featured.category}
               </span>
                           <TrendingBadge isTrending={featured.isTrending} trendingScore={featured.trendingScore} size="md" />
-              <time className="text-xs text-muted-foreground" dateTime={featured.publishedAt}>
-                <Clock className="h-3 w-3 inline-block align-middle mr-1" />
+              <time className="ml-auto flex shrink-0 items-center gap-1 text-xs text-muted-foreground" dateTime={featured.publishedAt}>
+                <Clock className="h-3 w-3" aria-hidden="true" />
                 {formatRelativeTime(featured.publishedAt)}
               </time>
             </div>
@@ -35,9 +38,11 @@ export function FeaturedCard({ featured }: FeaturedCardProps) {
             </h2>
 
             {/* Summary */}
-            <p className="mb-4 text-lg text-muted-foreground leading-relaxed">
-              {featured.summary}
-            </p>
+            {summary && (
+              <p className="mb-4 text-lg text-muted-foreground leading-relaxed">
+                {summary}
+              </p>
+            )}
 
             {/* Why It Matters */}
             <div className="mb-4 rounded-lg bg-primary/5 p-4 border border-primary/10">
@@ -53,14 +58,14 @@ export function FeaturedCard({ featured }: FeaturedCardProps) {
             </div>
 
             {/* Tags */}
-            <div className="mb-4 flex flex-wrap gap-2" role="list" aria-label="Tags">
+            <div className="mb-4 flex flex-wrap gap-2" aria-label="Tags">
               {featured.tags.map((tag) => (
                 <button
                   key={tag}
                   className="inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-foreground hover:bg-accent hover:border-primary/50 transition-colors"
                   aria-label={`Filter by tag: ${tag}`}
                 >
-                  <Tag className="h-3 w-3" />
+                  <Tag className="h-3 w-3" aria-hidden="true" />
                   #{tag}
                 </button>
               ))}

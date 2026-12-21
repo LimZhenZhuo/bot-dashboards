@@ -64,7 +64,7 @@ test.describe('Live Dashboard', () => {
 
   test('should filter by tags', async ({ page }) => {
     // Click on a tag
-    const firstTag = page.locator('button:has-text("#")').first();
+    const firstTag = page.locator('button[aria-label^="Filter by tag:"]').first();
     const tagText = await firstTag.textContent();
     
     if (tagText) {

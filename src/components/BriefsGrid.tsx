@@ -28,7 +28,7 @@ export function BriefsGrid({ briefs, onTagClick }: BriefsGridProps) {
           {briefs.length} brief{briefs.length !== 1 ? 's' : ''}
         </span>
       </div>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {briefs.map((brief, index) => (
           <BriefCard key={brief.id} brief={brief} index={index} onTagClick={onTagClick} />
         ))}

@@ -37,9 +37,9 @@ describe('BriefCard', () => {
 
   it('renders tags', () => {
     render(<BriefCard brief={mockBrief} index={0} onTagClick={mockOnTagClick} />);
-    expect(screen.getByText('#ai')).toBeInTheDocument();
-    expect(screen.getByText('#machine-learning')).toBeInTheDocument();
-    expect(screen.getByText('#tech')).toBeInTheDocument();
+    expect(screen.getByText('ai')).toBeInTheDocument();
+    expect(screen.getByText('machine-learning')).toBeInTheDocument();
+    expect(screen.getByText('tech')).toBeInTheDocument();
   });
 
   it('renders relative time', () => {
@@ -49,7 +49,7 @@ describe('BriefCard', () => {
 
   it('renders read more link', () => {
     render(<BriefCard brief={mockBrief} index={0} onTagClick={mockOnTagClick} />);
-    const link = screen.getByRole('link', { name: /read more/i });
+    const link = screen.getByRole('link', { name: /read/i });
     expect(link).toHaveAttribute('href', 'https://example.com/article');
     expect(link).toHaveAttribute('target', '_blank');
   });
@@ -93,12 +93,18 @@ describe('BriefCard', () => {
     expect(article?.getAttribute('style')).toContain('animation-delay: 100ms');
   });
 
-  it('shows +N more for tags beyond 5', () => {
+  it('shows +N for tags beyond 3', () => {
     const briefWithManyTags = {
       ...mockBrief,
       tags: ['tag1', 'tag2', 'tag3', 'tag4', 'tag5', 'tag6', 'tag7'],
     };
     render(<BriefCard brief={briefWithManyTags} index={0} onTagClick={mockOnTagClick} />);
-    expect(screen.getByText('+2 more')).toBeInTheDocument();
+    expect(screen.getByText('+4')).toBeInTheDocument();
+  });
+
+  it('hides summary when it duplicates the title', () => {
+    const duplicateBrief = { ...mockBrief, summary: mockBrief.title };
+    render(<BriefCard brief={duplicateBrief} index={0} onTagClick={mockOnTagClick} />);
+    expect(screen.queryByText('Test Article Title', { selector: 'p' })).not.toBeInTheDocument();
   });
 });

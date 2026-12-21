@@ -28,7 +28,8 @@ export function formatRelativeTime(dateString: string): string {
   if (diffMins < 60) return `${diffMins}m ago`;
   if (diffHours < 24) return `${diffHours}h ago`;
   if (diffDays < 7) return `${diffDays}d ago`;
-  return formatDate(dateString);
+  // Compact date so it never wraps inside cards
+  return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 }
 
 export function getCategoryColor(category: string): string {
