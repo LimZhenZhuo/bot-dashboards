@@ -57,7 +57,7 @@ export function SearchFilter({
   };
 
   return (
-    <section className="border-b border-border/50 bg-background/50" aria-labelledby="filter-heading">
+    <section className="border-b border-border/50 glass-panel" aria-labelledby="filter-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4">
         <div className="space-y-4">
           {/* Filter Presets */}
@@ -72,8 +72,8 @@ export function SearchFilter({
             {/* Search Input */}
             <div className="relative flex-1">
               <label htmlFor="search" className="sr-only">Search briefs</label>
-              <div className="relative">
-                <Search className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
+              <div className="relative group/search">
+                <Search className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground transition-colors group-focus-within/search:text-primary" aria-hidden="true" />
                 <input
                   ref={searchInputRef}
                   id="search"
@@ -82,7 +82,7 @@ export function SearchFilter({
                   onChange={(e) => onSearchChange(e.target.value)}
                   onKeyDown={handleKeyDown}
                   placeholder="Search briefs... (press / to focus)"
-                  className="w-full rounded-lg border border-border bg-background pl-10 pr-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
+                  className="w-full rounded-lg border border-border bg-background/70 pl-10 pr-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground transition-all focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 focus:shadow-md focus:shadow-primary/5"
                   autoComplete="off"
                 />
                 {searchQuery && (
@@ -107,16 +107,16 @@ export function SearchFilter({
                   key={cat.id}
                   onClick={() => onCategoryChange(cat.id as CategoryId)}
                   className={cn(
-                    'inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium transition-all',
+                    'inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium transition-all duration-200',
                     activeCategory === cat.id
-                      ? 'bg-primary text-primary-foreground shadow-sm'
-                      : 'bg-background text-foreground hover:bg-accent border border-border'
+                      ? 'bg-primary text-primary-foreground shadow-md shadow-primary/25 scale-105'
+                      : 'bg-background/70 text-foreground hover:bg-accent hover:scale-105 border border-border'
                   )}
                   aria-pressed={activeCategory === cat.id}
                 >
                   {cat.label}
                   <span className={cn(
-                    'inline-flex h-5 w-5 items-center justify-center rounded-full text-xs font-medium',
+                    'inline-flex h-5 min-w-5 items-center justify-center rounded-full px-1 text-xs font-medium transition-colors',
                     activeCategory === cat.id
                       ? 'bg-primary-foreground/20 text-primary-foreground'
                       : 'bg-muted text-muted-foreground'

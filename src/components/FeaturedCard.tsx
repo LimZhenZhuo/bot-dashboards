@@ -13,7 +13,10 @@ export function FeaturedCard({ featured }: FeaturedCardProps) {
       <div className="grid gap-6 md:grid-cols-12">
         {/* Main Card */}
         <article className="col-span-12 md:col-span-8 animate-slide-up">
-          <div className="relative overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-sm transition-shadow hover:shadow-md">
+          <div className="gradient-ring spotlight-card glass-panel group relative overflow-hidden rounded-2xl border border-border p-6 shadow-sm transition-all duration-300 hover:shadow-xl hover:shadow-primary/5">
+            {/* Shimmer accent line across the top */}
+            <div className="shimmer-line absolute inset-x-0 top-0 h-px bg-primary/20" aria-hidden="true" />
+
             {/* Category Badge */}
             <div className="mb-4 flex items-center gap-2">
               <span className={cn('inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium', getCategoryColor(featured.category))}>
@@ -27,7 +30,7 @@ export function FeaturedCard({ featured }: FeaturedCardProps) {
             </div>
 
             {/* Title */}
-            <h2 id="featured-heading" className="mb-3 text-2xl font-bold text-foreground sm:text-3xl">
+            <h2 id="featured-heading" className="mb-3 text-2xl font-bold text-foreground sm:text-3xl text-balance">
               {featured.title}
             </h2>
 
@@ -54,8 +57,7 @@ export function FeaturedCard({ featured }: FeaturedCardProps) {
               {featured.tags.map((tag) => (
                 <button
                   key={tag}
-                  className="inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-foreground hover:bg-accent transition-colors"
-                  role="listitem"
+                  className="inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-foreground hover:bg-accent hover:border-primary/50 transition-colors"
                   aria-label={`Filter by tag: ${tag}`}
                 >
                   <Tag className="h-3 w-3" />
@@ -80,13 +82,13 @@ export function FeaturedCard({ featured }: FeaturedCardProps) {
         {/* Sidebar - Quick Stats */}
         <aside className="col-span-12 md:col-span-4 animate-slide-up" style={{ animationDelay: '100ms' }}>
           <div className="sticky top-24 space-y-4">
-            <div className="rounded-xl border border-border bg-card p-5">
+            <div className="gradient-ring glass-panel rounded-xl border border-border p-5">
               <h3 className="mb-3 font-semibold text-foreground">Top Signal</h3>
               <p className="text-sm text-muted-foreground">
                 This is the most significant development today, selected for its potential impact across the tech landscape.
               </p>
             </div>
-            <div className="rounded-xl border border-border bg-card p-5">
+            <div className="gradient-ring glass-panel rounded-xl border border-border p-5">
               <h3 className="mb-3 font-semibold text-foreground">How It Works</h3>
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-center gap-2">

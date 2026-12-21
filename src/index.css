@@ -65,6 +65,29 @@
   --color-secondary-foreground: #f8fafc;
 }
 
+/* Explicit light override: without this, a dark-preference system keeps
+   dark colors even after the user toggles to light mode, because the
+   prefers-color-scheme media query above still matches :root. */
+.light {
+  --color-background: #ffffff;
+  --color-foreground: #0f172a;
+  --color-card: #ffffff;
+  --color-card-foreground: #0f172a;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #0f172a;
+  --color-muted: #f1f5f9;
+  --color-muted-foreground: #64748b;
+  --color-border: #e2e8f0;
+  --color-input: #e2e8f0;
+  --color-ring: #0ea5e9;
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #f8fafc;
+  --color-accent: #f1f5f9;
+  --color-accent-foreground: #0f172a;
+  --color-secondary: #f1f5f9;
+  --color-secondary-foreground: #0f172a;
+}
+
 /* Category colors for dark mode */
 .dark {
   --color-category-ai: #38bdf8;
@@ -128,6 +151,151 @@ body {
 @keyframes slideUp {
   from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Modern dashboard visual system ─────────────────────────────── */
+
+/* Aurora gradient mesh backdrop (fixed, behind everything) */
+.aurora-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.aurora-bg::before,
+.aurora-bg::after {
+  content: '';
+  position: absolute;
+  width: 60vmax;
+  height: 60vmax;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.14;
+}
+.aurora-bg::before {
+  top: -20vmax;
+  left: -10vmax;
+  background: radial-gradient(circle at center, var(--color-primary), transparent 65%);
+  animation: auroraDrift 24s ease-in-out infinite alternate;
+}
+.aurora-bg::after {
+  bottom: -25vmax;
+  right: -15vmax;
+  background: radial-gradient(circle at center, var(--color-category-research), transparent 65%);
+  animation: auroraDrift 30s ease-in-out infinite alternate-reverse;
+}
+.dark .aurora-bg::before { opacity: 0.20; }
+.dark .aurora-bg::after { opacity: 0.16; }
+
+@keyframes auroraDrift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(8vmax, 6vmax, 0) scale(1.15); }
+}
+
+/* Subtle dot-grid texture over the aurora */
+.dot-grid {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(color-mix(in srgb, var(--color-muted-foreground) 22%, transparent) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 30%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 30%, transparent 100%);
+}
+
+/* Glass panel: frosted card used for header, stat cards, featured card */
+.glass-panel {
+  background: color-mix(in srgb, var(--color-card) 78%, transparent);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* Gradient border ring via padding trick */
+.gradient-ring {
+  position: relative;
+}
+.gradient-ring::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--color-primary) 55%, transparent), transparent 40%, color-mix(in srgb, var(--color-category-research) 45%, transparent));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Spotlight hover: radial glow follows the pointer (set --x/----y inline) */
+.spotlight-card {
+  position: relative;
+}
+.spotlight-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(420px circle at var(--spot-x, 50%) var(--spot-y, 50%), color-mix(in srgb, var(--color-primary) 10%, transparent), transparent 65%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.spotlight-card:hover::after { opacity: 1; }
+
+/* Animated gradient text for hero/branding */
+.text-gradient {
+  background: linear-gradient(120deg, var(--color-primary), var(--color-category-research) 55%, var(--color-category-oss));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientShift 8s ease infinite;
+}
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% center; }
+  50% { background-position: 100% center; }
+}
+
+/* Stat number pop-in */
+@utility animate-count-in {
+  animation: countIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes countIn {
+  from { opacity: 0; transform: translateY(8px) scale(0.92); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Shimmer sweep for the featured card accent */
+.shimmer-line {
+  position: relative;
+  overflow: hidden;
+}
+.shimmer-line::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-primary) 45%, transparent), transparent);
+  animation: shimmer 3.5s ease-in-out infinite;
+}
+@keyframes shimmer {
+  0% { left: -60%; }
+  60%, 100% { left: 130%; }
+}
+
+/* Skeleton pulse for loading placeholders */
+@utility animate-skeleton {
+  animation: skeletonPulse 1.6s ease-in-out infinite;
+}
+@keyframes skeletonPulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 0.85; }
 }
 
 @keyframes flicker {

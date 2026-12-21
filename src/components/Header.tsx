@@ -20,23 +20,23 @@ export function Header({ meta, onRefresh, onExportJson, onExportCsv, onSchemaVie
   const [showMenu, setShowMenu] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-border/50 bg-background/80 backdrop-blur-sm">
+    <header className="sticky top-0 z-40 w-full border-b border-border/50 glass-panel">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-4">
           {/* Logo & Title */}
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary">
+            <div className="gradient-ring flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary shadow-sm transition-transform hover:scale-105">
               <Bot className="h-5 w-5" aria-hidden="true" />
             </div>
             <div>
-              <h1 className="text-lg font-semibold text-foreground">Live Dashboards</h1>
+              <h1 className="text-lg font-semibold text-gradient">Live Dashboards</h1>
               <p className="text-xs text-muted-foreground">Curated Tech / Research Digest</p>
             </div>
           </div>
 
           {/* Status Badge & Last Updated */}
           <div className="hidden md:flex items-center gap-4">
-            <div className="flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
+            <div className="gradient-ring flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
               <span className="relative flex h-2 w-2">
                 <span className="animate-pulse absolute inset-0 h-full w-full rounded-full bg-primary opacity-75" />
                 <span className="relative h-full w-full rounded-full bg-primary" />

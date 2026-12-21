@@ -48,11 +48,18 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
   const CategoryIcon = categoryIcons[brief.category] || FileText;
   const readingTime = calculateReadingTime(brief.summary + ' ' + brief.title);
 
+  const handleMouseMove = (e: React.MouseEvent<HTMLElement>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    e.currentTarget.style.setProperty('--spot-x', `${e.clientX - rect.left}px`);
+    e.currentTarget.style.setProperty('--spot-y', `${e.clientY - rect.top}px`);
+  };
+
   return (
     <article
-      className="group animate-fade-in relative overflow-hidden rounded-xl border border-border bg-card p-5 transition-all duration-200 hover:border-primary/30 hover:shadow-lg"
+      className="group animate-fade-in spotlight-card glass-panel relative overflow-hidden rounded-xl border border-border p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-lg hover:shadow-primary/5"
       style={{ animationDelay: `${index * 50}ms` }}
       tabIndex={0}
+      onMouseMove={handleMouseMove}
       onKeyDown={(e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
@@ -64,8 +71,11 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
     >
       <div className="flex items-start gap-4">
         {/* Category Icon */}
-        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-          <CategoryIcon className="h-6 w-6" aria-hidden="true" />
+        <div className="relative shrink-0" aria-hidden="true">
+          <div className="absolute inset-0 rounded-lg bg-primary/20 opacity-0 blur-md transition-opacity duration-200 group-hover:opacity-100" />
+          <div className="relative flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary transition-transform duration-200 group-hover:scale-110">
+            <CategoryIcon className="h-6 w-6" />
+          </div>
         </div>
 
         {/* Content */}
