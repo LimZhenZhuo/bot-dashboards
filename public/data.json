@@ -1,126 +1,41 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-20T21:12:39.886Z",
+    "lastUpdated": "2026-12-21T04:33:54.045Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 4,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50976255",
-    "title": "Block Anthropic traffic from your websites",
+    "id": "hn-50983207",
+    "title": "Goodbye, Anthropic",
     "category": "Tech News",
-    "summary": "Block Anthropic traffic from your websites",
+    "summary": "Goodbye, Anthropic",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://github.com/LEXUGE/robotic",
-    "publishedAt": "2026-12-20T12:37:23.000Z",
-    "hnScore": 1273,
-    "hnComments": 538,
-    "trendingScore": 3053,
+    "sourceUrl": "https://verne.sh/goodbye-anthropic/",
+    "publishedAt": "2026-12-20T23:50:36.000Z",
+    "hnScore": 627,
+    "hnComments": 292,
+    "trendingScore": 1609,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50977627",
-      "title": "Ask HN: What are your predictions for 2027?",
-      "category": "Tech News",
-      "summary": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:<p>2026: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348</a><p>2025: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=424",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50977627",
-      "publishedAt": "2026-12-20T15:06:01.000Z",
-      "hnScore": 204,
-      "hnComments": 460,
-      "trendingScore": 1028,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50975131",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "category": "Tech News",
-      "summary": "Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.<p>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I&#x27;m sharing my little experiment: <a href=\"https:&#x2F;&#x2F;canv",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=50975131",
-      "publishedAt": "2026-12-20T09:50:06.000Z",
-      "hnScore": 368,
-      "hnComments": 164,
-      "trendingScore": 866,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50979897",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "category": "Tech News",
-      "summary": "3FS: High Performance Distributed Filesystem",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://github.com/deepseek-ai/3fs",
-      "publishedAt": "2026-12-20T18:22:56.000Z",
-      "hnScore": 170,
-      "hnComments": 36,
-      "trendingScore": 382,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50979750",
-      "title": "A 17 year old macOS bug",
-      "category": "Tech News",
-      "summary": "A 17 year old macOS bug",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "publishedAt": "2026-12-20T18:11:16.000Z",
-      "hnScore": 83,
-      "hnComments": 9,
-      "trendingScore": 174,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50977830",
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "category": "Tech News",
-      "summary": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "publishedAt": "2026-12-20T15:23:44.000Z",
-      "hnScore": 68,
-      "hnComments": 29,
-      "trendingScore": 169,
-      "isTrending": false
-    },
-    {
       "id": "hn-50980867",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
       "category": "Tech News",
-      "summary": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "summary": "I got a live feed of everyone's Gemini chat titles",
       "tags": [
         "hackernews",
         "tech",
@@ -128,87 +43,189 @@
       ],
       "sourceUrl": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "publishedAt": "2026-12-20T19:52:05.000Z",
-      "hnScore": 59,
-      "hnComments": 13,
-      "trendingScore": 136,
-      "isTrending": false
+      "hnScore": 570,
+      "hnComments": 170,
+      "trendingScore": 1269,
+      "isTrending": true
     },
     {
-      "id": "hn-50979538",
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "id": "hn-50983734",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "category": "Tech News",
-      "summary": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "summary": "Anthropic's developer backlash has officially broken a GitHub record",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://luxir.org/",
-      "publishedAt": "2026-12-20T17:54:24.000Z",
-      "hnScore": 57,
-      "hnComments": 8,
-      "trendingScore": 122,
-      "isTrending": false
+      "sourceUrl": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "publishedAt": "2026-12-21T00:50:08.000Z",
+      "hnScore": 306,
+      "hnComments": 154,
+      "trendingScore": 810,
+      "isTrending": true
     },
     {
-      "id": "hn-50979374",
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "id": "hn-50983657",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "category": "Tech News",
-      "summary": "Lode Runner 2099 (now with online vs/coop play)",
+      "summary": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://loderunner2099.techpique.com",
-      "publishedAt": "2026-12-20T17:41:43.000Z",
+      "sourceUrl": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "publishedAt": "2026-12-21T00:41:17.000Z",
+      "hnScore": 314,
+      "hnComments": 89,
+      "trendingScore": 731,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50984048",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "category": "Tech News",
+      "summary": "Anthropic to block Claude from being used to pretrain new AI models",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "hnScore": 216,
+      "hnComments": 45,
+      "trendingScore": 484,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50983461",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "category": "Tech News",
+      "summary": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "publishedAt": "2026-12-21T00:22:16.000Z",
+      "hnScore": 100,
+      "hnComments": 35,
+      "trendingScore": 241,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50984235",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "category": "Tech News",
+      "summary": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "publishedAt": "2026-12-21T01:58:31.000Z",
+      "hnScore": 91,
+      "hnComments": 43,
+      "trendingScore": 240,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50982646",
+      "title": "Mixture-of-Loops Transformer",
+      "category": "Tech News",
+      "summary": "Mixture-of-Loops Transformer",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2611.34923",
+      "publishedAt": "2026-12-20T22:37:03.000Z",
+      "hnScore": 63,
+      "hnComments": 2,
+      "trendingScore": 121,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50984976",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "category": "Tech News",
+      "summary": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "publishedAt": "2026-12-21T03:14:44.000Z",
       "hnScore": 34,
-      "hnComments": 11,
-      "trendingScore": 81,
+      "hnComments": 16,
+      "trendingScore": 91,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.29449v1",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "id": "hn-50984568",
+      "title": "MIT IAP 2027",
+      "category": "Tech News",
+      "summary": "MIT IAP 2027",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "publishedAt": "2026-12-21T02:36:01.000Z",
+      "hnScore": 12,
+      "hnComments": 0,
+      "trendingScore": 24,
+      "isTrending": false
+    },
+    {
+      "id": "arxiv-2612.30538v1",
+      "title": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
       "category": "Research Papers",
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob",
+      "summary": "Data-to-text (D2T) generation describes the task of verbalizing data, often given as attribute-value pairs. While this task is relevant for many different data domains beyond the traditionally well-explored tasks of weather forecasting, restaurant recommendations, and sports reporting, a major chall",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.29449v1",
-      "publishedAt": "2026-12-17T18:59:59Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.30538v1",
+      "publishedAt": "2026-12-18T11:23:55Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.29450v1",
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "id": "arxiv-2612.30536v1",
+      "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
       "category": "Research Papers",
-      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ",
+      "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We introduce a framework for evaluating Persian literary allusions through (1) classical poetry annotations ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.29450v1",
-      "publishedAt": "2026-12-17T18:59:59Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.30536v1",
+      "publishedAt": "2026-12-18T11:22:06Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.29448v1",
-      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "id": "arxiv-2612.30534v1",
+      "title": "When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques",
       "category": "Research Papers",
-      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and th",
+      "summary": "Alarm-based prescriptive process monitoring techniques augment process-aware information systems with proactive decision support. They raise alarms during ongoing process executions that in turn may trigger process adaptations to prevent or mitigate undesirable outcomes. To balance alarm earliness a",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.29448v1",
-      "publishedAt": "2026-12-17T18:59:58Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.30534v1",
+      "publishedAt": "2026-12-18T11:20:29Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -224,7 +241,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-20T21:12:25Z",
+      "publishedAt": "2026-12-21T04:31:34Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -240,23 +257,41 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-20T21:12:16Z",
+      "publishedAt": "2026-12-21T02:46:44Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-54346799",
-      "title": "public-apis",
+      "id": "gh-21289110",
+      "title": "awesome-python",
       "category": "Open-Source & Dev",
-      "summary": "A collective list of free APIs",
+      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "tags": [
         "github",
         "popular",
         "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/public-apis/public-apis",
-      "publishedAt": "2026-12-20T21:01:36Z",
+      "sourceUrl": "https://github.com/vinta/awesome-python",
+      "publishedAt": "2026-12-20T22:23:14Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5306125",
+      "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
+      "category": "Developer Articles",
+      "summary": "Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0 alpha shows you the same runs, traces, and evals, so you control the loop.",
+      "tags": [
+        "devto",
+        "agents",
+        "ai",
+        "cli",
+        "opensource",
+        "agents"
+      ],
+      "sourceUrl": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf",
+      "publishedAt": "2026-12-18T19:06:17Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -297,48 +332,18 @@
       "isTrending": false
     },
     {
-      "id": "devto-5077195",
-      "title": "What was your win this week?!",
-      "category": "Developer Articles",
-      "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-      "tags": [
-        "devto",
-        "weeklyretro",
-        "weeklyretro"
-      ],
-      "sourceUrl": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
-      "publishedAt": "2026-12-18T14:00:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1136590548",
-      "title": "ECC",
+      "id": "gh-54346799",
+      "title": "public-apis",
       "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "summary": "A collective list of free APIs",
       "tags": [
         "github",
         "popular",
-        "JavaScript",
+        "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-20T15:03:28Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-36633370",
-      "title": "awesome-selfhosted",
-      "category": "Open-Source & Dev",
-      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "tags": [
-        "github",
-        "popular",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-20T13:57:17Z",
+      "sourceUrl": "https://github.com/public-apis/public-apis",
+      "publishedAt": "2026-12-20T21:01:36Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -357,12 +362,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 4
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 10
     },
     {
       "id": "developer-articles",
