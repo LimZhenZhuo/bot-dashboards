@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-21T13:00:27.911Z",
+    "lastUpdated": "2026-12-21T13:58:37.422Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -12,59 +12,25 @@
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50982847",
-    "title": "Unexpected goal drift during use of an internal model",
+    "id": "hn-50988103",
+    "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
     "category": "Tech News",
-    "summary": "<a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-...</a>",
+    "summary": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-    "publishedAt": "2026-12-20T23:00:07.000Z",
-    "hnScore": 405,
-    "hnComments": 425,
-    "trendingScore": 1236,
+    "sourceUrl": "https://twitter.com/arthurmensch/status/2134902728568774739",
+    "publishedAt": "2026-12-21T09:32:34.000Z",
+    "hnScore": 665,
+    "hnComments": 265,
+    "trendingScore": 1648,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
-    {
-      "id": "hn-50988103",
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "category": "Tech News",
-      "summary": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "publishedAt": "2026-12-21T09:32:34.000Z",
-      "hnScore": 493,
-      "hnComments": 197,
-      "trendingScore": 1235,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50983461",
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "category": "Tech News",
-      "summary": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "publishedAt": "2026-12-21T00:22:16.000Z",
-      "hnScore": 237,
-      "hnComments": 92,
-      "trendingScore": 531,
-      "isTrending": true
-    },
     {
       "id": "hn-50988234",
       "title": "Working on Servo and improving the web platform for everyone",
@@ -77,26 +43,9 @@
       ],
       "sourceUrl": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
       "publishedAt": "2026-12-21T09:47:28.000Z",
-      "hnScore": 181,
-      "hnComments": 41,
-      "trendingScore": 409,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50982646",
-      "title": "Mixture-of-Loops Transformer",
-      "category": "Tech News",
-      "summary": "Mixture-of-Loops Transformer",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2611.34923",
-      "publishedAt": "2026-12-20T22:37:03.000Z",
-      "hnScore": 136,
-      "hnComments": 7,
-      "trendingScore": 240,
+      "hnScore": 217,
+      "hnComments": 59,
+      "trendingScore": 500,
       "isTrending": true
     },
     {
@@ -111,10 +60,27 @@
       ],
       "sourceUrl": "https://words.filippo.io/yubikey-agent-pqc/",
       "publishedAt": "2026-12-21T01:59:29.000Z",
-      "hnScore": 112,
-      "hnComments": 26,
-      "trendingScore": 233,
-      "isTrending": false
+      "hnScore": 133,
+      "hnComments": 27,
+      "trendingScore": 268,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50989599",
+      "title": "Meta Spies on Muse Conversations",
+      "category": "Tech News",
+      "summary": "Meta Spies on Muse Conversations",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "publishedAt": "2026-12-21T12:23:01.000Z",
+      "hnScore": 82,
+      "hnComments": 31,
+      "trendingScore": 207,
+      "isTrending": true
     },
     {
       "id": "hn-50989370",
@@ -128,9 +94,43 @@
       ],
       "sourceUrl": "https://actionmeshv2.rsabathier.com/",
       "publishedAt": "2026-12-21T12:01:44.000Z",
-      "hnScore": 28,
-      "hnComments": 2,
-      "trendingScore": 58,
+      "hnScore": 57,
+      "hnComments": 8,
+      "trendingScore": 123,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50989948",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "category": "Tech News",
+      "summary": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "publishedAt": "2026-12-21T12:54:46.000Z",
+      "hnScore": 36,
+      "hnComments": 5,
+      "trendingScore": 79,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50987260",
+      "title": "Free the Firmware",
+      "category": "Tech News",
+      "summary": "Free the Firmware",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://freethefirmware.org/",
+      "publishedAt": "2026-12-21T07:45:21.000Z",
+      "hnScore": 30,
+      "hnComments": 9,
+      "trendingScore": 69,
       "isTrending": false
     },
     {
@@ -190,39 +190,39 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-21T12:59:15Z",
+      "publishedAt": "2026-12-21T13:57:17Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-1136590548",
-      "title": "ECC",
+      "id": "gh-85077558",
+      "title": "developer-roadmap",
       "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "tags": [
         "github",
         "popular",
-        "JavaScript",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-21T12:51:29Z",
+      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
+      "publishedAt": "2026-12-21T13:57:10Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-1148788086",
-      "title": "skills",
+      "id": "gh-1209966933",
+      "title": "rea",
       "category": "Open-Source & Dev",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "tags": [
         "github",
         "popular",
-        "Shell",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/mattpocock/skills",
-      "publishedAt": "2026-12-21T11:32:25Z",
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-21T13:56:42Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -281,6 +281,38 @@
       "isTrending": false
     },
     {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-21T13:56:40Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1148788086",
+      "title": "skills",
+      "category": "Open-Source & Dev",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "tags": [
+        "github",
+        "popular",
+        "Shell",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/mattpocock/skills",
+      "publishedAt": "2026-12-21T11:32:25Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
       "id": "gh-132750724",
       "title": "build-your-own-x",
       "category": "Open-Source & Dev",
@@ -297,22 +329,6 @@
       "isTrending": false
     },
     {
-      "id": "gh-1209966933",
-      "title": "rea",
-      "category": "Open-Source & Dev",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-21T06:39:09Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
       "id": "gh-28457823",
       "title": "freeCodeCamp",
       "category": "Open-Source & Dev",
@@ -325,22 +341,6 @@
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
       "publishedAt": "2026-12-21T05:55:05Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-21289110",
-      "title": "awesome-python",
-      "category": "Open-Source & Dev",
-      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "tags": [
-        "github",
-        "popular",
-        "Python",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-20T22:23:14Z",
       "trendingScore": 0,
       "isTrending": false
     }
