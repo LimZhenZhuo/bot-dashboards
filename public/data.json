@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-22T00:10:06.744Z",
+    "lastUpdated": "2026-12-22T06:04:27.341Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -12,203 +12,203 @@
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50995718",
-    "title": "Opus 5.6 and Sonnet 5.6",
+    "id": "hn-50999227",
+    "title": "\"I can't give you that tokenizer\"",
     "category": "Tech News",
-    "summary": "System card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...</a>",
+    "summary": "\"I can't give you that tokenizer\"",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "publishedAt": "2026-12-21T19:36:02.000Z",
-    "hnScore": 896,
-    "hnComments": 1046,
-    "trendingScore": 3201,
+    "sourceUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "publishedAt": "2026-12-21T23:34:20.000Z",
+    "hnScore": 1481,
+    "hnComments": 459,
+    "trendingScore": 3403,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50997088",
-      "title": "Don't cancel your subscriptions, open-source your traces",
+      "id": "hn-51000839",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "category": "Tech News",
-      "summary": "Don't cancel your subscriptions, open-source your traces",
+      "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.jonat.li/writing/share-your-traces",
-      "publishedAt": "2026-12-21T20:45:25.000Z",
-      "hnScore": 482,
-      "hnComments": 122,
-      "trendingScore": 1106,
+      "sourceUrl": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "publishedAt": "2026-12-22T02:18:16.000Z",
+      "hnScore": 332,
+      "hnComments": 138,
+      "trendingScore": 837,
       "isTrending": true
     },
     {
-      "id": "hn-50996047",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "id": "hn-51000756",
+      "title": "Kimi K3.2 Flash",
       "category": "Tech News",
-      "summary": "Upload your agent logs to accelerate open-source LLM research",
+      "summary": "Kimi K3.2 Flash",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://commontraces.org/",
-      "publishedAt": "2026-12-21T19:52:37.000Z",
-      "hnScore": 295,
-      "hnComments": 37,
-      "trendingScore": 617,
+      "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedAt": "2026-12-22T02:10:43.000Z",
+      "hnScore": 366,
+      "hnComments": 86,
+      "trendingScore": 826,
       "isTrending": true
     },
     {
-      "id": "hn-50997270",
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "id": "hn-50999634",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "category": "Tech News",
-      "summary": "Portugal's largest bank shuts website and app after cyberattack",
+      "summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.cgd.pt/",
-      "publishedAt": "2026-12-21T20:57:27.000Z",
-      "hnScore": 165,
-      "hnComments": 83,
-      "trendingScore": 439,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "publishedAt": "2026-12-22T00:09:39.000Z",
+      "hnScore": 265,
+      "hnComments": 48,
+      "trendingScore": 565,
       "isTrending": true
     },
     {
-      "id": "hn-50999227",
-      "title": "Opus 5.6 can't write a tokenizer",
+      "id": "hn-51001448",
+      "title": "Sitting Congress members have ties to Anthropic",
       "category": "Tech News",
-      "summary": "Opus 5.6 can't write a tokenizer",
+      "summary": "Sitting Congress members have ties to Anthropic",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "publishedAt": "2026-12-21T23:34:20.000Z",
-      "hnScore": 138,
-      "hnComments": 30,
-      "trendingScore": 319,
+      "sourceUrl": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "publishedAt": "2026-12-22T03:33:41.000Z",
+      "hnScore": 218,
+      "hnComments": 55,
+      "trendingScore": 505,
       "isTrending": true
     },
     {
-      "id": "hn-50995231",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "id": "hn-51000903",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "category": "Tech News",
-      "summary": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "summary": "Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914<p>&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51000903",
+      "publishedAt": "2026-12-22T02:25:42.000Z",
+      "hnScore": 181,
+      "hnComments": 23,
+      "trendingScore": 381,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50999318",
+      "title": "Apple Container (2025)",
+      "category": "Tech News",
+      "summary": "Apple Container (2025)",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "publishedAt": "2026-12-21T19:10:16.000Z",
-      "hnScore": 95,
-      "hnComments": 60,
-      "trendingScore": 265,
+      "sourceUrl": "https://github.com/apple/container",
+      "publishedAt": "2026-12-21T23:42:42.000Z",
+      "hnScore": 176,
+      "hnComments": 32,
+      "trendingScore": 373,
       "isTrending": false
     },
     {
-      "id": "hn-50997945",
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "id": "hn-51000025",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
       "category": "Tech News",
-      "summary": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "summary": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "publishedAt": "2026-12-21T21:46:34.000Z",
-      "hnScore": 45,
-      "hnComments": 6,
-      "trendingScore": 97,
+      "sourceUrl": "https://mesmer.tools/free-tools/tts-generator",
+      "publishedAt": "2026-12-22T00:48:53.000Z",
+      "hnScore": 99,
+      "hnComments": 21,
+      "trendingScore": 217,
       "isTrending": false
     },
     {
-      "id": "hn-50999149",
-      "title": "An Update from the GameMaker Team",
+      "id": "hn-51001491",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
       "category": "Tech News",
-      "summary": "An Update from the GameMaker Team",
+      "summary": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://gamemaker.io/en/blog/gamemaker-team-update",
-      "publishedAt": "2026-12-21T23:26:51.000Z",
-      "hnScore": 25,
-      "hnComments": 3,
-      "trendingScore": 54,
+      "sourceUrl": "https://github.com/day50-dev/unrefuse",
+      "publishedAt": "2026-12-22T03:39:25.000Z",
+      "hnScore": 24,
+      "hnComments": 0,
+      "trendingScore": 47,
       "isTrending": false
     },
     {
-      "id": "hn-50998800",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "category": "Tech News",
-      "summary": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://iacr.org/policy/ai_statement.html",
-      "publishedAt": "2026-12-21T22:56:11.000Z",
-      "hnScore": 19,
-      "hnComments": 6,
-      "trendingScore": 46,
-      "isTrending": false
-    },
-    {
-      "id": "arxiv-2612.31363v1",
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "id": "arxiv-2612.31368v1",
+      "title": "A Graded Delegation Architecture for Agentic Commerce",
       "category": "Research Papers",
-      "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challeng",
+      "summary": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an archit",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.31363v1",
-      "publishedAt": "2026-12-18T18:59:56Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.31368v1",
+      "publishedAt": "2026-12-20T11:42:11Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.31362v1",
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "id": "arxiv-2612.33114v1",
+      "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
       "category": "Research Papers",
-      "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling",
+      "summary": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each input creates distinct limitations for domain-specific applications. Text prompts fail for concepts outside the model's learned semantic space, while geometric prompts incorporating ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.31362v1",
-      "publishedAt": "2026-12-18T18:59:52Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.33114v1",
+      "publishedAt": "2026-12-20T10:41:22Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.31361v1",
-      "title": "CaRP: Confidence and Reliability in Parsing",
+      "id": "arxiv-2612.33108v1",
+      "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
       "category": "Research Papers",
-      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong.  ",
+      "summary": "Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose energy equals the number of violated constraints. Under this view, Markov Chain Monte Carlo methods such as single-site Gibbs sampling explore assignments with progressively fewer violations. Exact update",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.31361v1",
-      "publishedAt": "2026-12-18T18:59:47Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.33108v1",
+      "publishedAt": "2026-12-20T10:33:06Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -224,7 +224,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-22T00:09:45Z",
+      "publishedAt": "2026-12-22T05:59:51Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -240,7 +240,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-22T00:09:24Z",
+      "publishedAt": "2026-12-22T05:57:43Z",
       "trendingScore": 0,
       "isTrending": false
     },
