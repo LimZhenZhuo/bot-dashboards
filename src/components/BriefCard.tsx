@@ -1,13 +1,17 @@
-import { ExternalLink, Tag, Clock, Share2, Copy } from 'lucide-react';
+import { ExternalLink, Tag, Clock, Share2, Copy, Link2 } from 'lucide-react';
 import { cn, formatRelativeTime, getCategoryColor } from '../lib/utils';
 import { BookmarkButton } from './BookmarkButton';
 import { TrendingBadge } from './TrendingBadge';
+import { HighlightText } from './HighlightText';
 import type { Brief } from '../types';
 
 interface BriefCardProps {
   brief: Brief;
   index: number;
   onTagClick: (tag: string) => void;
+  searchQuery?: string;
+  onShowRelated?: (brief: Brief) => void;
+  variant?: 'grid' | 'list';
 }
 
 function copyToClipboard(text: string) {
@@ -30,7 +34,7 @@ function shareArticle(title: string, url: string) {
   }
 }
 
-export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
+export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRelated, variant = 'grid' }: BriefCardProps) {
   // Hide the summary when it merely repeats the title (common in HN items)
   const summary = brief.summary.trim() === brief.title.trim() ? '' : brief.summary;
 
@@ -39,6 +43,54 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
     e.currentTarget.style.setProperty('--spot-x', `${e.clientX - rect.left}px`);
     e.currentTarget.style.setProperty('--spot-y', `${e.clientY - rect.top}px`);
   };
+
+  const openSource = () => window.open(brief.sourceUrl, '_blank', 'noopener,noreferrer');
+
+  if (variant === 'list') {
+    return (
+      <article
+        className="group animate-fade-in spotlight-card glass-panel relative flex items-center gap-3 overflow-hidden rounded-xl border border-border px-4 py-2.5 transition-all duration-200 hover:border-primary/30 hover:shadow-md hover:shadow-primary/5"
+        style={{ animationDelay: `${index * 40}ms` }}
+        tabIndex={0}
+        onMouseMove={handleMouseMove}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openSource();
+          }
+        }}
+        role="button"
+        aria-label={`Open ${brief.title}`}
+      >
+        <span className={cn('inline-flex shrink-0 items-center rounded-full px-2 py-0.5 text-[11px] font-medium', getCategoryColor(brief.category))}>
+          {brief.category}
+        </span>
+        <TrendingBadge isTrending={brief.isTrending} trendingScore={brief.trendingScore} size="sm" />
+        <h3 className="min-w-0 flex-1 truncate text-sm font-medium text-foreground transition-colors group-hover:text-primary">
+          <HighlightText text={brief.title} query={searchQuery} />
+        </h3>
+        <time className="hidden shrink-0 text-[11px] text-muted-foreground sm:block" dateTime={brief.publishedAt}>
+          {formatRelativeTime(brief.publishedAt)}
+        </time>
+        <div className="flex shrink-0 items-center gap-0.5">
+          {onShowRelated && (
+            <button
+              onClick={(e) => {
+                e.stopPropagation();
+                onShowRelated(brief);
+              }}
+              className="rounded-md p-1.5 text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+              aria-label={`Show articles related to ${brief.title}`}
+              title="Related articles"
+            >
+              <Link2 className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+          )}
+          <BookmarkButton brief={brief} size="sm" />
+        </div>
+      </article>
+    );
+  }
 
   return (
     <article
@@ -69,13 +121,13 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
 
       {/* Title: fixed 2-line zone keeps every card the same height */}
       <h3 className="mb-1.5 line-clamp-2 min-h-10 text-[15px] font-semibold leading-5 text-foreground transition-colors group-hover:text-primary">
-        {brief.title}
+        <HighlightText text={brief.title} query={searchQuery} />
       </h3>
 
       {/* Summary: fixed 2-line zone; spacer keeps height when it duplicates the title */}
       {summary ? (
         <p className="mb-3 line-clamp-2 min-h-10 text-[13px] leading-5 text-muted-foreground">
-          {summary}
+          <HighlightText text={summary} query={searchQuery} />
         </p>
       ) : (
         <div className="mb-3 min-h-10" aria-hidden="true" />
@@ -117,6 +169,19 @@ export function BriefCard({ brief, index, onTagClick }: BriefCardProps) {
           <ExternalLink className="h-3 w-3" aria-hidden="true" />
         </a>
         <div className="flex items-center gap-0.5">
+          {onShowRelated && (
+            <button
+              onClick={(e) => {
+                e.stopPropagation();
+                onShowRelated(brief);
+              }}
+              className="rounded-md p-1.5 text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+              aria-label={`Show articles related to ${brief.title}`}
+              title="Related articles"
+            >
+              <Link2 className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+          )}
           <button
             onClick={(e) => {
               e.stopPropagation();

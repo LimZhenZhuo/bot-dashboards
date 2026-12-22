@@ -1,8 +1,9 @@
 import { useState, useRef, useEffect } from 'react';
-import { Search, X, Filter, Tag, ChevronDown } from 'lucide-react';
+import { Search, X, Filter, Tag, ChevronDown, ArrowUpDown, Clock3, LayoutGrid, List } from 'lucide-react';
 import { cn } from '../lib/utils';
 import { FilterPresets } from './FilterPresets';
 import type { CategoryId, Category } from '../types';
+import type { SortOption, TimeRange } from '../hooks/useBriefFilters';
 
 interface SearchFilterProps {
   categories: Category[];
@@ -15,7 +16,27 @@ interface SearchFilterProps {
   onTagToggle: (tag: string) => void;
   onClearTags: () => void;
   resultsCount: number;
+  sort: SortOption;
+  onSortChange: (sort: SortOption) => void;
+  timeRange: TimeRange;
+  onTimeRangeChange: (range: TimeRange) => void;
+  view: 'grid' | 'list';
+  onViewChange: (view: 'grid' | 'list') => void;
 }
+
+const SORT_LABELS: Record<SortOption, string> = {
+  newest: 'Newest first',
+  oldest: 'Oldest first',
+  trending: 'Trending',
+  category: 'By category',
+};
+
+const TIME_RANGES: Array<{ id: TimeRange; label: string }> = [
+  { id: 'all', label: 'All time' },
+  { id: '24h', label: '24h' },
+  { id: '7d', label: '7 days' },
+  { id: '30d', label: '30 days' },
+];
 
 export function SearchFilter({
   categories,
@@ -28,9 +49,17 @@ export function SearchFilter({
   onTagToggle,
   onClearTags,
   resultsCount,
+  sort,
+  onSortChange,
+  timeRange,
+  onTimeRangeChange,
+  view,
+  onViewChange,
 }: SearchFilterProps) {
   const [showTagDropdown, setShowTagDropdown] = useState(false);
+  const [showSortDropdown, setShowSortDropdown] = useState(false);
   const tagDropdownRef = useRef<HTMLDivElement>(null);
+  const sortDropdownRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
   // Focus search on mount
@@ -38,11 +67,14 @@ export function SearchFilter({
     searchInputRef.current?.focus();
   }, []);
 
-  // Close dropdown when clicking outside
+  // Close dropdowns when clicking outside
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
       if (tagDropdownRef.current && !tagDropdownRef.current.contains(event.target as Node)) {
         setShowTagDropdown(false);
+      }
+      if (sortDropdownRef.current && !sortDropdownRef.current.contains(event.target as Node)) {
+        setShowSortDropdown(false);
       }
     };
     document.addEventListener('mousedown', handleClickOutside);
@@ -52,6 +84,7 @@ export function SearchFilter({
   const handleKeyDown = (event: React.KeyboardEvent) => {
     if (event.key === 'Escape') {
       setShowTagDropdown(false);
+      setShowSortDropdown(false);
       searchInputRef.current?.blur();
     }
   };
@@ -125,6 +158,101 @@ export function SearchFilter({
                   </span>
                 </button>
               ))}
+            </div>
+          </div>
+
+          {/* Sort, Time Range & View Controls */}
+          <div className="flex flex-wrap items-center gap-3">
+            {/* Sort Dropdown */}
+            <div className="relative" ref={sortDropdownRef}>
+              <button
+                onClick={() => setShowSortDropdown(!showSortDropdown)}
+                className={cn(
+                  'flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm text-foreground transition-colors hover:bg-accent',
+                  showSortDropdown && 'border-primary'
+                )}
+                aria-expanded={showSortDropdown}
+                aria-haspopup="listbox"
+                aria-label="Sort briefs"
+              >
+                <ArrowUpDown className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
+                {SORT_LABELS[sort]}
+                <ChevronDown className={cn('h-4 w-4 text-muted-foreground transition-transform', showSortDropdown && 'rotate-180')} aria-hidden="true" />
+              </button>
+              {showSortDropdown && (
+                <div
+                  className="absolute z-50 mt-2 w-44 rounded-md border border-border bg-popover p-1 shadow-lg ring-1 ring-border animate-fade-in"
+                  role="listbox"
+                  aria-label="Sort options"
+                >
+                  {(Object.keys(SORT_LABELS) as SortOption[]).map(option => (
+                    <button
+                      key={option}
+                      onClick={() => {
+                        onSortChange(option);
+                        setShowSortDropdown(false);
+                      }}
+                      className={cn(
+                        'flex w-full items-center justify-between rounded px-3 py-1.5 text-sm text-popover-foreground transition-colors hover:bg-accent',
+                        sort === option && 'font-medium text-primary'
+                      )}
+                      role="option"
+                      aria-selected={sort === option}
+                    >
+                      {SORT_LABELS[option]}
+                      {sort === option && <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            {/* Time Range Chips */}
+            <div className="flex items-center gap-1 rounded-lg border border-border bg-background/70 p-0.5" role="group" aria-label="Filter by time range">
+              <Clock3 className="ml-1.5 h-3.5 w-3.5 text-muted-foreground" aria-hidden="true" />
+              {TIME_RANGES.map(({ id, label }) => (
+                <button
+                  key={id}
+                  onClick={() => onTimeRangeChange(id)}
+                  className={cn(
+                    'rounded-md px-2.5 py-1 text-xs font-medium transition-colors',
+                    timeRange === id
+                      ? 'bg-primary text-primary-foreground shadow-sm'
+                      : 'text-muted-foreground hover:text-foreground hover:bg-accent'
+                  )}
+                  aria-pressed={timeRange === id}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+
+            {/* View Toggle */}
+            <div className="flex items-center gap-0.5 rounded-lg border border-border bg-background/70 p-0.5" role="group" aria-label="Change view">
+              <button
+                onClick={() => onViewChange('grid')}
+                className={cn(
+                  'rounded-md p-1.5 transition-colors',
+                  view === 'grid' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground hover:bg-accent'
+                )}
+                aria-pressed={view === 'grid'}
+                aria-label="Grid view"
+                title="Grid view"
+              >
+                <LayoutGrid className="h-4 w-4" aria-hidden="true" />
+              </button>
+              <button
+                onClick={() => onViewChange('list')}
+                className={cn(
+                  'rounded-md p-1.5 transition-colors',
+                  view === 'list' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground hover:bg-accent'
+                )}
+                aria-pressed={view === 'list'}
+                aria-label="List view"
+                title="List view"
+              >
+                <List className="h-4 w-4" aria-hidden="true" />
+              </button>
             </div>
           </div>
 
