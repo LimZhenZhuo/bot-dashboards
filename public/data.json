@@ -1,153 +1,170 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-21T14:53:12.057Z",
+    "lastUpdated": "2026-12-22T00:10:06.744Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 6,
+    "openSourceReleases": 5,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-50990681",
-    "title": "OpenAI Voyager announced",
+    "id": "hn-50995718",
+    "title": "Opus 5.6 and Sonnet 5.6",
     "category": "Tech News",
-    "summary": "OpenAI Voyager announced",
+    "summary": "System card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...</a>",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://openai.com/index/voyager/",
-    "publishedAt": "2026-12-21T13:58:01.000Z",
-    "hnScore": 136,
-    "hnComments": 95,
-    "trendingScore": 411,
+    "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "publishedAt": "2026-12-21T19:36:02.000Z",
+    "hnScore": 896,
+    "hnComments": 1046,
+    "trendingScore": 3201,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-50989599",
-      "title": "Meta Spies on Muse Conversations",
+      "id": "hn-50997088",
+      "title": "Don't cancel your subscriptions, open-source your traces",
       "category": "Tech News",
-      "summary": "Meta Spies on Muse Conversations",
+      "summary": "Don't cancel your subscriptions, open-source your traces",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "publishedAt": "2026-12-21T12:23:01.000Z",
-      "hnScore": 157,
-      "hnComments": 67,
-      "trendingScore": 404,
+      "sourceUrl": "https://www.jonat.li/writing/share-your-traces",
+      "publishedAt": "2026-12-21T20:45:25.000Z",
+      "hnScore": 482,
+      "hnComments": 122,
+      "trendingScore": 1106,
       "isTrending": true
     },
     {
-      "id": "hn-50989948",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "id": "hn-50996047",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
       "category": "Tech News",
-      "summary": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "summary": "Upload your agent logs to accelerate open-source LLM research",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "publishedAt": "2026-12-21T12:54:46.000Z",
-      "hnScore": 90,
-      "hnComments": 31,
-      "trendingScore": 222,
+      "sourceUrl": "https://commontraces.org/",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "hnScore": 295,
+      "hnComments": 37,
+      "trendingScore": 617,
       "isTrending": true
     },
     {
-      "id": "hn-50989370",
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "id": "hn-50997270",
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
       "category": "Tech News",
-      "summary": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "summary": "Portugal's largest bank shuts website and app after cyberattack",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://actionmeshv2.rsabathier.com/",
-      "publishedAt": "2026-12-21T12:01:44.000Z",
-      "hnScore": 75,
-      "hnComments": 15,
-      "trendingScore": 167,
+      "sourceUrl": "https://www.cgd.pt/",
+      "publishedAt": "2026-12-21T20:57:27.000Z",
+      "hnScore": 165,
+      "hnComments": 83,
+      "trendingScore": 439,
       "isTrending": true
     },
     {
-      "id": "hn-50989626",
-      "title": "I am not afraid for the future of mathematics",
+      "id": "hn-50999227",
+      "title": "Opus 5.6 can't write a tokenizer",
       "category": "Tech News",
-      "summary": "I am not afraid for the future of mathematics",
+      "summary": "Opus 5.6 can't write a tokenizer",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "publishedAt": "2026-12-21T12:25:03.000Z",
-      "hnScore": 21,
-      "hnComments": 9,
+      "sourceUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "publishedAt": "2026-12-21T23:34:20.000Z",
+      "hnScore": 138,
+      "hnComments": 30,
+      "trendingScore": 319,
+      "isTrending": true
+    },
+    {
+      "id": "hn-50995231",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "category": "Tech News",
+      "summary": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "publishedAt": "2026-12-21T19:10:16.000Z",
+      "hnScore": 95,
+      "hnComments": 60,
+      "trendingScore": 265,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50997945",
+      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "category": "Tech News",
+      "summary": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "publishedAt": "2026-12-21T21:46:34.000Z",
+      "hnScore": 45,
+      "hnComments": 6,
+      "trendingScore": 97,
+      "isTrending": false
+    },
+    {
+      "id": "hn-50999149",
+      "title": "An Update from the GameMaker Team",
+      "category": "Tech News",
+      "summary": "An Update from the GameMaker Team",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://gamemaker.io/en/blog/gamemaker-team-update",
+      "publishedAt": "2026-12-21T23:26:51.000Z",
+      "hnScore": 25,
+      "hnComments": 3,
       "trendingScore": 54,
-      "isTrending": true
-    },
-    {
-      "id": "hn-50990663",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "category": "Tech News",
-      "summary": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://openai.com/index/gpt-ada-physics/",
-      "publishedAt": "2026-12-21T13:56:21.000Z",
-      "hnScore": 24,
-      "hnComments": 4,
-      "trendingScore": 53,
       "isTrending": false
     },
     {
-      "id": "hn-50991112",
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "id": "hn-50998800",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
       "category": "Tech News",
-      "summary": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "summary": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "publishedAt": "2026-12-21T14:31:34.000Z",
-      "hnScore": 10,
-      "hnComments": 0,
-      "trendingScore": 20,
-      "isTrending": false
-    },
-    {
-      "id": "hn-50991037",
-      "title": "Darktable 5.8.0 Released",
-      "category": "Tech News",
-      "summary": "Darktable 5.8.0 Released",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "publishedAt": "2026-12-21T14:25:54.000Z",
-      "hnScore": 3,
-      "hnComments": 0,
-      "trendingScore": 6,
+      "sourceUrl": "https://iacr.org/policy/ai_statement.html",
+      "publishedAt": "2026-12-21T22:56:11.000Z",
+      "hnScore": 19,
+      "hnComments": 6,
+      "trendingScore": 46,
       "isTrending": false
     },
     {
@@ -207,7 +224,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-21T14:51:43Z",
+      "publishedAt": "2026-12-22T00:09:45Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -223,77 +240,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-21T14:47:44Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
-      "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-21T14:33:55Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5324167",
-      "title": "Benchmarking Gemini Decisions API on Othello and Chess Against Token Generation",
-      "category": "Developer Articles",
-      "summary": "Can zero-output-token AI compete in 60 games? Speed, cost, strength, and thinking-cap traps        ...",
-      "tags": [
-        "devto",
-        "gemini",
-        "ai",
-        "python",
-        "softwareengineering",
-        "gemini"
-      ],
-      "sourceUrl": "https://dev.to/gde/benchmarking-gemini-decisions-api-on-othello-and-chess-against-token-generation-57g8",
-      "publishedAt": "2026-12-21T04:37:39Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5178830",
-      "title": "Can Modern Web Guidance Improve a Booking Dialog?",
-      "category": "Developer Articles",
-      "summary": "In Chrome, the confirmation dialog opened on Cancel, closed on Escape, and returned focus to its...",
-      "tags": [
-        "devto",
-        "webdev",
-        "a11y",
-        "ai",
-        "testing",
-        "webdev"
-      ],
-      "sourceUrl": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947",
-      "publishedAt": "2026-12-20T13:56:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5257798",
-      "title": "The ADK Hello World on a Laptop CPU, With Gemma 4 on a Cloud TPU",
-      "category": "Developer Articles",
-      "summary": "The ADK 2.x hello world agent runs on a laptop CPU and sends every model call to Gemma 4 E2B on vLLM on one Cloud TPU v5e chip. Scored by code over 200 sessions, it answers right 199 times in 200, at 1.42 seconds per question.",
-      "tags": [
-        "devto",
-        "gemma",
-        "adk",
-        "tpu",
-        "vllm",
-        "gemma"
-      ],
-      "sourceUrl": "https://dev.to/gde/the-adk-hello-world-on-a-laptop-cpu-with-gemma-4-on-a-cloud-tpu-2ijk",
-      "publishedAt": "2026-12-20T13:05:05Z",
+      "publishedAt": "2026-12-22T00:09:24Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -309,39 +256,92 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-21T14:30:43Z",
+      "publishedAt": "2026-12-22T00:03:02Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-85077558",
-      "title": "developer-roadmap",
+      "id": "devto-5331622",
+      "title": "I'm going on parental leave",
+      "category": "Developer Articles",
+      "summary": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
+      "tags": [
+        "devto",
+        "devjournal",
+        "news",
+        "watercooler",
+        "sideprojects",
+        "devjournal"
+      ],
+      "sourceUrl": "https://dev.to/ben/im-going-on-parental-leave-41kg",
+      "publishedAt": "2026-12-21T19:05:01Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5329850",
+      "title": "Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq",
+      "category": "Developer Articles",
+      "summary": "Control-plane checks - like auditing Private Google Access settings, firewall rules, or Cloud NAT...",
+      "tags": [
+        "devto",
+        "googlecloud",
+        "networking",
+        "security",
+        "observability",
+        "googlecloud"
+      ],
+      "sourceUrl": "https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm",
+      "publishedAt": "2026-12-21T15:04:25Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5329819",
+      "title": "Meme Monday",
+      "category": "Developer Articles",
+      "summary": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
+      "tags": [
+        "devto",
+        "discuss",
+        "jokes",
+        "watercooler",
+        "discuss"
+      ],
+      "sourceUrl": "https://dev.to/ben/meme-monday-278h",
+      "publishedAt": "2026-12-21T14:51:18Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-13491895",
+      "title": "free-programming-books",
       "category": "Open-Source & Dev",
-      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "summary": ":books: Freely available programming books",
+      "tags": [
+        "github",
+        "popular",
+        "Python",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
+      "publishedAt": "2026-12-21T23:07:30Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "tags": [
         "github",
         "popular",
         "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
-      "publishedAt": "2026-12-21T14:09:41Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1148788086",
-      "title": "skills",
-      "category": "Open-Source & Dev",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "tags": [
-        "github",
-        "popular",
-        "Shell",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/mattpocock/skills",
-      "publishedAt": "2026-12-21T11:32:25Z",
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-21T21:36:28Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -360,12 +360,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 6
+      "count": 5
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 8
+      "count": 9
     },
     {
       "id": "developer-articles",
