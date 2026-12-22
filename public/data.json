@@ -1,136 +1,204 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-22T13:39:37.301Z",
+    "lastUpdated": "2026-12-22T22:49:02.716Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 7,
+    "openSourceReleases": 3,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-51002442",
-    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "id": "hn-51008586",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "category": "Tech News",
-    "summary": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "summary": "Mistral Discovery: Frontier AI in the hands of scientists",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "publishedAt": "2026-12-22T06:05:14.000Z",
-    "hnScore": 987,
-    "hnComments": 262,
-    "trendingScore": 2180,
+    "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
+    "publishedAt": "2026-12-22T15:58:09.000Z",
+    "hnScore": 1154,
+    "hnComments": 234,
+    "trendingScore": 2469,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-51002896",
-      "title": "Ask HN: Where did you move to from Claude Code",
+      "id": "hn-51012156",
+      "title": "Starship Caught",
       "category": "Tech News",
-      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=51002896",
-      "publishedAt": "2026-12-22T07:21:28.000Z",
-      "hnScore": 618,
-      "hnComments": 298,
-      "trendingScore": 1573,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51002983",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "category": "Tech News",
-      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=51002983",
-      "publishedAt": "2026-12-22T07:34:38.000Z",
-      "hnScore": 676,
-      "hnComments": 177,
-      "trendingScore": 1515,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51004044",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "category": "Tech News",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=51004044",
-      "publishedAt": "2026-12-22T09:36:14.000Z",
-      "hnScore": 590,
-      "hnComments": 244,
-      "trendingScore": 1481,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51002321",
-      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "category": "Tech News",
-      "summary": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt</a><p><a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-starship-flight-16-double-",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-      "publishedAt": "2026-12-22T05:48:35.000Z",
-      "hnScore": 144,
-      "hnComments": 34,
-      "trendingScore": 311,
+      "sourceUrl": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "publishedAt": "2026-12-22T19:46:26.000Z",
+      "hnScore": 699,
+      "hnComments": 382,
+      "trendingScore": 1909,
       "isTrending": true
     },
     {
-      "id": "hn-51005157",
-      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "id": "hn-51012951",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
       "category": "Tech News",
-      "summary": "Bosch launches official heat pump APIs for local and remote access",
+      "summary": "OpenRouter Introduces \"Verified ZDR\"",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://developer.bosch-homecomfortgroup.com/",
-      "publishedAt": "2026-12-22T11:36:06.000Z",
-      "hnScore": 69,
-      "hnComments": 36,
-      "trendingScore": 188,
+      "sourceUrl": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "publishedAt": "2026-12-22T20:33:31.000Z",
+      "hnScore": 232,
+      "hnComments": 79,
+      "trendingScore": 569,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51013015",
+      "title": "Blood – Programming Language",
+      "category": "Tech News",
+      "summary": "Blood – Programming Language",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://github.com/anomalyco/blood",
+      "publishedAt": "2026-12-22T20:37:35.000Z",
+      "hnScore": 210,
+      "hnComments": 91,
+      "trendingScore": 544,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51008888",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "category": "Tech News",
+      "summary": "Friendly reminder: You can influence what appears on the HN frontpage.<p>Use the &quot;upvote&quot; triangle button next to any story to boost its points. The &#x2F;newest page is the best place to catch stories early.<p>[0] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;newest\">https:&#x2F;&#",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51008888",
+      "publishedAt": "2026-12-22T16:16:01.000Z",
+      "hnScore": 259,
+      "hnComments": 31,
+      "trendingScore": 526,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51013474",
+      "title": "AI is worse for the climate than previously known",
+      "category": "Tech News",
+      "summary": "AI is worse for the climate than previously known",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "publishedAt": "2026-12-22T21:02:33.000Z",
+      "hnScore": 159,
+      "hnComments": 75,
+      "trendingScore": 423,
       "isTrending": false
     },
     {
-      "id": "hn-51004292",
-      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "id": "hn-51011848",
+      "title": "I do not consent to be governed by AI corporations",
       "category": "Tech News",
-      "summary": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "summary": "I do not consent to be governed by AI corporations",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-      "publishedAt": "2026-12-22T10:00:52.000Z",
-      "hnScore": 29,
-      "hnComments": 29,
-      "trendingScore": 98,
+      "sourceUrl": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "publishedAt": "2026-12-22T19:28:08.000Z",
+      "hnScore": 161,
+      "hnComments": 27,
+      "trendingScore": 350,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51012173",
+      "title": "Google got Gemini back to the frontier",
+      "category": "Tech News",
+      "summary": "Google got Gemini back to the frontier",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "publishedAt": "2026-12-22T19:47:35.000Z",
+      "hnScore": 131,
+      "hnComments": 45,
+      "trendingScore": 319,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51012335",
+      "title": "Anthropic's Crypto-Notes",
+      "category": "Tech News",
+      "summary": "Anthropic's Crypto-Notes",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://github.com/anthropics/crypto-notes",
+      "publishedAt": "2026-12-22T19:56:29.000Z",
+      "hnScore": 109,
+      "hnComments": 42,
+      "trendingScore": 273,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51012902",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "category": "Tech News",
+      "summary": "My challenge to everyone making TLA+ model checkers",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "publishedAt": "2026-12-22T20:30:35.000Z",
+      "hnScore": 54,
+      "hnComments": 4,
+      "trendingScore": 111,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51013783",
+      "title": "Making AI represent knowledge more accurately using less space",
+      "category": "Tech News",
+      "summary": "Making AI represent knowledge more accurately using less space",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2612.32595",
+      "publishedAt": "2026-12-22T21:20:14.000Z",
+      "hnScore": 33,
+      "hnComments": 2,
+      "trendingScore": 68,
       "isTrending": false
     },
     {
@@ -190,23 +258,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-22T13:39:31Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-21289110",
-      "title": "awesome-python",
-      "category": "Open-Source & Dev",
-      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "tags": [
-        "github",
-        "popular",
-        "Python",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-22T13:36:22Z",
+      "publishedAt": "2026-12-22T22:45:06Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -222,7 +274,39 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-22T13:34:41Z",
+      "publishedAt": "2026-12-22T22:44:41Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-22T20:50:39Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5342297",
+      "title": "What the Hack? Students on What They Really Learn at Hackathons",
+      "category": "Developer Articles",
+      "summary": "What do you actually get out of a hackathon? Students answer that question best.  This fall, Darin...",
+      "tags": [
+        "devto",
+        "hackathon",
+        "career",
+        "hackathon"
+      ],
+      "sourceUrl": "https://blog.mlh.com/what-the-hack-students-on-what-they-really-learn-at-hackathons-21ka",
+      "publishedAt": "2026-12-22T20:38:17Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -259,88 +343,6 @@
       "publishedAt": "2026-12-21T19:05:01Z",
       "trendingScore": 0,
       "isTrending": false
-    },
-    {
-      "id": "devto-5329850",
-      "title": "Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq",
-      "category": "Developer Articles",
-      "summary": "Control-plane checks - like auditing Private Google Access settings, firewall rules, or Cloud NAT...",
-      "tags": [
-        "devto",
-        "googlecloud",
-        "networking",
-        "security",
-        "observability",
-        "googlecloud"
-      ],
-      "sourceUrl": "https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm",
-      "publishedAt": "2026-12-21T15:04:25Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
-      "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-22T13:21:00Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-85077558",
-      "title": "developer-roadmap",
-      "category": "Open-Source & Dev",
-      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
-      "publishedAt": "2026-12-22T12:39:32Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1136590548",
-      "title": "ECC",
-      "category": "Open-Source & Dev",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "tags": [
-        "github",
-        "popular",
-        "JavaScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/affaan-m/ECC",
-      "publishedAt": "2026-12-22T11:17:20Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-132750724",
-      "title": "build-your-own-x",
-      "category": "Open-Source & Dev",
-      "summary": "Master programming by recreating your favorite technologies from scratch.",
-      "tags": [
-        "github",
-        "popular",
-        "Markdown",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/codecrafters-io/build-your-own-x",
-      "publishedAt": "2026-12-22T06:37:35Z",
-      "trendingScore": 0,
-      "isTrending": false
     }
   ],
   "categories": [
@@ -357,12 +359,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 7
+      "count": 3
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 7
+      "count": 11
     },
     {
       "id": "developer-articles",
