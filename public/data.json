@@ -1,137 +1,52 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-22T22:49:02.716Z",
+    "lastUpdated": "2026-12-23T05:10:04.701Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 3,
+    "openSourceReleases": 4,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-51008586",
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "id": "hn-51012951",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
     "category": "Tech News",
-    "summary": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "summary": "OpenRouter Introduces \"Verified ZDR\"",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
-    "publishedAt": "2026-12-22T15:58:09.000Z",
-    "hnScore": 1154,
-    "hnComments": 234,
-    "trendingScore": 2469,
+    "sourceUrl": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "publishedAt": "2026-12-22T20:33:31.000Z",
+    "hnScore": 412,
+    "hnComments": 186,
+    "trendingScore": 1004,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-51012156",
-      "title": "Starship Caught",
+      "id": "hn-51017091",
+      "title": "Clint Eastwood Dead at 96",
       "category": "Tech News",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt</a><p><a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-starship-flight-16-double-",
+      "summary": "Clint Eastwood Dead at 96",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "publishedAt": "2026-12-22T19:46:26.000Z",
-      "hnScore": 699,
-      "hnComments": 382,
-      "trendingScore": 1909,
+      "sourceUrl": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "publishedAt": "2026-12-23T01:42:43.000Z",
+      "hnScore": 395,
+      "hnComments": 98,
+      "trendingScore": 903,
       "isTrending": true
-    },
-    {
-      "id": "hn-51012951",
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "category": "Tech News",
-      "summary": "OpenRouter Introduces \"Verified ZDR\"",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "publishedAt": "2026-12-22T20:33:31.000Z",
-      "hnScore": 232,
-      "hnComments": 79,
-      "trendingScore": 569,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51013015",
-      "title": "Blood – Programming Language",
-      "category": "Tech News",
-      "summary": "Blood – Programming Language",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://github.com/anomalyco/blood",
-      "publishedAt": "2026-12-22T20:37:35.000Z",
-      "hnScore": 210,
-      "hnComments": 91,
-      "trendingScore": 544,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51008888",
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "category": "Tech News",
-      "summary": "Friendly reminder: You can influence what appears on the HN frontpage.<p>Use the &quot;upvote&quot; triangle button next to any story to boost its points. The &#x2F;newest page is the best place to catch stories early.<p>[0] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;newest\">https:&#x2F;&#",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=51008888",
-      "publishedAt": "2026-12-22T16:16:01.000Z",
-      "hnScore": 259,
-      "hnComments": 31,
-      "trendingScore": 526,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51013474",
-      "title": "AI is worse for the climate than previously known",
-      "category": "Tech News",
-      "summary": "AI is worse for the climate than previously known",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "publishedAt": "2026-12-22T21:02:33.000Z",
-      "hnScore": 159,
-      "hnComments": 75,
-      "trendingScore": 423,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51011848",
-      "title": "I do not consent to be governed by AI corporations",
-      "category": "Tech News",
-      "summary": "I do not consent to be governed by AI corporations",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "publishedAt": "2026-12-22T19:28:08.000Z",
-      "hnScore": 161,
-      "hnComments": 27,
-      "trendingScore": 350,
-      "isTrending": false
     },
     {
       "id": "hn-51012173",
@@ -145,104 +60,172 @@
       ],
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "publishedAt": "2026-12-22T19:47:35.000Z",
-      "hnScore": 131,
-      "hnComments": 45,
-      "trendingScore": 319,
-      "isTrending": false
+      "hnScore": 330,
+      "hnComments": 140,
+      "trendingScore": 785,
+      "isTrending": true
     },
     {
-      "id": "hn-51012335",
-      "title": "Anthropic's Crypto-Notes",
+      "id": "hn-51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
       "category": "Tech News",
-      "summary": "Anthropic's Crypto-Notes",
+      "summary": "On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.c",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51016411",
+      "publishedAt": "2026-12-23T00:28:03.000Z",
+      "hnScore": 293,
+      "hnComments": 29,
+      "trendingScore": 599,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51014479",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "category": "Tech News",
+      "summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/anthropics/crypto-notes",
-      "publishedAt": "2026-12-22T19:56:29.000Z",
-      "hnScore": 109,
-      "hnComments": 42,
-      "trendingScore": 273,
-      "isTrending": false
+      "sourceUrl": "https://mistral.ai/pricing/",
+      "publishedAt": "2026-12-22T22:02:33.000Z",
+      "hnScore": 219,
+      "hnComments": 49,
+      "trendingScore": 474,
+      "isTrending": true
     },
     {
-      "id": "hn-51012902",
-      "title": "My challenge to everyone making TLA+ model checkers",
+      "id": "hn-51016173",
+      "title": "A woman who mapped the moon",
       "category": "Tech News",
-      "summary": "My challenge to everyone making TLA+ model checkers",
+      "summary": "A woman who mapped the moon",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "publishedAt": "2026-12-22T20:30:35.000Z",
-      "hnScore": 54,
+      "sourceUrl": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "publishedAt": "2026-12-23T00:08:06.000Z",
+      "hnScore": 81,
       "hnComments": 4,
-      "trendingScore": 111,
+      "trendingScore": 159,
       "isTrending": false
     },
     {
-      "id": "hn-51013783",
-      "title": "Making AI represent knowledge more accurately using less space",
+      "id": "hn-51016887",
+      "title": "Tiny Hat Linux – the new distro for old computers",
       "category": "Tech News",
-      "summary": "Making AI represent knowledge more accurately using less space",
+      "summary": "Tiny Hat Linux – the new distro for old computers",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://arxiv.org/abs/2612.32595",
-      "publishedAt": "2026-12-22T21:20:14.000Z",
-      "hnScore": 33,
+      "sourceUrl": "https://github.com/xyproto/tinyhat",
+      "publishedAt": "2026-12-23T01:16:36.000Z",
+      "hnScore": 46,
+      "hnComments": 15,
+      "trendingScore": 110,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51018215",
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "category": "Tech News",
+      "summary": "Can decoding dog DNA explain how genes influence personality?",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "publishedAt": "2026-12-23T04:04:57.000Z",
+      "hnScore": 13,
       "hnComments": 2,
-      "trendingScore": 68,
+      "trendingScore": 29,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.35528v1",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "id": "hn-51018319",
+      "title": "WLBR is born: help us fund GIMP",
+      "category": "Tech News",
+      "summary": "WLBR is born: help us fund GIMP",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "publishedAt": "2026-12-23T04:20:28.000Z",
+      "hnScore": 9,
+      "hnComments": 0,
+      "trendingScore": 18,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51018462",
+      "title": "Claude's constitution – Our vision for Claude's character",
+      "category": "Tech News",
+      "summary": "Claude's constitution – Our vision for Claude's character",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.anthropic.com/constitution",
+      "publishedAt": "2026-12-23T04:42:19.000Z",
+      "hnScore": 6,
+      "hnComments": 3,
+      "trendingScore": 16,
+      "isTrending": false
+    },
+    {
+      "id": "arxiv-2612.37199v1",
+      "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
       "category": "Research Papers",
-      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving",
+      "summary": "KT develops Mi:dm K 3.0 Pro as a foundation model for solving complex problems and carrying out practical tasks in Korean. Building on Mi:dm K 2.5 Pro, released in March 2026, we revise the model architecture, training data, training methods, and inference stack. We focus on domain-specific knowledg",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.35528v1",
-      "publishedAt": "2026-12-21T18:59:59Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.37199v1",
+      "publishedAt": "2026-12-22T14:43:18Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.35527v1",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "id": "arxiv-2612.37198v1",
+      "title": "3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis",
       "category": "Research Papers",
-      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retr",
+      "summary": "Recent advances in 3D scene synthesis based on Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS) raise concerns about their potential misuse in fraudulent operations, such as deepfake crimes involving photorealistic yet malicious face swapping and scene manipulation. To counter this thr",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.35527v1",
-      "publishedAt": "2026-12-21T18:59:57Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.37198v1",
+      "publishedAt": "2026-12-22T14:42:27Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.35525v1",
-      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "id": "arxiv-2612.37194v1",
+      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
       "category": "Research Papers",
-      "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video ",
+      "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.35525v1",
-      "publishedAt": "2026-12-21T18:59:53Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.37194v1",
+      "publishedAt": "2026-12-22T14:41:12Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -258,7 +241,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-22T22:45:06Z",
+      "publishedAt": "2026-12-23T05:09:35Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -274,23 +257,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-22T22:44:41Z",
+      "publishedAt": "2026-12-23T04:57:50Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
+      "id": "gh-21289110",
+      "title": "awesome-python",
       "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "tags": [
         "github",
         "popular",
-        "TypeScript",
+        "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-22T20:50:39Z",
+      "sourceUrl": "https://github.com/vinta/awesome-python",
+      "publishedAt": "2026-12-23T04:41:33Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -343,6 +326,22 @@
       "publishedAt": "2026-12-21T19:05:01Z",
       "trendingScore": 0,
       "isTrending": false
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-22T23:44:17Z",
+      "trendingScore": 0,
+      "isTrending": false
     }
   ],
   "categories": [
@@ -359,12 +358,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 3
+      "count": 4
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 11
+      "count": 10
     },
     {
       "id": "developer-articles",
