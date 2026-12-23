@@ -1,231 +1,197 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-23T05:10:04.701Z",
+    "lastUpdated": "2026-12-23T13:17:02.935Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 4,
+    "openSourceReleases": 6,
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-51012951",
-    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "id": "hn-51019938",
+    "title": "Tell HN: Claude Is Stopping My Everything",
     "category": "Tech News",
-    "summary": "OpenRouter Introduces \"Verified ZDR\"",
+    "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<p>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve dev",
     "tags": [
       "hackernews",
       "tech",
-      "link",
+      "discussion",
       "featured"
     ],
-    "sourceUrl": "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "publishedAt": "2026-12-22T20:33:31.000Z",
-    "hnScore": 412,
-    "hnComments": 186,
-    "trendingScore": 1004,
+    "sourceUrl": "https://news.ycombinator.com/item?id=51019938",
+    "publishedAt": "2026-12-23T08:07:08.000Z",
+    "hnScore": 654,
+    "hnComments": 239,
+    "trendingScore": 1577,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-51017091",
-      "title": "Clint Eastwood Dead at 96",
+      "id": "hn-51020354",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "category": "Tech News",
-      "summary": "Clint Eastwood Dead at 96",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "publishedAt": "2026-12-23T01:42:43.000Z",
-      "hnScore": 395,
-      "hnComments": 98,
-      "trendingScore": 903,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51012173",
-      "title": "Google got Gemini back to the frontier",
-      "category": "Tech News",
-      "summary": "Google got Gemini back to the frontier",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "publishedAt": "2026-12-22T19:47:35.000Z",
-      "hnScore": 330,
-      "hnComments": 140,
-      "trendingScore": 785,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "category": "Tech News",
-      "summary": "On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.c",
+      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.<p>AI will become the OS, and the OS will become an AI model that speaks mach",
       "tags": [
         "hackernews",
         "tech",
         "discussion"
       ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=51016411",
-      "publishedAt": "2026-12-23T00:28:03.000Z",
-      "hnScore": 293,
-      "hnComments": 29,
-      "trendingScore": 599,
+      "sourceUrl": "https://news.ycombinator.com/item?id=51020354",
+      "publishedAt": "2026-12-23T08:57:45.000Z",
+      "hnScore": 202,
+      "hnComments": 122,
+      "trendingScore": 561,
       "isTrending": true
     },
     {
-      "id": "hn-51014479",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "id": "hn-51019777",
+      "title": "Microsoft's 1.4B Buildings",
       "category": "Tech News",
-      "summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "summary": "Microsoft's 1.4B Buildings",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://mistral.ai/pricing/",
-      "publishedAt": "2026-12-22T22:02:33.000Z",
-      "hnScore": 219,
-      "hnComments": 49,
-      "trendingScore": 474,
+      "sourceUrl": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "publishedAt": "2026-12-23T07:44:01.000Z",
+      "hnScore": 112,
+      "hnComments": 16,
+      "trendingScore": 234,
       "isTrending": true
     },
     {
-      "id": "hn-51016173",
-      "title": "A woman who mapped the moon",
+      "id": "hn-51020661",
+      "title": "The PhD System in Mathematics",
       "category": "Tech News",
-      "summary": "A woman who mapped the moon",
+      "summary": "The PhD System in Mathematics",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "publishedAt": "2026-12-23T00:08:06.000Z",
-      "hnScore": 81,
-      "hnComments": 4,
-      "trendingScore": 159,
-      "isTrending": false
+      "sourceUrl": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "publishedAt": "2026-12-23T09:36:47.000Z",
+      "hnScore": 73,
+      "hnComments": 37,
+      "trendingScore": 194,
+      "isTrending": true
     },
     {
-      "id": "hn-51016887",
-      "title": "Tiny Hat Linux – the new distro for old computers",
+      "id": "hn-51021542",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
       "category": "Tech News",
-      "summary": "Tiny Hat Linux – the new distro for old computers",
+      "summary": "It got a lot of hype when it was announced, but I haven&#x27;t seen many mentions or opinions about it since then. I&#x27;m wondering if anyone has been using it for a long time and could share their experience.",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51021542",
+      "publishedAt": "2026-12-23T11:29:39.000Z",
+      "hnScore": 42,
+      "hnComments": 30,
+      "trendingScore": 127,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51021662",
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "category": "Tech News",
+      "summary": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://github.com/xyproto/tinyhat",
-      "publishedAt": "2026-12-23T01:16:36.000Z",
-      "hnScore": 46,
-      "hnComments": 15,
-      "trendingScore": 110,
+      "sourceUrl": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "publishedAt": "2026-12-23T11:41:05.000Z",
+      "hnScore": 27,
+      "hnComments": 24,
+      "trendingScore": 89,
       "isTrending": false
     },
     {
-      "id": "hn-51018215",
-      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "id": "hn-51022194",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
       "category": "Tech News",
-      "summary": "Can decoding dog DNA explain how genes influence personality?",
+      "summary": "The UK Web Archive: continuing our work behind the scenes",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-      "publishedAt": "2026-12-23T04:04:57.000Z",
-      "hnScore": 13,
-      "hnComments": 2,
-      "trendingScore": 29,
+      "sourceUrl": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "publishedAt": "2026-12-23T12:33:51.000Z",
+      "hnScore": 8,
+      "hnComments": 1,
+      "trendingScore": 17,
       "isTrending": false
     },
     {
-      "id": "hn-51018319",
-      "title": "WLBR is born: help us fund GIMP",
+      "id": "hn-51022222",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
       "category": "Tech News",
-      "summary": "WLBR is born: help us fund GIMP",
+      "summary": "Companies Race to Make Their Cochlear Implants Invisible",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
-      "publishedAt": "2026-12-23T04:20:28.000Z",
-      "hnScore": 9,
-      "hnComments": 0,
-      "trendingScore": 18,
+      "sourceUrl": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "publishedAt": "2026-12-23T12:36:47.000Z",
+      "hnScore": 4,
+      "hnComments": 1,
+      "trendingScore": 9,
       "isTrending": false
     },
     {
-      "id": "hn-51018462",
-      "title": "Claude's constitution – Our vision for Claude's character",
-      "category": "Tech News",
-      "summary": "Claude's constitution – Our vision for Claude's character",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.anthropic.com/constitution",
-      "publishedAt": "2026-12-23T04:42:19.000Z",
-      "hnScore": 6,
-      "hnComments": 3,
-      "trendingScore": 16,
-      "isTrending": false
-    },
-    {
-      "id": "arxiv-2612.37199v1",
-      "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
+      "id": "arxiv-2612.37754v1",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
       "category": "Research Papers",
-      "summary": "KT develops Mi:dm K 3.0 Pro as a foundation model for solving complex problems and carrying out practical tasks in Korean. Building on Mi:dm K 2.5 Pro, released in March 2026, we revise the model architecture, training data, training methods, and inference stack. We focus on domain-specific knowledg",
+      "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned f",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.37199v1",
-      "publishedAt": "2026-12-22T14:43:18Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.37754v1",
+      "publishedAt": "2026-12-22T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.37198v1",
-      "title": "3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis",
+      "id": "arxiv-2612.37755v1",
+      "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
       "category": "Research Papers",
-      "summary": "Recent advances in 3D scene synthesis based on Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS) raise concerns about their potential misuse in fraudulent operations, such as deepfake crimes involving photorealistic yet malicious face swapping and scene manipulation. To counter this thr",
+      "summary": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.37198v1",
-      "publishedAt": "2026-12-22T14:42:27Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.37755v1",
+      "publishedAt": "2026-12-22T18:59:59Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.37194v1",
-      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+      "id": "arxiv-2612.37753v1",
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
       "category": "Research Papers",
-      "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context",
+      "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We pres",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.37194v1",
-      "publishedAt": "2026-12-22T14:41:12Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.37753v1",
+      "publishedAt": "2026-12-22T18:59:58Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -241,7 +207,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-23T05:09:35Z",
+      "publishedAt": "2026-12-23T13:14:49Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -257,23 +223,23 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-23T04:57:50Z",
+      "publishedAt": "2026-12-23T13:05:17Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-21289110",
-      "title": "awesome-python",
+      "id": "gh-1136590548",
+      "title": "ECC",
       "category": "Open-Source & Dev",
-      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "tags": [
         "github",
         "popular",
-        "Python",
+        "JavaScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-23T04:41:33Z",
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-23T12:51:01Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -328,6 +294,38 @@
       "isTrending": false
     },
     {
+      "id": "gh-21289110",
+      "title": "awesome-python",
+      "category": "Open-Source & Dev",
+      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "tags": [
+        "github",
+        "popular",
+        "Python",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/vinta/awesome-python",
+      "publishedAt": "2026-12-23T12:11:37Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1148788086",
+      "title": "skills",
+      "category": "Open-Source & Dev",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "tags": [
+        "github",
+        "popular",
+        "Shell",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/mattpocock/skills",
+      "publishedAt": "2026-12-23T12:04:49Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
       "id": "gh-28457823",
       "title": "freeCodeCamp",
       "category": "Open-Source & Dev",
@@ -339,7 +337,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-22T23:44:17Z",
+      "publishedAt": "2026-12-23T09:28:42Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -358,12 +356,12 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 4
+      "count": 6
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 10
+      "count": 8
     },
     {
       "id": "developer-articles",
