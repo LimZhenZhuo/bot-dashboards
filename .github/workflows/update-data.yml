@@ -1,6 +1,9 @@
 name: Update Data & Deploy
 
 on:
+  # Deploy on every push to main so the live site reflects the latest commit
+  push:
+    branches: [main]
   schedule:
     # Run every 6 hours
     - cron: '0 */6 * * *'
