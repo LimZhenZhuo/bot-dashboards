@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import type { DashboardData, Brief, CategoryId } from '../types';
+import type { DashboardData } from '../types';
 
 const FALLBACK_DATA: DashboardData = {
   meta: {
@@ -84,43 +84,6 @@ export function useDashboardData() {
     fetchData();
   }, [fetchData]);
 
-  // Computed values
-  const filteredBriefs = (category: CategoryId, searchQuery: string, selectedTags: string[]): Brief[] => {
-    let briefs = data.briefs;
-    
-    if (category !== 'all') {
-      const categoryMap: Record<CategoryId, string> = {
-        'all': '',
-        'ai-models': 'AI & Models',
-        'research-papers': 'Research Papers',
-        'open-source-dev': 'Open-Source & Dev',
-        'benchmarks': 'Benchmarks & Infra',
-        'security': 'Security',
-        'tech-news': 'Tech News',
-        'developer-articles': 'Developer Articles',
-      };
-      briefs = briefs.filter(b => b.category === categoryMap[category]);
-    }
-    
-    if (searchQuery.trim()) {
-      const query = searchQuery.toLowerCase().trim();
-      briefs = briefs.filter(b => 
-        b.title.toLowerCase().includes(query) ||
-        b.summary.toLowerCase().includes(query) ||
-        b.tags.some(t => t.toLowerCase().includes(query)) ||
-        b.category.toLowerCase().includes(query)
-      );
-    }
-    
-    if (selectedTags.length > 0) {
-      briefs = briefs.filter(b => 
-        selectedTags.some(tag => b.tags.includes(tag))
-      );
-    }
-    
-    return briefs;
-  };
-
   const allTags = [...new Set(data.briefs.flatMap(b => b.tags))].sort();
 
   return {
@@ -129,7 +92,6 @@ export function useDashboardData() {
     error,
     lastFetch,
     refresh,
-    filteredBriefs,
     allTags,
     isUsingFallback: data.meta.source === 'Built-in Sample Data',
   };

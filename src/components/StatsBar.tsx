@@ -21,7 +21,7 @@ export function StatsBar({ stats }: StatsBarProps) {
           {statItems.map(({ key, label, icon: Icon, color, glow }, i) => (
             <div
               key={key}
-              className="gradient-ring spotlight-card glass-panel group relative flex items-center gap-3 rounded-xl p-4 transition-transform duration-200 hover:-translate-y-0.5"
+              className="hud-corners gradient-ring spotlight-card glass-panel group relative flex items-center gap-3 rounded-xl p-4 transition-transform duration-200 hover:-translate-y-0.5"
               style={{ animationDelay: `${i * 60}ms` }}
             >
               <div className="relative">

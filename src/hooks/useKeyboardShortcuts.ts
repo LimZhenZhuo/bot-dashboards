@@ -5,7 +5,6 @@ interface ShortcutHandlers {
   onNextItem?: () => void;
   onPrevItem?: () => void;
   onOpenSelected?: () => void;
-  onToggleTheme?: () => void;
   onExportJson?: () => void;
   onExportCsv?: () => void;
   onRefresh?: () => void;
@@ -49,24 +48,20 @@ export function useKeyboardShortcuts(handlers: ShortcutHandlers) {
         }
         break;
       case 'Enter':
-        if (!modifier) {
+        // Only open the selected brief when nothing else has focus —
+        // otherwise Enter would double-fire on buttons and links.
+        if (!modifier && target === document.body) {
           event.preventDefault();
           handlers.onOpenSelected?.();
-        }
-        break;
-      case 't':
-        if (modifier) {
-          event.preventDefault();
-          handlers.onToggleTheme?.();
         }
         break;
       case 'e':
         if (modifier && event.shiftKey) {
           event.preventDefault();
-          handlers.onExportJson?.();
+          handlers.onExportCsv?.();
         } else if (modifier) {
           event.preventDefault();
-          handlers.onExportCsv?.();
+          handlers.onExportJson?.();
         }
         break;
       case 'r':

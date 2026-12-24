@@ -13,7 +13,7 @@ interface FilterPreset {
 
 const DEFAULT_PRESETS: FilterPreset[] = [
   {
-    id: 'all',
+    id: 'default-all',
     name: 'All Articles',
     category: 'all',
     searchQuery: '',
@@ -22,7 +22,7 @@ const DEFAULT_PRESETS: FilterPreset[] = [
     updatedAt: new Date().toISOString(),
   },
   {
-    id: 'research',
+    id: 'default-research',
     name: 'Research Papers',
     category: 'research-papers',
     searchQuery: '',
@@ -31,7 +31,7 @@ const DEFAULT_PRESETS: FilterPreset[] = [
     updatedAt: new Date().toISOString(),
   },
   {
-    id: 'opensource',
+    id: 'default-opensource',
     name: 'Open Source',
     category: 'open-source-dev',
     searchQuery: '',
@@ -40,7 +40,7 @@ const DEFAULT_PRESETS: FilterPreset[] = [
     updatedAt: new Date().toISOString(),
   },
   {
-    id: 'tech-news',
+    id: 'default-tech-news',
     name: 'Tech News',
     category: 'tech-news',
     searchQuery: '',
@@ -49,7 +49,7 @@ const DEFAULT_PRESETS: FilterPreset[] = [
     updatedAt: new Date().toISOString(),
   },
   {
-    id: 'dev-articles',
+    id: 'default-dev-articles',
     name: 'Dev Articles',
     category: 'developer-articles',
     searchQuery: '',
@@ -65,15 +65,11 @@ export function useFilterPresets() {
     try {
       const stored = localStorage.getItem('live-dashboard-filter-presets');
       if (stored) {
-        const parsed = JSON.parse(stored);
-        // Merge with defaults to ensure all default presets exist
-        const merged = [...DEFAULT_PRESETS];
-        parsed.forEach((p: FilterPreset) => {
-          if (!merged.some(m => m.id === p.id)) {
-            merged.push(p);
-          }
-        });
-        return merged;
+        const parsed = JSON.parse(stored) as FilterPreset[];
+        // Merge: defaults always exist; stored custom presets are appended.
+        // (Old default ids like 'all'/'research' are dropped.)
+        const custom = parsed.filter(p => !DEFAULT_PRESETS.some(d => d.id === p.id || d.name === p.name));
+        return [...DEFAULT_PRESETS, ...custom];
       }
     } catch {
       // Ignore parse errors
@@ -114,15 +110,10 @@ export function useFilterPresets() {
     setPresets(prev => prev.filter(p => p.id !== id));
   }, []);
 
-  const getPreset = useCallback((id: string) => {
-    return presets.find(p => p.id === id);
-  }, [presets]);
-
   return {
     presets,
     savePreset,
     updatePreset,
     deletePreset,
-    getPreset,
   };
 }

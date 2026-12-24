@@ -1,4 +1,5 @@
-import { ExternalLink, Tag, Clock, Share2, Copy, Link2 } from 'lucide-react';
+import { useState } from 'react';
+import { ExternalLink, Tag, Clock, Share2, Copy, Check, Link2 } from 'lucide-react';
 import { cn, formatRelativeTime, getCategoryColor } from '../lib/utils';
 import { BookmarkButton } from './BookmarkButton';
 import { TrendingBadge } from './TrendingBadge';
@@ -12,6 +13,14 @@ interface BriefCardProps {
   searchQuery?: string;
   onShowRelated?: (brief: Brief) => void;
   variant?: 'grid' | 'list';
+  /** True when selected via j/k keyboard navigation */
+  isFocused?: boolean;
+  /** True when this brief arrived after the user's last visit */
+  isNew?: boolean;
+  /** True when the user has already opened this brief */
+  isRead?: boolean;
+  /** Opens the brief (marks it read and opens the source URL) */
+  onOpen?: (brief: Brief) => void;
 }
 
 function copyToClipboard(text: string) {
@@ -34,9 +43,10 @@ function shareArticle(title: string, url: string) {
   }
 }
 
-export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRelated, variant = 'grid' }: BriefCardProps) {
+export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRelated, variant = 'grid', isFocused = false, isNew = false, isRead = false, onOpen }: BriefCardProps) {
   // Hide the summary when it merely repeats the title (common in HN items)
   const summary = brief.summary.trim() === brief.title.trim() ? '' : brief.summary;
+  const [copied, setCopied] = useState(false);
 
   const handleMouseMove = (e: React.MouseEvent<HTMLElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
@@ -44,12 +54,22 @@ export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRe
     e.currentTarget.style.setProperty('--spot-y', `${e.clientY - rect.top}px`);
   };
 
-  const openSource = () => window.open(brief.sourceUrl, '_blank', 'noopener,noreferrer');
+  const openSource = () => {
+    if (onOpen) {
+      onOpen(brief);
+    } else {
+      window.open(brief.sourceUrl, '_blank', 'noopener,noreferrer');
+    }
+  };
 
   if (variant === 'list') {
     return (
       <article
-        className="group animate-fade-in spotlight-card glass-panel relative flex items-center gap-3 overflow-hidden rounded-xl border border-border px-4 py-2.5 transition-all duration-200 hover:border-primary/30 hover:shadow-md hover:shadow-primary/5"
+        className={cn(
+          'group animate-fade-in spotlight-card glass-panel relative flex items-center gap-3 overflow-hidden rounded-xl border border-border px-4 py-2.5 transition-all duration-200 hover:border-primary/30 hover:shadow-md hover:shadow-primary/5',
+          isFocused && 'border-primary ring-2 ring-primary/40',
+          isRead && !isNew && 'opacity-75'
+        )}
         style={{ animationDelay: `${index * 40}ms` }}
         tabIndex={0}
         onMouseMove={handleMouseMove}
@@ -66,6 +86,11 @@ export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRe
           {brief.category}
         </span>
         <TrendingBadge isTrending={brief.isTrending} trendingScore={brief.trendingScore} size="sm" />
+        {isNew && (
+          <span className="inline-flex shrink-0 items-center rounded-full bg-primary px-1.5 py-0.5 text-[10px] font-bold uppercase text-primary-foreground">
+            New
+          </span>
+        )}
         <h3 className="min-w-0 flex-1 truncate text-sm font-medium text-foreground transition-colors group-hover:text-primary">
           <HighlightText text={brief.title} query={searchQuery} />
         </h3>
@@ -94,14 +119,18 @@ export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRe
 
   return (
     <article
-      className="group animate-fade-in spotlight-card glass-panel relative flex h-full flex-col overflow-hidden rounded-xl border border-border p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-lg hover:shadow-primary/5"
+      className={cn(
+        'group animate-fade-in spotlight-card glass-panel relative flex h-full flex-col overflow-hidden rounded-xl border border-border p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-lg hover:shadow-primary/5',
+        isFocused && 'border-primary ring-2 ring-primary/40',
+        isRead && !isNew && 'opacity-75'
+      )}
       style={{ animationDelay: `${index * 50}ms` }}
       tabIndex={0}
       onMouseMove={handleMouseMove}
       onKeyDown={(e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
-          window.open(brief.sourceUrl, '_blank', 'noopener,noreferrer');
+          openSource();
         }
       }}
       role="button"
@@ -113,6 +142,11 @@ export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRe
           {brief.category}
         </span>
         <TrendingBadge isTrending={brief.isTrending} trendingScore={brief.trendingScore} size="sm" />
+        {isNew && (
+          <span className="inline-flex shrink-0 items-center rounded-full bg-primary px-1.5 py-0.5 text-[10px] font-bold uppercase text-primary-foreground">
+            New
+          </span>
+        )}
         <time className="ml-auto flex shrink-0 items-center gap-1 text-[11px] text-muted-foreground" dateTime={brief.publishedAt}>
           <Clock className="h-3 w-3" aria-hidden="true" />
           {formatRelativeTime(brief.publishedAt)}
@@ -126,7 +160,7 @@ export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRe
 
       {/* Summary: fixed 2-line zone; spacer keeps height when it duplicates the title */}
       {summary ? (
-        <p className="mb-3 line-clamp-2 min-h-10 text-[13px] leading-5 text-muted-foreground">
+        <p className="mb-3 line-clamp-2 min-h-10 break-words text-[13px] leading-5 text-muted-foreground">
           <HighlightText text={summary} query={searchQuery} />
         </p>
       ) : (
@@ -162,7 +196,13 @@ export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRe
           href={brief.sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={(e) => e.stopPropagation()}
+          onClick={(e) => {
+            e.stopPropagation();
+            if (onOpen) {
+              e.preventDefault();
+              onOpen(brief);
+            }
+          }}
           className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline"
         >
           Read
@@ -196,11 +236,14 @@ export function BriefCard({ brief, index, onTagClick, searchQuery = '', onShowRe
             onClick={(e) => {
               e.stopPropagation();
               copyToClipboard(brief.sourceUrl);
+              setCopied(true);
+              setTimeout(() => setCopied(false), 1500);
             }}
             className="rounded-md p-1.5 text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
             aria-label="Copy link"
+            title={copied ? 'Copied!' : 'Copy link'}
           >
-            <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+            {copied ? <Check className="h-3.5 w-3.5 text-green-500" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
           </button>
           <BookmarkButton brief={brief} size="sm" />
         </div>

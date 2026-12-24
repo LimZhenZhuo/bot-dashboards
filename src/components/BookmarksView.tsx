@@ -3,7 +3,7 @@ import { BriefCard } from './BriefCard';
 import { useBookmarks } from '../hooks/useBookmarks';
 
 export function BookmarksView() {
-  const { bookmarks } = useBookmarks();
+  const { bookmarks, clearBookmarks } = useBookmarks();
   const [searchQuery, setSearchQuery] = useState('');
   const [showClearConfirm, setShowClearConfirm] = useState(false);
 
@@ -102,8 +102,8 @@ export function BookmarksView() {
               </button>
               <button
                 onClick={() => {
-                  localStorage.removeItem('live-dashboard-bookmarks');
-                  window.location.reload();
+                  clearBookmarks();
+                  setShowClearConfirm(false);
                 }}
                 className="flex-1 rounded-lg border border-destructive bg-destructive px-4 py-2 text-sm font-medium text-destructive-foreground hover:bg-destructive/90 transition-colors"
               >

@@ -107,4 +107,37 @@ describe('BriefCard', () => {
     render(<BriefCard brief={duplicateBrief} index={0} onTagClick={mockOnTagClick} />);
     expect(screen.queryByText('Test Article Title', { selector: 'p' })).not.toBeInTheDocument();
   });
+
+  describe('read tracking', () => {
+    it('calls onOpen instead of window.open when provided (Enter key)', () => {
+      const onOpen = vi.fn();
+      window.open = vi.fn();
+      render(<BriefCard brief={mockBrief} index={0} onTagClick={mockOnTagClick} onOpen={onOpen} />);
+      const article = screen.getByRole('button', { name: /open test article title/i });
+      fireEvent.keyDown(article, { key: 'Enter' });
+      expect(onOpen).toHaveBeenCalledWith(mockBrief);
+      expect(window.open).not.toHaveBeenCalled();
+    });
+
+    it('calls onOpen when the Read link is clicked', () => {
+      const onOpen = vi.fn();
+      render(<BriefCard brief={mockBrief} index={0} onTagClick={mockOnTagClick} onOpen={onOpen} />);
+      fireEvent.click(screen.getByRole('link', { name: /read/i }));
+      expect(onOpen).toHaveBeenCalledWith(mockBrief);
+    });
+
+    it('dims read briefs', () => {
+      const { container } = render(
+        <BriefCard brief={mockBrief} index={0} onTagClick={mockOnTagClick} isRead={true} />
+      );
+      expect(container.querySelector('article')?.className).toContain('opacity-75');
+    });
+
+    it('does not dim unread briefs', () => {
+      const { container } = render(
+        <BriefCard brief={mockBrief} index={0} onTagClick={mockOnTagClick} isRead={false} />
+      );
+      expect(container.querySelector('article')?.className).not.toContain('opacity-75');
+    });
+  });
 });

@@ -95,9 +95,9 @@ export function CommandPalette({ isOpen, onClose, briefs, actions, onSelectBrief
 
   return (
     <div className="fixed inset-0 z-[60] flex items-start justify-center p-4 pt-[15vh]" role="dialog" aria-modal="true" aria-label="Command palette">
-      <div className="fixed inset-0 bg-black/50 animate-fade-in" onClick={onClose} aria-hidden="true" />
+      <div className="fixed inset-0 z-0 bg-black/50 animate-fade-in" onClick={onClose} aria-hidden="true" />
       <div
-        className="relative w-full max-w-xl overflow-hidden rounded-xl border border-border bg-card shadow-2xl animate-slide-up"
+        className="relative z-10 w-full max-w-xl overflow-hidden rounded-xl border border-border bg-card shadow-2xl animate-slide-up"
         onKeyDown={handleKeyDown}
       >
         {/* Input */}

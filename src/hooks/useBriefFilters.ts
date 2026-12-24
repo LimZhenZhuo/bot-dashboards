@@ -10,6 +10,10 @@ export interface BriefFilters {
   selectedTags: string[];
   sort: SortOption;
   timeRange: TimeRange;
+  /** When true, hide briefs the user has already opened */
+  unreadOnly?: boolean;
+  /** Brief ids the user has already opened (used by unreadOnly) */
+  readIds?: Set<string>;
 }
 
 const CATEGORY_MAP: Record<CategoryId, string> = {
@@ -130,6 +134,11 @@ export function useBriefFilters(briefs: Brief[], filters: BriefFilters) {
 
     if (filters.timeRange !== 'all') {
       result = result.filter(b => withinTimeRange(b, filters.timeRange));
+    }
+
+    if (filters.unreadOnly && filters.readIds) {
+      const readIds = filters.readIds;
+      result = result.filter(b => !readIds.has(b.id));
     }
 
     if (filters.searchQuery.trim()) {

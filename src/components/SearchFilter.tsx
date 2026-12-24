@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import { Search, X, Filter, Tag, ChevronDown, ArrowUpDown, Clock3, LayoutGrid, List } from 'lucide-react';
+import { Search, X, Filter, Tag, ChevronDown, ArrowUpDown, Clock3, LayoutGrid, List, Inbox, CheckCheck } from 'lucide-react';
 import { cn } from '../lib/utils';
 import { FilterPresets } from './FilterPresets';
 import type { CategoryId, Category } from '../types';
@@ -22,6 +22,14 @@ interface SearchFilterProps {
   onTimeRangeChange: (range: TimeRange) => void;
   view: 'grid' | 'list';
   onViewChange: (view: 'grid' | 'list') => void;
+  onApplyPreset: (preset: { category: string; searchQuery: string; selectedTags: string[] }) => void;
+  /** When true, only briefs the user hasn't opened yet are shown */
+  unreadOnly?: boolean;
+  onUnreadOnlyChange?: (value: boolean) => void;
+  /** How many briefs are currently unread */
+  unreadCount?: number;
+  /** Mark every brief in the current filtered view as read */
+  onMarkAllRead?: () => void;
 }
 
 const SORT_LABELS: Record<SortOption, string> = {
@@ -55,17 +63,17 @@ export function SearchFilter({
   onTimeRangeChange,
   view,
   onViewChange,
+  onApplyPreset,
+  unreadOnly = false,
+  onUnreadOnlyChange,
+  unreadCount = 0,
+  onMarkAllRead,
 }: SearchFilterProps) {
   const [showTagDropdown, setShowTagDropdown] = useState(false);
   const [showSortDropdown, setShowSortDropdown] = useState(false);
   const tagDropdownRef = useRef<HTMLDivElement>(null);
   const sortDropdownRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
-
-  // Focus search on mount
-  useEffect(() => {
-    searchInputRef.current?.focus();
-  }, []);
 
   // Close dropdowns when clicking outside
   useEffect(() => {
@@ -98,6 +106,7 @@ export function SearchFilter({
             activeCategory={activeCategory}
             searchQuery={searchQuery}
             selectedTags={selectedTags}
+            onApplyPreset={onApplyPreset}
           />
 
           {/* Search & Category Pills */}
@@ -226,6 +235,44 @@ export function SearchFilter({
                 </button>
               ))}
             </div>
+
+            {/* Unread only toggle */}
+            {onUnreadOnlyChange && (
+              <button
+                onClick={() => onUnreadOnlyChange(!unreadOnly)}
+                className={cn(
+                  'inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-sm font-medium transition-colors',
+                  unreadOnly
+                    ? 'border-primary bg-primary text-primary-foreground shadow-sm'
+                    : 'border-border bg-background/70 text-foreground hover:bg-accent'
+                )}
+                aria-pressed={unreadOnly}
+                aria-label={`Show unread only (${unreadCount} unread)`}
+                title="Show only briefs you haven't opened yet"
+              >
+                <Inbox className="h-4 w-4" aria-hidden="true" />
+                Unread
+                <span className={cn(
+                  'inline-flex h-5 min-w-5 items-center justify-center rounded-full px-1 text-xs font-medium',
+                  unreadOnly ? 'bg-primary-foreground/20 text-primary-foreground' : 'bg-muted text-muted-foreground'
+                )}>
+                  {unreadCount}
+                </span>
+              </button>
+            )}
+
+            {/* Mark all read */}
+            {onMarkAllRead && unreadCount > 0 && (
+              <button
+                onClick={onMarkAllRead}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+                aria-label="Mark all visible briefs as read"
+                title="Mark every brief in the current view as read"
+              >
+                <CheckCheck className="h-4 w-4" aria-hidden="true" />
+                Mark all read
+              </button>
+            )}
 
             {/* View Toggle */}
             <div className="flex items-center gap-0.5 rounded-lg border border-border bg-background/70 p-0.5" role="group" aria-label="Change view">

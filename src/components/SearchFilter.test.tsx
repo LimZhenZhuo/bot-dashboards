@@ -123,8 +123,49 @@ describe('SearchFilter', () => {
   it('shows correct results count', () => {
     render(<SearchFilter {...defaultProps} resultsCount={1} />);
     expect(screen.getByText('1 brief found')).toBeInTheDocument();
-    
+
     render(<SearchFilter {...defaultProps} resultsCount={5} />);
     expect(screen.getByText('5 briefs found')).toBeInTheDocument();
+  });
+
+  describe('unread filter', () => {
+    it('does not render unread controls when handlers are absent', () => {
+      render(<SearchFilter {...defaultProps} />);
+      expect(screen.queryByRole('button', { name: /unread/i })).not.toBeInTheDocument();
+      expect(screen.queryByRole('button', { name: /mark all read/i })).not.toBeInTheDocument();
+    });
+
+    it('renders the unread toggle with count', () => {
+      render(<SearchFilter {...defaultProps} unreadOnly={false} onUnreadOnlyChange={vi.fn()} unreadCount={7} />);
+      const toggle = screen.getByRole('button', { name: /show unread only/i });
+      expect(toggle).toHaveAttribute('aria-pressed', 'false');
+      expect(screen.getByText('7')).toBeInTheDocument();
+    });
+
+    it('calls onUnreadOnlyChange when toggled', () => {
+      const onUnreadOnlyChange = vi.fn();
+      render(<SearchFilter {...defaultProps} unreadOnly={false} onUnreadOnlyChange={onUnreadOnlyChange} unreadCount={7} />);
+      fireEvent.click(screen.getByRole('button', { name: /show unread only/i }));
+      expect(onUnreadOnlyChange).toHaveBeenCalledWith(true);
+    });
+
+    it('reflects the active unread state', () => {
+      render(<SearchFilter {...defaultProps} unreadOnly={true} onUnreadOnlyChange={vi.fn()} unreadCount={3} />);
+      expect(screen.getByRole('button', { name: /show unread only/i })).toHaveAttribute('aria-pressed', 'true');
+    });
+
+    it('shows mark-all-read only when unread briefs exist', () => {
+      const onMarkAllRead = vi.fn();
+      const { rerender } = render(
+        <SearchFilter {...defaultProps} unreadOnly={false} onUnreadOnlyChange={vi.fn()} unreadCount={0} onMarkAllRead={onMarkAllRead} />
+      );
+      expect(screen.queryByRole('button', { name: /mark all visible briefs/i })).not.toBeInTheDocument();
+
+      rerender(
+        <SearchFilter {...defaultProps} unreadOnly={false} onUnreadOnlyChange={vi.fn()} unreadCount={4} onMarkAllRead={onMarkAllRead} />
+      );
+      fireEvent.click(screen.getByRole('button', { name: /mark all visible briefs/i }));
+      expect(onMarkAllRead).toHaveBeenCalled();
+    });
   });
 });

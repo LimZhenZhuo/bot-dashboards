@@ -84,43 +84,7 @@ describe('useDashboardData', () => {
     });
   });
 
-  it('filters briefs by category', async () => {
-    const { result } = renderHook(() => useDashboardData());
-    
-    await waitFor(() => {
-      expect(result.current.loading).toBe(false);
-    });
-    
-    const aiBriefs = result.current.filteredBriefs('ai-models', '', []);
-    expect(aiBriefs).toHaveLength(1);
-    expect(aiBriefs[0].category).toBe('AI & Models');
-  });
-
-  it('filters briefs by search query', async () => {
-    const { result } = renderHook(() => useDashboardData());
-    
-    await waitFor(() => {
-      expect(result.current.loading).toBe(false);
-    });
-    
-    const searchResults = result.current.filteredBriefs('all', 'Brief 1', []);
-    expect(searchResults).toHaveLength(1);
-    expect(searchResults[0].title).toBe('Brief 1');
-  });
-
-  it('filters briefs by tags', async () => {
-    const { result } = renderHook(() => useDashboardData());
-    
-    await waitFor(() => {
-      expect(result.current.loading).toBe(false);
-    });
-    
-    const taggedBriefs = result.current.filteredBriefs('all', '', ['ai']);
-    expect(taggedBriefs).toHaveLength(1);
-    expect(taggedBriefs[0].tags).toContain('ai');
-  });
-
-  it('returns all tags', async () => {
+  it('exposes all tags', async () => {
     const { result } = renderHook(() => useDashboardData());
     
     await waitFor(() => {

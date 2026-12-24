@@ -72,15 +72,22 @@ export function exportToJson(data: unknown, filename: string): void {
 export function exportToCsv(briefs: Array<Record<string, unknown>>, filename: string): void {
   if (briefs.length === 0) return;
   const headers = Object.keys(briefs[0]);
-  const rows = briefs.map(brief => 
-    headers.map(header => {
-      const value = brief[header];
-      if (Array.isArray(value)) return `"${value.join('; ')}"`;
-      if (typeof value === 'string' && value.includes(',')) return `"${value}"`;
-      return value;
-    }).join(',')
+  const escapeCell = (value: unknown): string => {
+    const str = Array.isArray(value)
+      ? value.join('; ')
+      : value == null
+        ? ''
+        : String(value);
+    // Quote when the value contains a delimiter, quote, or newline
+    if (/[",\r\n]/.test(str)) {
+      return `"${str.replace(/"/g, '""')}"`;
+    }
+    return str;
+  };
+  const rows = briefs.map(brief =>
+    headers.map(header => escapeCell(brief[header])).join(',')
   );
-  const csv = [headers.join(','), ...rows].join('\n');
+  const csv = [headers.join(','), ...rows].join('\r\n');
   const blob = new Blob([csv], { type: 'text/csv' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');

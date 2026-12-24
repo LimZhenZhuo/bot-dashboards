@@ -9,6 +9,14 @@ interface BriefsGridProps {
   onShowRelated?: (brief: Brief) => void;
   view?: 'grid' | 'list';
   groups?: Array<{ label: string; briefs: Brief[] }> | null;
+  /** Index of the brief highlighted by j/k keyboard navigation */
+  focusedIndex?: number;
+  /** Predicate marking briefs that arrived since the last visit */
+  isNew?: (id: string) => boolean;
+  /** Predicate marking briefs the user has already opened */
+  isRead?: (id: string) => boolean;
+  /** Opens a brief (marks it read and opens the source URL) */
+  onOpen?: (brief: Brief) => void;
 }
 
 export function BriefsGrid({
@@ -18,6 +26,10 @@ export function BriefsGrid({
   onShowRelated,
   view = 'grid',
   groups = null,
+  focusedIndex = -1,
+  isNew,
+  isRead,
+  onOpen,
 }: BriefsGridProps) {
   if (briefs.length === 0) {
     return (
@@ -44,6 +56,10 @@ export function BriefsGrid({
         searchQuery={searchQuery}
         onShowRelated={onShowRelated}
         variant={view}
+        isFocused={focusedIndex === offset + index}
+        isNew={isNew?.(brief.id)}
+        isRead={isRead?.(brief.id)}
+        onOpen={onOpen}
       />
     ));
 
@@ -60,23 +76,30 @@ export function BriefsGrid({
 
       {groups ? (
         <div className="space-y-6">
-          {groups.map(group => (
-            <div key={group.label}>
-              <div className="mb-3 flex items-center gap-2">
-                <CalendarDays className="h-4 w-4 text-primary" aria-hidden="true" />
-                <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-                  {group.label}
-                </h3>
-                <span className="rounded-full bg-muted px-2 py-0.5 text-[11px] font-medium text-muted-foreground">
-                  {group.briefs.length}
-                </span>
-                <div className="ml-2 h-px flex-1 bg-border" aria-hidden="true" />
-              </div>
-              <div className={gridClass}>
-                {renderCards(group.briefs)}
-              </div>
-            </div>
-          ))}
+          {(() => {
+            let offset = 0;
+            return groups.map(group => {
+              const currentOffset = offset;
+              offset += group.briefs.length;
+              return (
+                <div key={group.label}>
+                  <div className="mb-3 flex items-center gap-2">
+                    <CalendarDays className="h-4 w-4 text-primary" aria-hidden="true" />
+                    <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+                      {group.label}
+                    </h3>
+                    <span className="rounded-full bg-muted px-2 py-0.5 text-[11px] font-medium text-muted-foreground">
+                      {group.briefs.length}
+                    </span>
+                    <div className="ml-2 h-px flex-1 bg-border" aria-hidden="true" />
+                  </div>
+                  <div className={gridClass}>
+                    {renderCards(group.briefs, currentOffset)}
+                  </div>
+                </div>
+              );
+            });
+          })()}
         </div>
       ) : (
         <div className={gridClass}>

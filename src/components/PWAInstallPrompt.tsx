@@ -6,13 +6,10 @@ export function PWAInstallPrompt() {
   const [showPrompt, setShowPrompt] = useState(false);
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [isInstalled, setIsInstalled] = useState(false);
-  const [isIOS, setIsIOS] = useState(false);
 
   useEffect(() => {
     // Check if already installed
     const isStandalone = window.matchMedia('(display-mode: standalone)').matches;
-    const isIOSDevice = /iPad|iPhone|iPod/.test(navigator.userAgent);
-    setIsIOS(isIOSDevice);
     setIsInstalled(isStandalone || (window.navigator as any).standalone === true);
 
     if (isStandalone || (window.navigator as any).standalone === true) {
@@ -66,7 +63,7 @@ export function PWAInstallPrompt() {
 
   // Don't show if installed, dismissed recently, or on iOS (different flow)
   const dismissed = localStorage.getItem('pwa-dismissed');
-  const shouldShow = showPrompt && !isInstalled && !isIOS && (!dismissed || Date.now() - parseInt(dismissed) > 24 * 60 * 60 * 1000);
+  const shouldShow = showPrompt && !isInstalled && (!dismissed || Date.now() - parseInt(dismissed) > 24 * 60 * 60 * 1000);
 
   if (!shouldShow) return null;
 
@@ -109,15 +106,6 @@ export function PWAInstallPrompt() {
             <Download className="h-4 w-4" />
             Install
           </button>
-          
-          {isIOS && (
-            <button
-              onClick={handleDismiss}
-              className="flex-1 flex items-center justify-center gap-2 rounded-lg border border-border bg-background px-4 py-2 text-sm font-medium text-foreground hover:bg-accent transition-colors"
-            >
-              Share → Add to Home Screen
-            </button>
-          )}
         </div>
       </div>
     </div>

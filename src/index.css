@@ -1,112 +1,47 @@
 @import "tailwindcss";
 
+/* Anchor scrolling leaves room for the sticky header (64px) + status
+   ticker (~30px) so scrolled-to elements aren't hidden underneath them. */
+html {
+  scroll-padding-top: 6rem;
+}
+
+/* ── Synthwave cyberpunk theme (dark-only) ──
+   Deep purple-black base, sunset pink primary, electric violet secondary,
+   cyan accents. Subtle intensity: effects are hints, not shouts.
+   The app is dark-only — these are the only theme values. */
 @theme {
-  --color-primary: #0ea5e9;
-  --color-primary-foreground: #f8fafc;
-  --color-background: #ffffff;
-  --color-foreground: #0f172a;
-  --color-card: #ffffff;
-  --color-card-foreground: #0f172a;
-  --color-popover: #ffffff;
-  --color-popover-foreground: #0f172a;
-  --color-muted: #f1f5f9;
-  --color-muted-foreground: #64748b;
-  --color-border: #e2e8f0;
-  --color-input: #e2e8f0;
-  --color-ring: #0ea5e9;
-  --color-destructive: #ef4444;
-  --color-destructive-foreground: #f8fafc;
-  --color-accent: #f1f5f9;
-  --color-accent-foreground: #0f172a;
-  --color-secondary: #f1f5f9;
-  --color-secondary-foreground: #0f172a;
+  --color-primary: #ff4fd8;
+  --color-primary-foreground: #0a0514;
+  --color-background: #0a0514;
+  --color-foreground: #f3e8ff;
+  --color-card: #120a24;
+  --color-card-foreground: #f3e8ff;
+  --color-popover: #120a24;
+  --color-popover-foreground: #f3e8ff;
+  --color-muted: #1a0f30;
+  --color-muted-foreground: #9d8bb8;
+  --color-border: #2d1b52;
+  --color-input: #2d1b52;
+  --color-ring: #ff4fd8;
+  --color-destructive: #ff2d55;
+  --color-destructive-foreground: #0a0514;
+  --color-accent: #241540;
+  --color-accent-foreground: #ff4fd8;
+  --color-secondary: #1a0f30;
+  --color-secondary-foreground: #f3e8ff;
   --radius: 0.5rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-background: #0f172a;
-    --color-foreground: #f8fafc;
-    --color-card: #0f172a;
-    --color-card-foreground: #f8fafc;
-    --color-popover: #0f172a;
-    --color-popover-foreground: #f8fafc;
-    --color-muted: #1e293b;
-    --color-muted-foreground: #94a3b8;
-    --color-border: #334155;
-    --color-input: #334155;
-    --color-ring: #0ea5e9;
-    --color-destructive: #ef4444;
-    --color-destructive-foreground: #f8fafc;
-    --color-accent: #1e293b;
-    --color-accent-foreground: #f8fafc;
-    --color-secondary: #1e293b;
-    --color-secondary-foreground: #f8fafc;
-  }
-}
-
-.dark {
-  --color-background: #0f172a;
-  --color-foreground: #f8fafc;
-  --color-card: #0f172a;
-  --color-card-foreground: #f8fafc;
-  --color-popover: #0f172a;
-  --color-popover-foreground: #f8fafc;
-  --color-muted: #1e293b;
-  --color-muted-foreground: #94a3b8;
-  --color-border: #334155;
-  --color-input: #334155;
-  --color-ring: #0ea5e9;
-  --color-destructive: #ef4444;
-  --color-destructive-foreground: #f8fafc;
-  --color-accent: #1e293b;
-  --color-accent-foreground: #f8fafc;
-  --color-secondary: #1e293b;
-  --color-secondary-foreground: #f8fafc;
-}
-
-/* Explicit light override: without this, a dark-preference system keeps
-   dark colors even after the user toggles to light mode, because the
-   prefers-color-scheme media query above still matches :root. */
-.light {
-  --color-background: #ffffff;
-  --color-foreground: #0f172a;
-  --color-card: #ffffff;
-  --color-card-foreground: #0f172a;
-  --color-popover: #ffffff;
-  --color-popover-foreground: #0f172a;
-  --color-muted: #f1f5f9;
-  --color-muted-foreground: #64748b;
-  --color-border: #e2e8f0;
-  --color-input: #e2e8f0;
-  --color-ring: #0ea5e9;
-  --color-destructive: #ef4444;
-  --color-destructive-foreground: #f8fafc;
-  --color-accent: #f1f5f9;
-  --color-accent-foreground: #0f172a;
-  --color-secondary: #f1f5f9;
-  --color-secondary-foreground: #0f172a;
-}
-
-/* Category colors for dark mode */
-.dark {
-  --color-category-ai: #38bdf8;
-  --color-category-research: #c084fc;
-  --color-category-oss: #4ade80;
-  --color-category-security: #f87171;
-  --color-category-tech: #fbbf24;
-  --color-category-dev: #34d399;
-  --color-category-benchmarks: #fb923c;
-}
-
+/* Category colors — synthwave neon palette */
 :root {
-  --color-category-ai: #0284c7;
-  --color-category-research: #a855f7;
-  --color-category-oss: #16a34a;
-  --color-category-security: #dc2626;
-  --color-category-tech: #d97706;
-  --color-category-dev: #059669;
-  --color-category-benchmarks: #ea580c;
+  --color-category-ai: #ff4fd8;
+  --color-category-research: #b388ff;
+  --color-category-oss: #00e5ff;
+  --color-category-security: #ff2d55;
+  --color-category-tech: #ffd166;
+  --color-category-dev: #00e5ff;
+  --color-category-benchmarks: #ff9d2d;
 }
 
 * {
@@ -191,6 +126,547 @@ body {
 @keyframes auroraDrift {
   from { transform: translate3d(0, 0, 0) scale(1); }
   to { transform: translate3d(8vmax, 6vmax, 0) scale(1.15); }
+}
+
+/* ── Cyberpunk layer (dark mode only) ───────────────────────────── */
+
+/* CRT scanline overlay — the signature cyberpunk texture */
+.dark .scanlines::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 2px,
+    rgba(0, 0, 0, 0.12) 3px,
+    transparent 4px
+  );
+  mix-blend-mode: multiply;
+}
+
+/* Film grain + vignette: CRT noise and darkened edges (subtle) */
+.dark .scanlines::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 59;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at center, transparent 55%, rgba(4, 2, 10, 0.5) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  animation: grainShift 0.9s steps(4) infinite;
+}
+@keyframes grainShift {
+  0% { background-position: 0 0, 0 0; }
+  25% { background-position: 30px -20px, 12px 8px; }
+  50% { background-position: -25px 15px, -14px -10px; }
+  75% { background-position: 18px 25px, 20px 14px; }
+  100% { background-position: 0 0, 0 0; }
+}
+
+/* Synthwave grid floor: animated perspective grid scrolling toward the
+   viewer from the bottom of the screen (subtle opacity) */
+.dark .grid-floor {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 38vh;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  mask-image: linear-gradient(to top, black 30%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to top, black 30%, transparent 100%);
+}
+.dark .grid-floor::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(color-mix(in srgb, var(--color-primary) 16%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--color-primary) 16%, transparent) 1px, transparent 1px);
+  background-size: 44px 44px;
+  transform: perspective(320px) rotateX(58deg) scale(2.4);
+  transform-origin: center top;
+  animation: gridScroll 3.2s linear infinite;
+}
+@keyframes gridScroll {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 0 44px, 0 0; }
+}
+
+/* Data rain: faint falling characters (Matrix-style, very subtle) */
+.dark .data-rain {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0.16;
+}
+.dark .data-rain span {
+  position: absolute;
+  top: -12%;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  line-height: 1.15;
+  color: var(--color-category-oss);
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  white-space: nowrap;
+  pointer-events: none;
+  animation: rainFall linear infinite;
+}
+@keyframes rainFall {
+  from { transform: translateY(-12vh); }
+  to { transform: translateY(112vh); }
+}
+
+/* HUD corner brackets: targeting-reticle corners on cards (subtle) */
+.hud-corners {
+  position: relative;
+}
+.hud-corners::before,
+.hud-corners::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  opacity: 0.55;
+  transition: opacity 0.25s ease, width 0.25s ease, height 0.25s ease;
+}
+.hud-corners::before {
+  top: -1px;
+  left: -1px;
+  border-top: 1.5px solid var(--color-primary);
+  border-left: 1.5px solid var(--color-primary);
+}
+.hud-corners::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 1.5px solid var(--color-primary);
+  border-right: 1.5px solid var(--color-primary);
+}
+.hud-corners:hover::before,
+.hud-corners:hover::after {
+  opacity: 1;
+  width: 22px;
+  height: 22px;
+}
+
+/* Glitch on hover: cards RGB-split and jitter (subtle — brief flicker) */
+.dark .glitch-hover {
+  position: relative;
+}
+.dark .glitch-hover:hover {
+  animation: glitchJitter 0.35s steps(2) 1;
+}
+.dark .glitch-hover:hover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: color-mix(in srgb, var(--color-category-research) 8%, transparent);
+  mix-blend-mode: screen;
+  animation: glitchLayer 0.35s steps(2) 1;
+  pointer-events: none;
+}
+@keyframes glitchJitter {
+  0%, 100% { transform: translate(0); }
+  25% { transform: translate(-1px, 1px); }
+  50% { transform: translate(1px, -1px); }
+  75% { transform: translate(-1px, -1px); }
+}
+@keyframes glitchLayer {
+  0%, 100% { opacity: 0; transform: translate(0); }
+  30% { opacity: 0.7; transform: translate(2px, -1px); }
+  60% { opacity: 0.5; transform: translate(-2px, 1px); }
+}
+
+/* Terminal cursor: blinking block after headings */
+.terminal-cursor::after {
+  content: '▌';
+  margin-left: 0.35em;
+  color: var(--color-primary);
+  animation: cursorBlink 1.1s steps(1) infinite;
+}
+@keyframes cursorBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* Crosshair cursor in dark mode */
+.dark {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg stroke='%23ff4fd8' stroke-width='1.5' fill='none'%3E%3Ccircle cx='12' cy='12' r='5'/%3E%3Cpath d='M12 1v6M12 17v6M1 12h6M17 12h6'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='1.2' fill='%23ff4fd8'/%3E%3C/svg%3E") 12 12, crosshair;
+}
+.dark button, .dark a, .dark [role='button'], .dark input, .dark select, .dark textarea {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg stroke='%2300e5ff' stroke-width='1.5' fill='none'%3E%3Ccircle cx='12' cy='12' r='5'/%3E%3Cpath d='M12 1v6M12 17v6M1 12h6M17 12h6'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='1.2' fill='%2300e5ff'/%3E%3C/svg%3E") 12 12, pointer;
+}
+
+/* Neon glow for primary elements (dark mode) */
+.dark .neon-glow {
+  text-shadow:
+    0 0 6px color-mix(in srgb, var(--color-primary) 80%, transparent),
+    0 0 18px color-mix(in srgb, var(--color-primary) 45%, transparent);
+}
+.dark .neon-glow-magenta {
+  text-shadow:
+    0 0 6px color-mix(in srgb, var(--color-category-research) 80%, transparent),
+    0 0 18px color-mix(in srgb, var(--color-category-research) 45%, transparent);
+}
+
+/* Neon border glow for cards in dark mode */
+.dark .gradient-ring::before {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--color-primary) 75%, transparent),
+    transparent 40%,
+    color-mix(in srgb, var(--color-category-research) 65%, transparent)
+  );
+}
+.dark .glass-panel {
+  background: color-mix(in srgb, var(--color-card) 82%, transparent);
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--color-primary) 12%, transparent),
+    0 0 24px color-mix(in srgb, var(--color-primary) 6%, transparent);
+}
+
+/* Cyberpunk grid backdrop replaces the dot grid in dark mode */
+.dark .dot-grid {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--color-primary) 7%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--color-primary) 7%, transparent) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 20%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 20%, transparent 100%);
+}
+
+/* Glitch effect for the brand title (dark mode).
+   display: block — an inline-block would have a min-content width equal to the
+   full nowrap text, so it could never shrink and would overlap the header
+   actions (intercepting clicks) on narrow viewports. */
+.dark .glitch {
+  position: relative;
+  display: block;
+}
+.dark .glitch::before,
+.dark .glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  opacity: 0.8;
+  pointer-events: none;
+}
+.dark .glitch::before {
+  color: var(--color-category-research);
+  animation: glitchShift 3.2s infinite steps(1);
+  clip-path: inset(0 0 55% 0);
+}
+.dark .glitch::after {
+  color: var(--color-primary);
+  animation: glitchShift 2.7s infinite steps(1) reverse;
+  clip-path: inset(55% 0 0 0);
+}
+@keyframes glitchShift {
+  0%, 91%, 100% { transform: translate(0); opacity: 0; }
+  92% { transform: translate(-2px, 1px); opacity: 0.85; }
+  94% { transform: translate(2px, -1px); opacity: 0.85; }
+  96% { transform: translate(-1px, 0); opacity: 0.7; }
+  98% { transform: translate(1px, 1px); opacity: 0.6; }
+}
+
+/* Cyberpunk display font for headings (dark mode) */
+.dark .font-cyber {
+  font-family: 'Orbitron', 'JetBrains Mono', monospace;
+  letter-spacing: 0.06em;
+}
+.font-cyber {
+  font-family: 'Orbitron', 'JetBrains Mono', monospace;
+  letter-spacing: 0.06em;
+}
+
+/* Terminal-style mono text */
+.font-terminal {
+  font-family: 'Share Tech Mono', 'JetBrains Mono', monospace;
+}
+
+/* Neon button hover in dark mode */
+.dark .btn-neon {
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.dark .btn-neon:hover {
+  box-shadow:
+    0 0 12px color-mix(in srgb, var(--color-primary) 45%, transparent),
+    inset 0 0 8px color-mix(in srgb, var(--color-primary) 15%, transparent);
+}
+
+/* Boot sequence: terminal flicker on first load (dark mode only) */
+.dark .boot-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-background);
+  animation: bootFade 1.6s ease 1.1s forwards;
+  pointer-events: none;
+}
+.dark .boot-overlay::after {
+  content: 'SYSTEM ONLINE_';
+  font-family: 'Share Tech Mono', monospace;
+  font-size: clamp(0.9rem, 2.5vw, 1.4rem);
+  letter-spacing: 0.35em;
+  color: var(--color-primary);
+  text-shadow: 0 0 12px color-mix(in srgb, var(--color-primary) 60%, transparent);
+  animation: bootText 1.1s steps(12) 1, cursorBlink 1.1s steps(1) infinite;
+}
+@keyframes bootText {
+  from { width: 0; overflow: hidden; white-space: nowrap; }
+  to { width: 14ch; overflow: hidden; white-space: nowrap; }
+}
+@keyframes bootFade {
+  to { opacity: 0; visibility: hidden; }
+}
+
+/* ── Header enhancements ────────────────────────────────────────── */
+
+/* HUD frame: angled accent on the header bar. The clip-path is applied to
+   an ::before layer (not the sticky header itself) so scrolled content never
+   shows through cut corners — the header stays a solid, consistent bar. */
+.dark .hud-frame {
+  position: relative;
+}
+.dark .hud-frame::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in srgb, var(--color-primary) 70%, transparent) 18%,
+    color-mix(in srgb, var(--color-primary) 90%, transparent) 50%,
+    color-mix(in srgb, var(--color-primary) 70%, transparent) 82%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+.dark .hud-frame::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 26px;
+  height: 26px;
+  border-top: 1.5px solid color-mix(in srgb, var(--color-primary) 60%, transparent);
+  border-right: 1.5px solid color-mix(in srgb, var(--color-primary) 60%, transparent);
+  clip-path: polygon(calc(100% - 26px) 0, 100% 26px, 100% 0);
+  pointer-events: none;
+}
+
+/* Neon logo ring: pulsing glow around the bot logo */
+.dark .neon-logo {
+  position: relative;
+}
+.dark .neon-logo::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  border: 1.5px solid color-mix(in srgb, var(--color-primary) 70%, transparent);
+  animation: logoPulse 2.4s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes logoPulse {
+  0%, 100% { opacity: 0.35; box-shadow: 0 0 6px color-mix(in srgb, var(--color-primary) 30%, transparent); }
+  50% { opacity: 1; box-shadow: 0 0 16px color-mix(in srgb, var(--color-primary) 60%, transparent); }
+}
+
+/* Radar ping: sweeping radar behind the status badge */
+.dark .radar-badge {
+  position: relative;
+  overflow: hidden;
+}
+.dark .radar-badge::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    color-mix(in srgb, var(--color-primary) 25%, transparent) 40deg,
+    transparent 80deg
+  );
+  animation: radarSweep 3s linear infinite;
+  pointer-events: none;
+}
+@keyframes radarSweep {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Status ticker: scrolling marquee strip under the header.
+   Base layout styles apply in BOTH themes — without overflow:hidden the
+   wide nowrap track expands the layout viewport and breaks fixed-position
+   centering on mobile. */
+.status-ticker {
+  position: relative;
+  overflow: hidden;
+}
+.dark .status-ticker {
+  border-bottom: 1px solid color-mix(in srgb, var(--color-border) 80%, transparent);
+  background: color-mix(in srgb, var(--color-card) 60%, transparent);
+}
+.dark .status-ticker::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--color-background) 0%, transparent 8%, transparent 92%, var(--color-background) 100%);
+  pointer-events: none;
+}
+.ticker-track {
+  display: inline-flex;
+  gap: 3rem;
+  white-space: nowrap;
+  animation: tickerScroll 30s linear infinite;
+}
+.dark .status-ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+@keyframes tickerScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ── Sidebar enhancements ──────────────────────────────────────── */
+
+/* Active scan line: light bar sweeps across the active nav item */
+.dark .active-scan {
+  position: relative;
+  overflow: hidden;
+}
+.dark .active-scan::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 34%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--color-primary) 14%, transparent),
+    transparent
+  );
+  animation: scanSweep 2.6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes scanSweep {
+  0% { left: -34%; }
+  60%, 100% { left: 100%; }
+}
+
+/* Icon glow pulse: active icon breathes neon */
+.dark .icon-glow-pulse svg {
+  animation: iconPulse 2.2s ease-in-out infinite;
+}
+@keyframes iconPulse {
+  0%, 100% { filter: drop-shadow(0 0 2px color-mix(in srgb, var(--color-primary) 50%, transparent)); }
+  50% { filter: drop-shadow(0 0 8px color-mix(in srgb, var(--color-primary) 90%, transparent)); }
+}
+
+/* Data stream: animated dots flowing down the sidebar's right edge */
+.dark .data-stream {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 2px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.dark .data-stream::before,
+.dark .data-stream::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 2px;
+  height: 18%;
+  background: linear-gradient(to bottom, transparent, var(--color-primary), transparent);
+  animation: streamFlow 3.4s linear infinite;
+}
+.dark .data-stream::after {
+  animation-delay: 1.7s;
+  opacity: 0.6;
+}
+@keyframes streamFlow {
+  from { top: -18%; }
+  to { top: 100%; }
+}
+
+/* ── Analytics enhancements ─────────────────────────────────────── */
+
+/* HUD panels: corner brackets + angled edge on chart cards */
+.dark .hud-panel {
+  position: relative;
+  clip-path: polygon(
+    0 0,
+    calc(100% - 16px) 0,
+    100% 16px,
+    100% 100%,
+    16px 100%,
+    0 calc(100% - 16px)
+  );
+}
+.dark .hud-panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 18px;
+  height: 18px;
+  border-top: 1.5px solid color-mix(in srgb, var(--color-primary) 60%, transparent);
+  border-right: 1.5px solid color-mix(in srgb, var(--color-primary) 60%, transparent);
+  pointer-events: none;
+}
+.dark .hud-panel::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  border-bottom: 1.5px solid color-mix(in srgb, var(--color-primary) 60%, transparent);
+  border-left: 1.5px solid color-mix(in srgb, var(--color-primary) 60%, transparent);
+  pointer-events: none;
+}
+
+/* Panel title: terminal-style [ LABEL ] */
+.panel-title {
+  font-family: 'Share Tech Mono', 'JetBrains Mono', monospace;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Animated bars: staggered grow-in on view open */
+@utility animate-bar-grow {
+  animation: barGrow 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  transform-origin: bottom;
+}
+@keyframes barGrow {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+
+/* Radar chart polygon glow */
+.dark .radar-poly {
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--color-primary) 45%, transparent));
 }
 
 /* Subtle dot-grid texture over the aurora */

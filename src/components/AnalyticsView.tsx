@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, useEffect, useState } from 'react';
 import { TrendingUp, Tag } from 'lucide-react';
 import { cn } from '../lib/utils';
 import type { Brief, Stats } from '../types';
@@ -9,14 +9,14 @@ interface AnalyticsViewProps {
 }
 
 const CATEGORY_COLORS: Record<string, string> = {
-  'AI & Models': '#38bdf8',
-  'Research Papers': '#c084fc',
-  'Open-Source & Dev': '#4ade80',
-  'Benchmarks & Infra': '#fb923c',
-  'Tech News': '#fbbf24',
-  'Developer Articles': '#34d399',
-  'Security': '#f87171',
-  'Actionable Tools': '#f472b6',
+  'AI & Models': '#ff4fd8',
+  'Research Papers': '#b388ff',
+  'Open-Source & Dev': '#00e5ff',
+  'Benchmarks & Infra': '#ff9d2d',
+  'Tech News': '#ffd166',
+  'Developer Articles': '#00e5ff',
+  'Security': '#ff2d55',
+  'Actionable Tools': '#ff4fd8',
 };
 
 function polar(cx: number, cy: number, r: number, angle: number) {
@@ -24,28 +24,55 @@ function polar(cx: number, cy: number, r: number, angle: number) {
   return [cx + r * Math.cos(rad), cy + r * Math.sin(rad)];
 }
 
-function Donut({ segments }: { segments: Array<{ label: string; value: number }> }) {
+/** Spider/radar chart of category distribution (replaces the donut). */
+function RadarChart({ segments }: { segments: Array<{ label: string; value: number }> }) {
   const total = segments.reduce((s, x) => s + x.value, 0) || 1;
-  let angle = 0;
-  const arcs = segments.map(seg => {
-    const sweep = (seg.value / total) * 360;
-    const [x1, y1] = polar(60, 60, 48, angle);
-    const [x2, y2] = polar(60, 60, 48, angle + sweep);
-    const large = sweep > 180 ? 1 : 0;
-    const d = `M ${x1} ${y1} A 48 48 0 ${large} 1 ${x2} ${y2}`;
-    angle += sweep;
-    return { d, color: CATEGORY_COLORS[seg.label] ?? '#94a3b8', label: seg.label, value: seg.value };
+  const n = Math.max(3, segments.length);
+  const cx = 60;
+  const cy = 60;
+  const maxR = 46;
+
+  // Axis points for each category
+  const axes = segments.map((seg, i) => {
+    const angle = (360 / n) * i;
+    const [x, y] = polar(cx, cy, maxR, angle);
+    return { ...seg, angle, x, y };
   });
+
+  // Data polygon: radius proportional to share of total
+  const polyPoints = axes
+    .map(a => polar(cx, cy, maxR * (a.value / total), a.angle))
+    .map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`)
+    .join(' ');
+
+  // Grid rings at 25/50/75/100%
+  const rings = [0.25, 0.5, 0.75, 1].map(f =>
+    axes.map(a => polar(cx, cy, maxR * f, a.angle))
+      .map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`)
+      .join(' ')
+  );
 
   return (
     <div className="flex items-center gap-5">
-      <svg viewBox="0 0 120 120" className="h-36 w-36 shrink-0" role="img" aria-label="Category distribution donut chart">
-        <circle cx="60" cy="60" r="48" fill="none" stroke="var(--color-muted)" strokeWidth="14" />
-        {arcs.map(a => (
-          <path key={a.label} d={a.d} fill="none" stroke={a.color} strokeWidth="14" strokeLinecap="butt" />
+      <svg viewBox="0 0 120 120" className="h-40 w-40 shrink-0" role="img" aria-label="Category distribution radar chart">
+        {rings.map((points, i) => (
+          <polygon key={i} points={points} fill="none" stroke="var(--color-border)" strokeWidth="0.6" opacity={0.5 + i * 0.1} />
         ))}
-        <text x="60" y="57" textAnchor="middle" className="fill-foreground text-lg font-bold">{total}</text>
-        <text x="60" y="72" textAnchor="middle" className="fill-muted-foreground text-[9px]">briefs</text>
+        {axes.map(a => (
+          <line key={a.label} x1={cx} y1={cy} x2={a.x} y2={a.y} stroke="var(--color-border)" strokeWidth="0.6" />
+        ))}
+        <polygon
+          className="radar-poly"
+          points={polyPoints}
+          fill="color-mix(in srgb, var(--color-primary) 18%, transparent)"
+          stroke="var(--color-primary)"
+          strokeWidth="1.5"
+          strokeLinejoin="round"
+        />
+        {axes.map(a => {
+          const [px, py] = polar(cx, cy, maxR * (a.value / total), a.angle);
+          return <circle key={a.label} cx={px} cy={py} r="1.8" fill="var(--color-primary)" />;
+        })}
       </svg>
       <ul className="min-w-0 flex-1 space-y-1.5">
         {segments.map(seg => (
@@ -62,6 +89,29 @@ function Donut({ segments }: { segments: Array<{ label: string; value: number }>
       </ul>
     </div>
   );
+}
+
+/** Stat number that counts up from 0 to the target value. */
+function CountUp({ value }: { value: number }) {
+  const [display, setDisplay] = useState(0);
+
+  useEffect(() => {
+    if (value <= 0) return;
+    const duration = 900;
+    const start = performance.now();
+    let raf = 0;
+    const tick = (t: number) => {
+      const progress = Math.min(1, (t - start) / duration);
+      // ease-out cubic for a satisfying deceleration
+      const eased = 1 - Math.pow(1 - progress, 3);
+      setDisplay(Math.round(eased * value));
+      if (progress < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [value]);
+
+  return <span className="tabular-nums">{display}</span>;
 }
 
 function ActivityBars({ briefs }: { briefs: Brief[] }) {
@@ -88,14 +138,14 @@ function ActivityBars({ briefs }: { briefs: Brief[] }) {
   return (
     <div>
       <div className="flex h-28 items-end gap-1.5" role="img" aria-label="Briefs published per day, last 14 days">
-        {days.map(d => (
+        {days.map((d, i) => (
           <div key={d.date} className="group relative flex-1">
             <div
               className={cn(
-                'w-full rounded-t-sm bg-primary/70 transition-all group-hover:bg-primary',
+                'animate-bar-grow w-full rounded-t-sm bg-primary/70 transition-all group-hover:bg-primary',
                 d.count === 0 && 'bg-muted'
               )}
-              style={{ height: `${Math.max(4, (d.count / max) * 100)}%` }}
+              style={{ height: `${Math.max(4, (d.count / max) * 100)}%`, animationDelay: `${i * 45}ms` }}
               title={`${d.label}: ${d.count} brief${d.count !== 1 ? 's' : ''}`}
             />
           </div>
@@ -135,25 +185,25 @@ export function AnalyticsView({ briefs, stats }: AnalyticsViewProps) {
 
   return (
     <section className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8" aria-labelledby="analytics-heading">
-      <h2 id="analytics-heading" className="mb-4 text-xl font-semibold text-foreground">Analytics</h2>
+      <h2 id="analytics-heading" className="font-cyber neon-glow terminal-cursor mb-4 text-xl font-bold text-foreground">Analytics</h2>
       <div className="grid gap-4 md:grid-cols-2">
-        {/* Category donut */}
-        <div className="glass-panel rounded-xl border border-border p-5">
-          <h3 className="mb-4 text-sm font-semibold text-foreground">By category</h3>
-          <Donut segments={categorySegments} />
+        {/* Category radar */}
+        <div className="hud-panel glass-panel rounded-xl border border-border p-5">
+          <h3 className="panel-title mb-4 text-xs font-semibold text-muted-foreground">[ CATEGORY_DIST ]</h3>
+          <RadarChart segments={categorySegments} />
         </div>
 
         {/* Daily activity */}
-        <div className="glass-panel rounded-xl border border-border p-5">
-          <h3 className="mb-4 text-sm font-semibold text-foreground">Activity — last 14 days</h3>
+        <div className="hud-panel glass-panel rounded-xl border border-border p-5">
+          <h3 className="panel-title mb-4 text-xs font-semibold text-muted-foreground">[ ACTIVITY_14D ]</h3>
           <ActivityBars briefs={briefs} />
         </div>
 
         {/* Top tags */}
-        <div className="glass-panel rounded-xl border border-border p-5">
-          <h3 className="mb-4 flex items-center gap-1.5 text-sm font-semibold text-foreground">
-            <Tag className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
-            Top tags
+        <div className="hud-panel glass-panel rounded-xl border border-border p-5">
+          <h3 className="panel-title mb-4 flex items-center gap-1.5 text-xs font-semibold text-muted-foreground">
+            <Tag className="h-4 w-4" aria-hidden="true" />
+            [ TOP_TAGS ]
           </h3>
           <ul className="space-y-2">
             {topTags.map(([tag, count]) => (
@@ -169,10 +219,10 @@ export function AnalyticsView({ briefs, stats }: AnalyticsViewProps) {
         </div>
 
         {/* Trending */}
-        <div className="glass-panel rounded-xl border border-border p-5">
-          <h3 className="mb-4 flex items-center gap-1.5 text-sm font-semibold text-foreground">
-            <TrendingUp className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
-            Highest trending
+        <div className="hud-panel glass-panel rounded-xl border border-border p-5">
+          <h3 className="panel-title mb-4 flex items-center gap-1.5 text-xs font-semibold text-muted-foreground">
+            <TrendingUp className="h-4 w-4" aria-hidden="true" />
+            [ TOP_TRENDING ]
           </h3>
           <ul className="space-y-2.5">
             {topTrending.map((b, i) => (
@@ -201,9 +251,9 @@ export function AnalyticsView({ briefs, stats }: AnalyticsViewProps) {
           { label: 'Open-Source Releases', value: stats.openSourceReleases },
           { label: 'Actionable Tools', value: stats.actionableTools },
         ].map(s => (
-          <div key={s.label} className="glass-panel rounded-xl border border-border p-4 text-center">
-            <p className="text-2xl font-bold tabular-nums text-foreground">{s.value}</p>
-            <p className="text-xs text-muted-foreground">{s.label}</p>
+          <div key={s.label} className="hud-corners glass-panel rounded-xl border border-border p-4 text-center">
+            <p className="font-cyber text-2xl font-bold text-foreground"><CountUp value={s.value} /></p>
+            <p className="panel-title mt-1 text-[10px] text-muted-foreground">{s.label}</p>
           </div>
         ))}
       </div>

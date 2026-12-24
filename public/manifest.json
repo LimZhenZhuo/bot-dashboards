@@ -5,7 +5,7 @@
   "start_url": "/bot-dashboards/",
   "display": "standalone",
   "background_color": "#0f172a",
-  "theme_color": "#0ea5e9",
+  "theme_color": "#0a0514",
   "orientation": "portrait-primary",
   "scope": "/bot-dashboards/",
   "icons": [
@@ -37,7 +37,7 @@
       "name": "Open Source",
       "short_name": "OSS",
       "description": "View open source projects",
-      "url": "/bot-dashboards/?category=open-source",
+      "url": "/bot-dashboards/?category=open-source-dev",
       "icons": [{ "src": "/bot-dashboards/favicon.svg", "sizes": "192x192" }]
     }
   ],

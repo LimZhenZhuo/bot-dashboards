@@ -1,10 +1,12 @@
 import { describe, it, expect } from 'vitest';
+import { renderHook, act } from '@testing-library/react';
 import {
   matchesSearch,
   withinTimeRange,
   sortBriefs,
   groupByDate,
   findRelatedBriefs,
+  useBriefFilters,
 } from './useBriefFilters';
 import type { Brief } from '../types';
 
@@ -114,5 +116,48 @@ describe('findRelatedBriefs', () => {
   it('respects the limit', () => {
     const related = findRelatedBriefs(briefs[0], briefs, 1);
     expect(related.length).toBeLessThanOrEqual(1);
+  });
+});
+
+describe('useBriefFilters unreadOnly', () => {
+  const baseFilters = {
+    category: 'all' as const,
+    searchQuery: '',
+    selectedTags: [],
+    sort: 'newest' as const,
+    timeRange: 'all' as const,
+  };
+
+  it('shows everything when unreadOnly is off', () => {
+    const { result } = renderHook(() =>
+      useBriefFilters(briefs, { ...baseFilters, unreadOnly: false, readIds: new Set(['1']) })
+    );
+    expect(result.current.filtered).toHaveLength(4);
+  });
+
+  it('hides read briefs when unreadOnly is on', () => {
+    const { result } = renderHook(() =>
+      useBriefFilters(briefs, { ...baseFilters, unreadOnly: true, readIds: new Set(['1', '3']) })
+    );
+    expect(result.current.filtered.map(b => b.id)).toEqual(['2', '4']);
+  });
+
+  it('unreadOnly without readIds shows everything', () => {
+    const { result } = renderHook(() =>
+      useBriefFilters(briefs, { ...baseFilters, unreadOnly: true })
+    );
+    expect(result.current.filtered).toHaveLength(4);
+  });
+
+  it('combines with search and category filters', () => {
+    const { result } = renderHook(() =>
+      useBriefFilters(briefs, {
+        ...baseFilters,
+        unreadOnly: true,
+        readIds: new Set(['2']),
+        searchQuery: 'kernel',
+      })
+    );
+    expect(result.current.filtered).toEqual([]);
   });
 });

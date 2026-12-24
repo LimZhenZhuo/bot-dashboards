@@ -1,7 +1,6 @@
 import { GitBranch, Bot, Heart, Zap } from 'lucide-react';
 import { formatDate } from '../lib/utils';
 import type { Meta } from '../types';
-import { NewsletterSignup } from './NewsletterSignup';
 
 interface FooterProps {
   meta: Meta;
@@ -29,7 +28,7 @@ export function Footer({ meta, isUsingFallback }: FooterProps) {
           </div>
           <div className="flex items-center gap-4">
             <a
-              href="https://github.com"
+              href="https://github.com/LimZhenZhuo/bot-dashboards"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"
@@ -44,11 +43,6 @@ export function Footer({ meta, isUsingFallback }: FooterProps) {
               React + Vite + Tailwind
             </span>
           </div>
-        </div>
-        
-        {/* Newsletter Signup */}
-        <div className="mt-8 w-full">
-          <NewsletterSignup position="footer" />
         </div>
       </div>
     </footer>

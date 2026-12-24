@@ -23,6 +23,10 @@ const CONFIG = {
     devto: { requests: 1000, window: 3600000 }, // 1000/hr
     arxiv: { requests: 1, window: 3000 }, // 1/3sec
     github: { requests: 30, window: 60000 }, // 30/min (search API)
+    'github-mcp': { requests: 10, window: 70000 },
+    'github-skills': { requests: 10, window: 70000 },
+    'github-agent': { requests: 10, window: 70000 },
+    'github-prompt': { requests: 10, window: 70000 },
     hackernews: { requests: 100, window: 60000 }, // generous
   },
   categories: [
@@ -74,6 +78,27 @@ const SOURCES = {
   devto: 'https://dev.to/api/articles?per_page=20',
   githubSearch: 'https://api.github.com/search/repositories?q=stars:>1000+pushed:>2024-01-01&sort=stars&order=desc&per_page=20',
   arxiv: 'http://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.LG+OR+cat:cs.CL+OR+cat:cs.CV+OR+cat:cs.RO&sortBy=submittedDate&sortOrder=descending&max_results=20',
+  // Comma-separated topics are OR-ed by GitHub search; requiring both topics
+  // (via `topic:x+topic:y`) matched only a handful of repos.
+  githubMcpSearch: 'https://api.github.com/search/repositories?q=topic:mcp-server,model-context-protocol+stars:>100&sort=stars&order=desc&per_page=20',
+  githubSkillsSearch: 'https://api.github.com/search/repositories?q=topic:agent-skills,copilot-skills+stars:>50&sort=stars&order=desc&per_page=15',
+  githubAgentSearch: 'https://api.github.com/search/repositories?q=topic:ai-agents+topic:agent-framework+stars:>500&sort=stars&order=desc&per_page=15',
+  // Prompt-engineering / prompt-skill repos for the vibe coding guide
+  githubPromptSearch: 'https://api.github.com/search/repositories?q=topic:prompt-engineering,prompts+stars:>100&sort=stars&order=desc&per_page=10',
+  // Applied-AI stories per industry field (feeds the "AI in Different Fields"
+  // digest section). Tag-based Dev.to queries are cheap and reliable.
+  devtoFieldSearch: 'https://dev.to/api/articles?tag=ai&per_page=50&top=7',
+  // Per-field Dev.to tags: each field gets its own targeted query so every
+  // field reliably finds at least one applied-AI story.
+  devtoFieldTags: {
+    healthcare: 'https://dev.to/api/articles?tag=healthtech&per_page=10&top=30',
+    finance: 'https://dev.to/api/articles?tag=fintech&per_page=10&top=30',
+    education: 'https://dev.to/api/articles?tag=edtech&per_page=10&top=30',
+    gaming: 'https://dev.to/api/articles?tag=gamedev&per_page=10&top=30',
+    science: 'https://dev.to/api/articles?tag=science&per_page=10&top=30',
+    legal: 'https://dev.to/api/articles?tag=legaltech&per_page=10&top=30',
+    robotics: 'https://dev.to/api/articles?tag=robotics&per_page=10&top=30',
+  },
 };
 
 // Retry with exponential backoff
@@ -142,6 +167,29 @@ async function fetchWithRetry(name, url, options = {}) {
   return null;
 }
 
+// Strip HTML tags and decode common entities so summaries render as plain
+// text instead of leaking raw markup (e.g. HN links) into the UI, where long
+// unbreakable URLs can break narrow layouts. The ampersand is built at
+// runtime so these patterns survive source escaping.
+function stripHtml(text) {
+  const AMP = String.fromCharCode(38);
+  return text
+    .replace(/<[^>]*>/g, ' ')
+    // Truncated source text can leave an unterminated tag at the end
+    // (e.g. '<a href="https://…' with no '>'), which would render literally.
+    .replace(/<[a-zA-Z/][^>]*$/, '')
+    .replace(new RegExp(AMP + 'lt;', 'g'), '<')
+    .replace(new RegExp(AMP + 'gt;', 'g'), '>')
+    .replace(new RegExp(AMP + 'quot;', 'g'), '"')
+    .replace(new RegExp(AMP + 'apos;', 'g'), "'")
+    .replace(new RegExp(AMP + 'nbsp;', 'g'), ' ')
+    .replace(new RegExp(AMP + '#x([0-9a-fA-F]+);', 'g'), (_, h) => String.fromCharCode(parseInt(h, 16)))
+    .replace(new RegExp(AMP + '#([0-9]+);', 'g'), (_, d) => String.fromCharCode(parseInt(d, 10)))
+    .replace(new RegExp(AMP + 'amp;', 'g'), AMP)
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 // Parse arXiv XML response
 function parseArxivXml(xmlText) {
   const entries = [];
@@ -156,8 +204,8 @@ function parseArxivXml(xmlText) {
       return m ? m[1].trim() : '';
     };
     
-    const title = getTag('title').replace(/\n/g, ' ').trim();
-    const summary = getTag('summary').replace(/\n/g, ' ').trim();
+    const title = stripHtml(getTag('title').replace(/\n/g, ' '));
+    const summary = stripHtml(getTag('summary').replace(/\n/g, ' '));
     const link = getTag('id');
     const published = getTag('published');
     const authors = [...entry.matchAll(/<author><name>([^<]+)<\/name><\/author>/g)].map(m => m[1]);
@@ -176,7 +224,7 @@ function transformHackerNews(stories) {
     id: `hn-${story.id}`,
     title: story.title || 'Untitled',
     category: 'Tech News',
-    summary: story.text ? story.text.slice(0, 300) : (story.title || 'No summary available'),
+    summary: story.text ? stripHtml(story.text).slice(0, 300) : (story.title || 'No summary available'),
     tags: ['hackernews', 'tech', ...(story.url ? ['link'] : ['discussion'])],
     sourceUrl: story.url || `https://news.ycombinator.com/item?id=${story.id}`,
     publishedAt: new Date(story.time * 1000).toISOString(),
@@ -192,7 +240,7 @@ function transformDevTo(articles) {
     id: `devto-${article.id}`,
     title: article.title,
     category: 'Developer Articles',
-    summary: article.description || article.body_markdown?.slice(0, 300) || 'No summary available',
+    summary: stripHtml(article.description || article.body_markdown?.slice(0, 300) || 'No summary available'),
     tags: ['devto', ...article.tag_list, article.tag_list[0] || 'programming'].filter(Boolean),
     sourceUrl: article.url,
     publishedAt: article.published_at,
@@ -225,19 +273,6 @@ function transformArxiv(papers) {
   })).filter(p => p.title && p.sourceUrl);
 }
 
-// Transform Dev.to articles
-function transformDevTo(articles) {
-  return articles.map(article => ({
-    id: `devto-${article.id}`,
-    title: article.title,
-    category: 'Developer Articles',
-    summary: article.description || article.body_markdown?.slice(0, 300) || 'No summary available',
-    tags: ['devto', ...article.tag_list, article.tag_list[0] || 'programming'].filter(Boolean),
-    sourceUrl: article.url,
-    publishedAt: article.published_at,
-  })).filter(a => a.title && a.sourceUrl);
-}
-
 async function fetchAllSources() {
   console.log('📡 Fetching from all sources...');
   
@@ -265,6 +300,40 @@ async function fetchAllSources() {
     allBriefs.push(...devtoBriefs);
     console.log(`    ✓ ${devtoBriefs.length} articles`);
   }
+
+  // 2b. Dev.to - top AI articles of the week (pool for the AI-in-fields section)
+  console.log('  → Dev.to AI field stories...');
+  const devtoAi = await fetchWithRetry('devto', SOURCES.devtoFieldSearch);
+  if (devtoAi && devtoAi.length > 0) {
+    const fieldBriefs = transformDevTo(devtoAi.slice(0, 30));
+    // Dedupe against briefs already collected (same article id)
+    const seenIds = new Set(allBriefs.map(b => b.id));
+    const fresh = fieldBriefs.filter(b => !seenIds.has(b.id));
+    allBriefs.push(...fresh);
+    console.log(`    ✓ ${fresh.length} AI field stories`);
+  }
+
+  // 2c. Dev.to - per-field tags so every field reliably finds an applied-AI story
+  console.log('  → Dev.to per-field stories...');
+  {
+    const seenIds = new Set(allBriefs.map(b => b.id));
+    let added = 0;
+    for (const [fieldId, url] of Object.entries(SOURCES.devtoFieldTags)) {
+      const articles = await fetchWithRetry('devto', url);
+      if (!Array.isArray(articles) || articles.length === 0) continue;
+      const briefs = transformDevTo(articles.slice(0, 5));
+      for (const brief of briefs) {
+        if (seenIds.has(brief.id)) continue;
+        seenIds.add(brief.id);
+        // Tag the brief with its field so the matcher can find it even if
+        // the title/summary wording is generic
+        brief.tags.push(`field-${fieldId}`);
+        allBriefs.push(brief);
+        added++;
+      }
+    }
+    console.log(`    ✓ ${added} per-field stories`);
+  }
   
   // 3. GitHub Search - Popular repos (replaces broken ghapi)
   console.log('  → GitHub Search...');
@@ -286,6 +355,364 @@ async function fetchAllSources() {
   }
   
   return allBriefs;
+}
+
+// ── Top Tools: most-starred MCP servers, skills, and agent tooling ──────────
+
+/** Categorize a repo by its kind: MCP Server, Agent Skill, or Agent Tooling.
+ *  This is the category shown in the UI (kind filter pills). */
+function categorizeTool(repo) {
+  const name = (repo.name || '').toLowerCase();
+  const desc = (repo.description || '').toLowerCase();
+  const topics = (repo.topics || []).map(t => t.toLowerCase());
+
+  if (
+    topics.includes('mcp-server') ||
+    topics.includes('model-context-protocol') ||
+    name.includes('mcp') ||
+    desc.includes('mcp') ||
+    desc.includes('model context protocol')
+  ) return 'MCP Server';
+
+  if (
+    topics.includes('agent-skills') ||
+    topics.includes('copilot-skills') ||
+    name.includes('skill') ||
+    desc.includes('agent skill') ||
+    desc.includes('copilot skill')
+  ) return 'Agent Skill';
+
+  return 'Agent Tooling';
+}
+
+/** True if the repo is genuinely agent-tooling related (guards against
+ *  repos that merely add trendy topics like mcp-server for visibility). */
+function isAgentTooling(repo) {
+  const name = (repo.name || '').toLowerCase();
+  const desc = (repo.description || '').toLowerCase();
+  const topics = (repo.topics || []).map(t => t.toLowerCase());
+  const haystack = `${name} ${desc}`;
+
+  const mcpSignal =
+    topics.includes('mcp-server') || topics.includes('model-context-protocol') ||
+    name.includes('mcp') || desc.includes('mcp') || desc.includes('model context protocol');
+  const skillSignal =
+    topics.includes('agent-skills') || topics.includes('copilot-skills') ||
+    name.includes('skill') || desc.includes('agent skill') || desc.includes('copilot skill');
+  const agentSignal =
+    topics.includes('ai-agents') || topics.includes('agent-framework') ||
+    desc.includes('ai agent') || desc.includes('agent framework') ||
+    desc.includes('llm agent') || desc.includes('agent tool');
+
+  return mcpSignal || skillSignal || agentSignal;
+}
+
+async function fetchTopTools() {
+  console.log('🛠️  Fetching top agent tooling repos (MCP / skills / frameworks)...');
+  // Use GITHUB_TOKEN when available (GitHub Actions) for 30 req/min
+  // instead of the 10 req/min unauthenticated search limit
+  const githubHeaders = process.env.GITHUB_TOKEN
+    ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
+    : {};
+
+  const searches = [
+    fetchWithRetry('github-mcp', SOURCES.githubMcpSearch, { headers: githubHeaders }),
+    fetchWithRetry('github-skills', SOURCES.githubSkillsSearch, { headers: githubHeaders }),
+    fetchWithRetry('github-agent', SOURCES.githubAgentSearch, { headers: githubHeaders }),
+  ];
+  const results = await Promise.allSettled(searches);
+
+  const byId = new Map();
+  const now = Date.now();
+  for (const result of results) {
+    if (result.status !== 'fulfilled' || !result.value || !result.value.items) continue;
+    for (const repo of result.value.items) {
+      if (!repo || repo.fork || repo.archived) continue;
+
+      // Quality filters against fake-star / abandoned repos:
+      // - pushed within the last 6 months
+      // - stars-to-forks ratio sane (real projects have engaged users;
+      //   star farms typically show forks << stars)
+      const pushed = new Date(repo.pushed_at).getTime();
+      if (now - pushed > 183 * 24 * 3600 * 1000) continue;
+      if (repo.stargazers_count > 1000 && repo.forks_count < repo.stargazers_count * 0.005) continue;
+      if (!isAgentTooling(repo)) continue;
+
+      byId.set(repo.id, repo);
+    }
+  }
+
+  const tools = [...byId.values()]
+    .sort((a, b) => b.stargazers_count - a.stargazers_count)
+    .slice(0, 20)
+    .map(repo => ({
+      id: `repo-${repo.id}`,
+      name: repo.full_name,
+      description: repo.description || 'No description available',
+      url: repo.html_url,
+      stars: repo.stargazers_count,
+      forks: repo.forks_count,
+      language: repo.language || 'Unknown',
+      topics: (repo.topics || []).slice(0, 6),
+      category: categorizeTool(repo),
+      pushedAt: repo.pushed_at,
+      owner: {
+        name: repo.owner?.login || 'unknown',
+        avatarUrl: repo.owner?.avatar_url || '',
+      },
+    }));
+
+  console.log(`    ✓ ${tools.length} top tools (${[...new Set(tools.map(t => t.category))].length} categories)`);
+  return tools;
+}
+
+// ── Daily AI trending news summary ─────────────────────────────────────────
+
+/** True if the brief is AI-related (used to pick items for the daily summary). */
+function isAiRelated(brief) {
+  const text = `${brief.title} ${brief.summary} ${brief.tags.join(' ')}`.toLowerCase();
+  return /\bai\b|\bml\b|\bllm\b|\bgpt\b|machine learning|neural|transformer|diffusion|openai|anthropic|claude|gemini|copilot|agent|mcp|model context protocol/.test(text);
+}
+
+/** Build a one-per-day AI trending news summary from the fetched briefs.
+ *  Each item keeps its source link so the digest can show it under the summary. */
+function buildDailySummary(briefs) {
+  const now = new Date();
+  const dateKey = now.toISOString().slice(0, 10); // YYYY-MM-DD
+  const title = `AI Trending News — ${now.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}`;
+
+  // AI-related briefs published within the last 24h, ranked by trending score
+  const dayAgo = now.getTime() - 24 * 3600 * 1000;
+  const candidates = briefs
+    .filter(b => isAiRelated(b) && new Date(b.publishedAt).getTime() >= dayAgo)
+    .sort((a, b) => (b.trendingScore || 0) - (a.trendingScore || 0));
+
+  const items = candidates.slice(0, 5).map(b => ({
+    headline: b.title,
+    summary: b.summary.slice(0, 280),
+    url: b.sourceUrl,
+    source: b.tags[0] === 'hackernews' ? 'Hacker News'
+      : b.tags[0] === 'devto' ? 'Dev.to'
+      : b.tags[0] === 'github' ? 'GitHub'
+      : b.tags[0] === 'arxiv' ? 'arXiv'
+      : 'Web',
+  }));
+
+  return { date: dateKey, title, items };
+}
+
+/** Fetch an article page and extract its meta description (or first substantial
+ *  paragraph) so the daily summary explains the story without a click-through.
+ *  Hacker News discussion links are resolved to the linked article first. */
+async function fetchArticleSummary(url) {
+  if (!url || !/^https?:\/\//.test(url)) return null;
+
+  let target = url;
+  // news.ycombinator.com/item?id=X → resolve to the linked article
+  const hnMatch = url.match(/^https?:\/\/news\.ycombinator\.com\/item\?id=(\d+)$/);
+  if (hnMatch) {
+    try {
+      const res = await fetch(`${SOURCES.hackernewsItem}${hnMatch[1]}.json`, {
+        headers: { 'User-Agent': 'Live-Dashboard-Bot/1.0' },
+      });
+      if (res.ok) {
+        const story = await res.json();
+        if (story?.url) target = story.url;
+      }
+    } catch {
+      // Fall back to the discussion page itself
+    }
+  }
+
+  try {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 10000);
+    const res = await fetch(target, {
+      headers: {
+        'User-Agent': 'Live-Dashboard-Bot/1.0',
+        Accept: 'text/html,application/xhtml+xml',
+      },
+      signal: controller.signal,
+      redirect: 'follow',
+    });
+    clearTimeout(timeout);
+    if (!res.ok) return null;
+    const contentType = res.headers.get('content-type') || '';
+    if (!contentType.includes('html')) return null;
+    const html = (await res.text()).slice(0, 500000); // cap at 500KB
+
+    // <meta name="description"> / og:description — attribute order agnostic
+    const m =
+      html.match(/<meta[^>]+name=["']description["'][^>]*content=["']([^"']*)["']/i) ||
+      html.match(/<meta[^>]+content=["']([^"']*)["'][^>]*name=["']description["']/i) ||
+      html.match(/<meta[^>]+property=["']og:description["'][^>]*content=["']([^"']*)["']/i) ||
+      html.match(/<meta[^>]+content=["']([^"']*)["'][^>]*property=["']og:description["']/i);
+    if (m) {
+      const text = stripHtml(m[1]).slice(0, 500);
+      if (text.length > 40) return text;
+    }
+
+    // Fallback: first substantial paragraph on the page
+    const para = html.match(/<p[^>]*>([\s\S]{100,800}?)<\/p>/i);
+    if (para) {
+      const text = stripHtml(para[1]).slice(0, 500);
+      if (text.length > 40) return text;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+/** Replace thin (title-only) daily summary items with real article summaries
+ *  fetched from the source page. Items that already carry a source summary
+ *  (arXiv abstracts, repo descriptions) are left untouched. */
+async function enrichDailySummary(dailySummary) {
+  if (!dailySummary || !dailySummary.items?.length) return dailySummary;
+
+  const enriched = await Promise.all(dailySummary.items.map(async item => {
+    const isThin = !item.summary || item.summary.trim() === item.headline.trim();
+    if (!isThin) return item;
+    const article = await fetchArticleSummary(item.url);
+    if (article) {
+      console.log(`    📄 Enriched: ${item.headline.slice(0, 60)}`);
+      return { ...item, summary: article };
+    }
+    return item;
+  }));
+
+  const count = enriched.filter(i => dailySummary.items.find(orig => orig.url === i.url && orig.summary !== i.summary)).length;
+  console.log(`    ✓ ${count}/${dailySummary.items.length} summaries enriched from source articles`);
+  return { ...dailySummary, items: enriched };
+}
+
+// ── AI usage news per field ─────────────────────────────────────────────────
+
+/** Industry fields tracked on the digest, with keywords used to match briefs. */
+const FIELDS = [
+  { id: 'healthcare', label: 'Healthcare & Medicine', keywords: ['healthcare', 'medical', 'medicine', 'diagnosis', 'clinical', 'hospital', 'patient', 'drug discovery', 'radiology', 'biotech', 'genomic', 'health', 'therapy', 'vaccine', 'epidemiology', 'nursing', 'dental', 'mental health'] },
+  { id: 'finance', label: 'Finance & Business', keywords: ['finance', 'financial', 'trading', 'banking', 'fintech', 'investment', 'stock market', 'fraud', 'insurance', 'accounting', 'loan', 'credit', 'payments', 'economics', 'market forecast', 'business intelligence', 'crm', 'sales', 'marketing', 'customer service', 'hr', 'hiring', 'recruitment'] },
+  { id: 'education', label: 'Education', keywords: ['education', 'student', 'teaching', 'tutor', 'school', 'university', 'course', 'curriculum', 'homework', 'exam', 'learning platform', 'e-learning', 'classroom', 'academic', 'literacy', 'coding bootcamp', 'study'] },
+  { id: 'gaming', label: 'Gaming & Entertainment', keywords: ['gaming', 'game', 'player', 'npc', 'entertainment', 'film', 'animation', 'streaming', 'esports', 'storytelling', 'gameplay', 'level design', 'character', 'music', 'art generation', 'video production', 'movie', 'creative writing'] },
+  { id: 'science', label: 'Science & Research', keywords: ['science', 'research', 'physics', 'biology', 'chemistry', 'astronomy', 'climate', 'protein', 'genetics', 'simulation', 'discovery', 'materials', 'energy', 'environment', 'weather', 'space', 'particle', 'lab', 'scientific'] },
+  { id: 'legal', label: 'Legal & Compliance', keywords: ['legal', 'law', 'lawyer', 'compliance', 'regulation', 'court', 'contract', 'litigation', 'policy', 'copyright', 'legislation', 'gdpr', 'privacy law', 'patent', 'trademark', 'governance', 'audit'] },
+  { id: 'robotics', label: 'Robotics & Manufacturing', keywords: ['robot', 'robotics', 'manufacturing', 'factory', 'drone', 'industrial', 'autonomous vehicle', 'self-driving', 'hardware control', 'automation', 'iot', 'sensor', 'embedded', 'logistics', 'supply chain', 'agriculture', 'construction'] },
+];
+
+/** Pick the best-matching brief for each field: keyword hits dominate,
+ *  AI-relatedness and trending score break ties. Briefs already used by the
+ *  daily summary or by an earlier field are skipped so sections never repeat
+ *  stories. Keywords match on word boundaries — substring matches like
+ *  "law" inside "claw" are false positives. */
+function buildFieldNews(briefs, dailySummary) {
+  const usedUrls = new Set((dailySummary?.items || []).map(i => i.url));
+  const items = [];
+
+  for (const field of FIELDS) {
+    // Word-boundary matchers, precompiled once per field
+    const matchers = field.keywords.map(kw => ({
+      kw,
+      re: new RegExp(`\\b${kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i'),
+    }));
+
+    let best = null;
+    let bestScore = -1;
+
+    for (const brief of briefs) {
+      if (usedUrls.has(brief.sourceUrl)) continue;
+      // The story must actually be about AI being used in the field
+      if (!isAiRelated(brief)) continue;
+      const text = `${brief.title} ${brief.summary} ${brief.tags.join(' ')}`;
+      // Per-field source tags (field-<id>) are an automatic match
+      if (brief.tags.includes(`field-${field.id}`)) {
+        const hits = 100;
+        const score = hits + Math.min((brief.trendingScore || 0) / 10, 30);
+        if (score > bestScore) {
+          bestScore = score;
+          best = brief;
+        }
+        continue;
+      }
+      const hits = matchers.filter(m => m.re.test(text)).length;
+      if (hits === 0) continue;
+
+      const score = hits * 100 + Math.min((brief.trendingScore || 0) / 10, 30);
+
+      if (score > bestScore) {
+        bestScore = score;
+        best = brief;
+      }
+    }
+
+    if (best) {
+      usedUrls.add(best.sourceUrl); // never reuse the same story across fields
+      items.push({
+        field: field.id,
+        label: field.label,
+        headline: best.title,
+        summary: best.summary.slice(0, 400),
+        url: best.sourceUrl,
+        source: best.tags[0] === 'hackernews' ? 'Hacker News'
+          : best.tags[0] === 'devto' ? 'Dev.to'
+          : best.tags[0] === 'github' ? 'GitHub'
+          : best.tags[0] === 'arxiv' ? 'arXiv'
+          : 'Web',
+        publishedAt: best.publishedAt,
+      });
+    }
+  }
+
+  console.log(`    ✓ ${items.length}/${FIELDS.length} fields matched`);
+  return items;
+}
+
+/** Fetch real article summaries for field items whose summary is thin. */
+async function enrichFieldNews(fieldNews) {
+  if (!fieldNews || !fieldNews.length) return fieldNews;
+
+  const enriched = await Promise.all(fieldNews.map(async item => {
+    const isThin = !item.summary || item.summary.trim() === item.headline.trim() || item.summary.trim().length < 60;
+    if (!isThin) return item;
+    const article = await fetchArticleSummary(item.url);
+    if (article) {
+      console.log(`    📄 Enriched [${item.field}]: ${item.headline.slice(0, 50)}`);
+      return { ...item, summary: article };
+    }
+    return item;
+  }));
+
+  return enriched;
+}
+
+// ── Latest prompt-skill resources for the vibe coding guide ────────────────
+
+async function fetchPromptResources() {
+  console.log('📝 Fetching latest prompt-skill resources...');
+  const githubHeaders = process.env.GITHUB_TOKEN
+    ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
+    : {};
+
+  const result = await fetchWithRetry('github-prompt', SOURCES.githubPromptSearch, { headers: githubHeaders });
+  if (!result || !result.items) {
+    console.log('    ⚠️ No prompt resources fetched');
+    return [];
+  }
+
+  const resources = result.items
+    .filter(repo => !repo.fork && !repo.archived)
+    .sort((a, b) => b.stargazers_count - a.stargazers_count)
+    .slice(0, 6)
+    .map(repo => ({
+      id: `prompt-${repo.id}`,
+      name: repo.full_name,
+      description: repo.description || 'No description available',
+      url: repo.html_url,
+      stars: repo.stargazers_count,
+      pushedAt: repo.pushed_at,
+    }));
+
+  console.log(`    ✓ ${resources.length} prompt resources`);
+  return resources;
 }
 
 // Deduplication: remove similar articles by URL and title similarity
@@ -362,28 +789,27 @@ function categorizeBrief(brief) {
   const source = tags[0] || ''; // First tag is usually source
   const allText = `${title} ${tags.join(' ')}`;
   
-  // Source-based categorization (most reliable)
+  // Source-based categorization for homogeneous feeds
   if (source === 'arxiv') return 'Research Papers';
   if (source === 'github') return 'Open-Source & Dev';
-  if (source === 'hackernews') return 'Tech News';
   if (source === 'devto') return 'Developer Articles';
+  // Hacker News items are heterogeneous — classify by content below,
+  // falling back to Tech News at the end.
   
-  // Content-based categorization
   if (tags.includes('paper') || tags.includes('research') || allText.includes('arxiv')) {
     return 'Research Papers';
-  }
-  if (tags.includes('github') || tags.includes('trending') || tags.includes('open-source') || 
-      allText.includes('repository') || allText.includes('open source')) {
-    return 'Open-Source & Dev';
   }
   if (allText.includes('security') || allText.includes('vulnerability') || allText.includes('exploit') ||
       allText.includes('breach') || allText.includes('cve') || allText.includes('rce')) {
     return 'Security';
   }
-  if (allText.includes('ai') || allText.includes('ml') || allText.includes('machine learning') || 
-      allText.includes('llm') || allText.includes('gpt') || allText.includes('neural') ||
-      allText.includes('transformer') || allText.includes('diffusion')) {
+  // Word-boundary match: bare 'ai'/'ml' substrings appear in gmail/html/trail
+  if (/\bai\b|\bml\b|\bllm\b|\bgpt\b|machine learning|neural|transformer|diffusion|openai|anthropic/.test(allText)) {
     return 'AI & Models';
+  }
+  if (tags.includes('github') || tags.includes('trending') || tags.includes('open-source') || 
+      allText.includes('repository') || allText.includes('open source')) {
+    return 'Open-Source & Dev';
   }
   if (allText.includes('benchmark') || allText.includes('performance') || allText.includes('infrastructure') ||
       allText.includes('kubernetes') || allText.includes('docker') || allText.includes('cloud')) {
@@ -399,7 +825,7 @@ function categorizeBrief(brief) {
   return 'Tech News';
 }
 
-function buildDashboardData(briefs) {
+function buildDashboardData(briefs, topTools = [], promptResources = []) {
   const now = new Date();
   
   // Deduplicate first
@@ -453,7 +879,7 @@ function buildDashboardData(briefs) {
   
     // Mark trending articles (top 20% by trending score)
     const trendingThreshold = topBriefs.length > 0 
-      ? topBriefs.sort((a, b) => b.trendingScore - a.trendingScore)[Math.floor(topBriefs.length * 0.2)].trendingScore
+      ? [...topBriefs].sort((a, b) => b.trendingScore - a.trendingScore)[Math.floor(topBriefs.length * 0.2)].trendingScore
       : 0;
   
     const briefsWithTrending = topBriefs.map(b => ({
@@ -471,7 +897,7 @@ function buildDashboardData(briefs) {
     totalBriefs: topBriefs.length,
     researchPapers: topBriefs.filter(b => b.category === 'Research Papers').length,
     openSourceReleases: topBriefs.filter(b => b.category === 'Open-Source & Dev').length,
-    actionableTools: topBriefs.filter(b => b.category === 'Actionable Tools').length,
+    actionableTools: topBriefs.filter(b => b.category === 'Actionable Tools' || b.category === 'Developer Articles').length,
   };
   
   // Category counts
@@ -512,6 +938,17 @@ function buildDashboardData(briefs) {
     } : null,
     briefs: remainingBriefs,
     categories: categoryList,
+    topTools,
+    ...(() => {
+      const dailySummary = buildDailySummary(briefsWithTrending);
+      return {
+        dailySummary,
+        // Match against the FULL categorized pool, not just the top-20 digest
+        // selection — field stories often live outside the top picks
+        fieldNews: buildFieldNews(categorized, dailySummary),
+      };
+    })(),
+    promptResources,
   };
 }
 
@@ -534,6 +971,7 @@ function generateFallbackData() {
       { id: 'open-source', label: 'Open-Source & Dev', count: 0 },
       { id: 'benchmarks', label: 'Benchmarks & Infra', count: 0 },
     ],
+    topTools: [],
   };
 }
 
@@ -666,29 +1104,57 @@ async function main() {
   console.log('🤖 Live Dashboard Bot - Starting data update...');
   
   let newData;
-  
-  try {
-    const allBriefs = await fetchAllSources();
-    
-    if (allBriefs.length > 0) {
-      console.log(`📊 Total fetched: ${allBriefs.length} briefs`);
-      newData = buildDashboardData(allBriefs);
-    } else {
-      console.log('⚠️ No data fetched, using fallback');
-      newData = generateFallbackData();
-    }
-  } catch (error) {
-    console.error('❌ Fetch failed:', error.message);
-    newData = generateFallbackData();
-  }
-  
-  // Read existing data to compare
+  let topTools = [];
+  let promptResources = [];
+
+  // Read existing data first so a failed fetch can preserve prior values
   let existingData = null;
   try {
     const existingContent = fs.readFileSync(DATA_FILE, 'utf-8');
     existingData = JSON.parse(existingContent);
   } catch (error) {
     console.log('📄 No existing data.json found, creating new one');
+  }
+
+  try {
+    // Fetch top tools independently — a failure here shouldn't kill the digest
+    topTools = await fetchTopTools();
+  } catch (error) {
+    console.error('⚠️ Top tools fetch failed:', error.message);
+  }
+  // Rate-limited or failed fetch must not wipe previously good data
+  if ((!topTools || topTools.length === 0) && existingData?.topTools?.length) {
+    console.log(`♻️  Keeping ${existingData.topTools.length} existing top tools (fetch returned none)`);
+    topTools = existingData.topTools;
+  }
+
+  try {
+    promptResources = await fetchPromptResources();
+  } catch (error) {
+    console.error('⚠️ Prompt resources fetch failed:', error.message);
+  }
+  if ((!promptResources || promptResources.length === 0) && existingData?.promptResources?.length) {
+    console.log(`♻️  Keeping ${existingData.promptResources.length} existing prompt resources (fetch returned none)`);
+    promptResources = existingData.promptResources;
+  }
+
+  try {
+    const allBriefs = await fetchAllSources();
+
+    if (allBriefs.length > 0) {
+      console.log(`📊 Total fetched: ${allBriefs.length} briefs`);
+      newData = buildDashboardData(allBriefs, topTools, promptResources);
+      // Fetch real article summaries for the daily digest card and the
+      // AI-in-fields section so readers get the story without leaving the page
+      newData.dailySummary = await enrichDailySummary(newData.dailySummary);
+      newData.fieldNews = await enrichFieldNews(newData.fieldNews);
+    } else {
+      console.log('⚠️ No data fetched, using fallback');
+      newData = { ...generateFallbackData(), topTools, promptResources };
+    }
+  } catch (error) {
+    console.error('❌ Fetch failed:', error.message);
+    newData = { ...generateFallbackData(), topTools, promptResources };
   }
   
   // Check if data actually changed
@@ -704,6 +1170,10 @@ async function main() {
   fs.writeFileSync(DATA_FILE, newDataStr);
   console.log('✅ data.json updated successfully');
   console.log(`📊 Stats: ${newData.stats.totalBriefs} briefs, ${newData.stats.researchPapers} papers, ${newData.stats.openSourceReleases} OSS, ${newData.stats.actionableTools} tools`);
+  console.log(`🛠️  Top tools: ${newData.topTools?.length || 0} repos`);
+  console.log(`📰 Daily summary: ${newData.dailySummary?.items?.length || 0} items (${newData.dailySummary?.date || 'none'})`);
+  console.log(`🏭 Field news: ${newData.fieldNews?.length || 0} fields`);
+  console.log(`📝 Prompt resources: ${newData.promptResources?.length || 0} repos`);
   console.log(`📂 Categories: ${newData.categories.map(c => `${c.label}:${c.count}`).join(', ')}`);
   
   // Generate RSS feed

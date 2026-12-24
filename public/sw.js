@@ -3,7 +3,8 @@
  * Provides offline support and caching strategies
  */
 
-const CACHE_NAME = 'live-dashboards-v1';
+// Bump this version on every release so old caches are purged on activate
+const CACHE_NAME = 'live-dashboards-v2';
 const STATIC_ASSETS = [
   '/bot-dashboards/',
   '/bot-dashboards/index.html',
@@ -57,18 +58,21 @@ self.addEventListener('fetch', (event) => {
   
   // Determine strategy based on path
   let strategy = 'network-first';
-  
-  if (url.pathname.endsWith('.js') || 
-      url.pathname.endsWith('.css') || 
+
+  if (url.pathname.endsWith('.js') ||
+      url.pathname.endsWith('.css') ||
       url.pathname.endsWith('.svg') ||
       url.pathname.endsWith('.ico') ||
       url.pathname === '/bot-dashboards/manifest.json') {
+    // Vite dev/prod assets are content-hashed — safe to cache first
     strategy = 'cache-first';
   } else if (url.pathname.includes('data.json')) {
     strategy = 'network-first';
   } else if (url.pathname.includes('feed.xml') || url.pathname.includes('feed.atom')) {
     strategy = 'stale-while-revalidate';
   }
+  // NOTE: the app HTML itself falls through to network-first so new
+  // versions appear on reload instead of serving a stale cached page.
   
   event.respondWith(handleRequest(event.request, strategy));
 });

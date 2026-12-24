@@ -39,7 +39,7 @@ export function FeaturedCard({ featured }: FeaturedCardProps) {
 
             {/* Summary */}
             {summary && (
-              <p className="mb-4 text-lg text-muted-foreground leading-relaxed">
+              <p className="mb-4 text-lg text-muted-foreground leading-relaxed break-words">
                 {summary}
               </p>
             )}

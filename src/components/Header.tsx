@@ -1,11 +1,26 @@
-import { useState } from 'react';
-import { Bot, RefreshCw, GitBranch, ExternalLink, Download, Sun, Moon, Bookmark, Command, BarChart3, History, Bell, BellRing } from 'lucide-react';
-import { useTheme } from '../hooks/useTheme';
+import { useState, useEffect } from 'react';
+import { Bot, RefreshCw, GitBranch, ExternalLink, Download, Menu, Bell, BellRing, Bookmark, Command } from 'lucide-react';
 import { cn } from '../lib/utils';
-import type { Meta } from '../types';
+
+/** Live HH:MM:SS digital readout in terminal font (dark mode gets neon glow). */
+function CyberClock() {
+  const [now, setNow] = useState(() => new Date());
+  useEffect(() => {
+    const id = setInterval(() => setNow(new Date()), 1000);
+    return () => clearInterval(id);
+  }, []);
+  return (
+    <time
+      className="font-terminal neon-glow text-sm tabular-nums text-primary"
+      dateTime={now.toISOString()}
+      aria-label="Current time"
+    >
+      {now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}
+    </time>
+  );
+}
 
 interface HeaderProps {
-  meta: Meta;
   onRefresh: () => void;
   onExportJson: () => void;
   onExportCsv: () => void;
@@ -14,49 +29,55 @@ interface HeaderProps {
   onToggleBookmarks: () => void;
   showBookmarks: boolean;
   onOpenPalette: () => void;
-  onOpenAnalytics: () => void;
-  onOpenArchive: () => void;
+  onOpenSidebar: () => void;
   notifPermission: NotificationPermission;
   notifCount: number;
   onRequestNotifications: () => void;
   onClearNotifications: () => void;
 }
 
-export function Header({ meta, onRefresh, onExportJson, onExportCsv, onSchemaView, onSyncJson, onToggleBookmarks, showBookmarks, onOpenPalette, onOpenAnalytics, onOpenArchive, notifPermission, notifCount, onRequestNotifications, onClearNotifications }: HeaderProps) {
-  const { theme, toggleTheme } = useTheme();
+export function Header({ onRefresh, onExportJson, onExportCsv, onSchemaView, onSyncJson, onToggleBookmarks, showBookmarks, onOpenPalette, onOpenSidebar, notifPermission, notifCount, onRequestNotifications, onClearNotifications }: HeaderProps) {
   const [showMenu, setShowMenu] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-border/50 glass-panel">
+    <header className="hud-frame sticky top-0 z-40 w-full border-b border-border/50 glass-panel">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-4">
           {/* Logo & Title */}
-          <div className="flex items-center gap-3">
-            <div className="gradient-ring flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary shadow-sm transition-transform hover:scale-105">
+          <div className="flex min-w-0 items-center gap-3">
+            <div className="neon-logo gradient-ring flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary shadow-sm transition-transform hover:scale-105">
               <Bot className="h-5 w-5" aria-hidden="true" />
             </div>
-            <div>
-              <h1 className="text-lg font-semibold text-gradient">Live Dashboards</h1>
-              <p className="text-xs text-muted-foreground">Curated Tech / Research Digest</p>
+            <div className="min-w-0">
+              <h1 className="font-cyber glitch truncate text-base font-bold text-gradient sm:text-lg" data-text="Live Dashboards">Live Dashboards</h1>
+              <p className="font-terminal truncate text-xs text-muted-foreground">Curated Tech / Research Digest</p>
             </div>
           </div>
 
-          {/* Status Badge & Last Updated */}
-          <div className="hidden md:flex items-center gap-4">
-            <div className="gradient-ring flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
+          {/* Status Badge & Cyber Clock — "Last updated" lives in the ticker
+              below so the row never gets crowded on any width */}
+          <div className="hidden items-center gap-4 md:flex">
+            <div className="radar-badge gradient-ring hidden items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary lg:flex">
               <span className="relative flex h-2 w-2">
                 <span className="animate-pulse absolute inset-0 h-full w-full rounded-full bg-primary opacity-75" />
                 <span className="relative h-full w-full rounded-full bg-primary" />
               </span>
               Auto-Updated by Bot
             </div>
-            <time className="text-sm text-muted-foreground" dateTime={meta.lastUpdated}>
-              Last updated: {new Date(meta.lastUpdated).toLocaleString()}
-            </time>
+            <CyberClock />
           </div>
 
           {/* Actions */}
-          <div className="flex items-center gap-1.5 sm:gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            {/* Mobile sidebar toggle */}
+            <button
+              onClick={onOpenSidebar}
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-border bg-background text-foreground transition-colors hover:bg-accent lg:hidden"
+              aria-label="Open navigation menu"
+              title="Navigation"
+            >
+              <Menu className="h-5 w-5" aria-hidden="true" />
+            </button>
             {/* Notifications */}
             {notifPermission === 'granted' ? (
               <button
@@ -91,35 +112,17 @@ export function Header({ meta, onRefresh, onExportJson, onExportCsv, onSchemaVie
             >
               <Command className="h-5 w-5" aria-hidden="true" />
             </button>
-            {/* Analytics */}
-            <button
-              onClick={onOpenAnalytics}
-              className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-border bg-background text-foreground transition-colors hover:bg-accent sm:flex"
-              aria-label="Open analytics"
-              title="Analytics"
-            >
-              <BarChart3 className="h-5 w-5" aria-hidden="true" />
-            </button>
-            {/* Archive */}
-            <button
-              onClick={onOpenArchive}
-              className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-border bg-background text-foreground transition-colors hover:bg-accent sm:flex"
-              aria-label="Open archive"
-              title="Archive"
-            >
-              <History className="h-5 w-5" aria-hidden="true" />
-            </button>
             <button
               onClick={onSyncJson}
-              className="hidden sm:flex items-center gap-2 rounded-lg border border-border bg-background px-3 py-1.5 text-sm font-medium text-foreground hover:bg-accent transition-colors"
-              title="Sync JSON (Ctrl+S)"
+              className="hidden items-center gap-2 rounded-lg border border-border bg-background px-3 py-1.5 text-sm font-medium text-foreground hover:bg-accent transition-colors xl:flex"
+              title="Re-fetch data.json now"
             >
               <GitBranch className="h-4 w-4" />
               Sync JSON
             </button>
             <button
               onClick={onSchemaView}
-              className="hidden sm:flex items-center gap-2 rounded-lg border border-border bg-background px-3 py-1.5 text-sm font-medium text-foreground hover:bg-accent transition-colors"
+              className="hidden items-center gap-2 rounded-lg border border-border bg-background px-3 py-1.5 text-sm font-medium text-foreground hover:bg-accent transition-colors xl:flex"
               title="View Bot Schema"
             >
               <ExternalLink className="h-4 w-4" />
@@ -128,7 +131,7 @@ export function Header({ meta, onRefresh, onExportJson, onExportCsv, onSchemaVie
             <div className="relative" role="menu">
               <button
                 onClick={() => setShowMenu(!showMenu)}
-                className="flex items-center gap-2 rounded-lg border border-border bg-background px-3 py-1.5 text-sm font-medium text-foreground hover:bg-accent transition-colors"
+                className="hidden items-center gap-2 rounded-lg border border-border bg-background px-3 py-1.5 text-sm font-medium text-foreground hover:bg-accent transition-colors xl:flex"
                 aria-expanded={showMenu}
                 aria-haspopup="menu"
               >
@@ -171,14 +174,6 @@ export function Header({ meta, onRefresh, onExportJson, onExportCsv, onSchemaVie
               title="Bookmarks (B)"
             >
               <Bookmark className={cn('h-5 w-5', showBookmarks && 'fill-current')} />
-            </button>
-            <button
-              onClick={toggleTheme}
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-border bg-background text-foreground hover:bg-accent transition-colors"
-              aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
-              title={`Toggle theme (Ctrl+T)`}
-            >
-              {theme === 'light' ? <Moon className="h-5 w-5" /> : <Sun className="h-5 w-5" />}
             </button>
             <button
               onClick={onRefresh}
