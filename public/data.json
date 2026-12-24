@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-23T22:39:28.526Z",
+    "lastUpdated": "2026-12-24T05:17:04.790Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -12,57 +12,91 @@
     "actionableTools": 0
   },
   "featured": {
-    "id": "hn-51027707",
-    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "id": "hn-51030873",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
     "category": "Tech News",
-    "summary": "Today I have been doing a fun, Christmas-themed mini CTF:  https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;<p>Separately, I have Daybreak Blue access, and thought I&#x27;d test to see if the Anthropic enshittification is contagious.  tl;dr it is.<p>Even with Daybreak enabled, 6.1-Sol refused to ",
+    "summary": "Opus 5.6 passes Opus 5.5 as most condescending model",
     "tags": [
       "hackernews",
       "tech",
-      "discussion",
+      "link",
       "featured"
     ],
-    "sourceUrl": "https://news.ycombinator.com/item?id=51027707",
-    "publishedAt": "2026-12-23T19:26:21.000Z",
-    "hnScore": 216,
-    "hnComments": 95,
-    "trendingScore": 555,
+    "sourceUrl": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "publishedAt": "2026-12-23T23:53:32.000Z",
+    "hnScore": 340,
+    "hnComments": 187,
+    "trendingScore": 907,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-51028704",
-      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "id": "hn-51032133",
+      "title": "A sonnet for another machine",
       "category": "Tech News",
-      "summary": "I&#x27;m looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can&#x27;t believe the author fit into it what took you years to figure out.<p>It doesn&#x27;t have to be about tech. I&#x27;d also like to kno",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=51028704",
-      "publishedAt": "2026-12-23T20:49:18.000Z",
-      "hnScore": 78,
-      "hnComments": 71,
-      "trendingScore": 257,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51028154",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "category": "Tech News",
-      "summary": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "summary": "A sonnet for another machine",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "publishedAt": "2026-12-23T20:02:11.000Z",
-      "hnScore": 96,
-      "hnComments": 20,
-      "trendingScore": 216,
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "publishedAt": "2026-12-24T02:13:48.000Z",
+      "hnScore": 240,
+      "hnComments": 224,
+      "trendingScore": 790,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51030446",
+      "title": "I Stand with ASML",
+      "category": "Tech News",
+      "summary": "I Stand with ASML",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://lithowar.com/stand-with-asml/",
+      "publishedAt": "2026-12-23T23:10:10.000Z",
+      "hnScore": 161,
+      "hnComments": 121,
+      "trendingScore": 471,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51030851",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "category": "Tech News",
+      "summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://devin.ai/blog/neon-vs-opus",
+      "publishedAt": "2026-12-23T23:51:07.000Z",
+      "hnScore": 197,
+      "hnComments": 62,
+      "trendingScore": 459,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51029028",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "category": "Tech News",
+      "summary": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "publishedAt": "2026-12-23T21:18:15.000Z",
+      "hnScore": 164,
+      "hnComments": 90,
+      "trendingScore": 425,
       "isTrending": true
     },
     {
@@ -77,10 +111,10 @@
       ],
       "sourceUrl": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "publishedAt": "2026-12-23T19:56:25.000Z",
-      "hnScore": 77,
-      "hnComments": 40,
-      "trendingScore": 208,
-      "isTrending": true
+      "hnScore": 140,
+      "hnComments": 74,
+      "trendingScore": 353,
+      "isTrending": false
     },
     {
       "id": "hn-51028780",
@@ -94,16 +128,33 @@
       ],
       "sourceUrl": "https://pagedout.institute/download/PagedOut_010.pdf",
       "publishedAt": "2026-12-23T20:57:30.000Z",
-      "hnScore": 69,
-      "hnComments": 5,
-      "trendingScore": 143,
-      "isTrending": true
+      "hnScore": 179,
+      "hnComments": 13,
+      "trendingScore": 345,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51028154",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "category": "Tech News",
+      "summary": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "publishedAt": "2026-12-23T20:02:11.000Z",
+      "hnScore": 156,
+      "hnComments": 39,
+      "trendingScore": 335,
+      "isTrending": false
     },
     {
       "id": "hn-51028871",
-      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
       "category": "Tech News",
-      "summary": "Exercise does not cause Atrial Fibrillation in men",
+      "summary": "Exercise does not cause atrial fibrillation in men, new research suggests",
       "tags": [
         "hackernews",
         "tech",
@@ -111,121 +162,70 @@
       ],
       "sourceUrl": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
       "publishedAt": "2026-12-23T21:04:41.000Z",
-      "hnScore": 28,
-      "hnComments": 15,
-      "trendingScore": 77,
+      "hnScore": 97,
+      "hnComments": 37,
+      "trendingScore": 228,
       "isTrending": false
     },
     {
-      "id": "hn-51028661",
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "id": "hn-51031812",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
       "category": "Tech News",
-      "summary": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.<p>We&#x27;ve opened numerous support tickets and received zero response or explanation. The instance is still being billed.<p>The error is entirely on the Vultr side, we haven&#x27;t ",
       "tags": [
         "hackernews",
         "tech",
-        "link"
+        "discussion"
       ],
-      "sourceUrl": "https://hexagonmath.org/2612.06298v1",
-      "publishedAt": "2026-12-23T20:45:35.000Z",
-      "hnScore": 30,
-      "hnComments": 5,
-      "trendingScore": 66,
+      "sourceUrl": "https://news.ycombinator.com/item?id=51031812",
+      "publishedAt": "2026-12-24T01:38:28.000Z",
+      "hnScore": 72,
+      "hnComments": 23,
+      "trendingScore": 172,
       "isTrending": false
     },
     {
-      "id": "hn-51028620",
-      "title": "Perplexity for Engineering",
-      "category": "Tech News",
-      "summary": "Perplexity for Engineering",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-      "publishedAt": "2026-12-23T20:41:53.000Z",
-      "hnScore": 23,
-      "hnComments": 9,
-      "trendingScore": 58,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51029028",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "category": "Tech News",
-      "summary": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "publishedAt": "2026-12-23T21:18:15.000Z",
-      "hnScore": 17,
-      "hnComments": 3,
-      "trendingScore": 38,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51029408",
-      "title": "Ironies of Automation [pdf]",
-      "category": "Tech News",
-      "summary": "Ironies of Automation [pdf]",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-      "publishedAt": "2026-12-23T21:53:41.000Z",
-      "hnScore": 13,
-      "hnComments": 1,
-      "trendingScore": 27,
-      "isTrending": false
-    },
-    {
-      "id": "arxiv-2612.37754v1",
-      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "id": "arxiv-2612.39455v1",
+      "title": "Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments",
       "category": "Research Papers",
-      "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned f",
+      "summary": "This report describes the third-place solution to the Solar Filament Segmentation Challenge 2026, an IEEE BigData Cup competition on automatic segmentation of solar filaments in GONG H-alpha observations. On the training labels, one annotator scored against another reaches a Panoptic Quality (PQ) of",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.37754v1",
-      "publishedAt": "2026-12-22T18:59:59Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.39455v1",
+      "publishedAt": "2026-12-23T16:25:38Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.37755v1",
-      "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
+      "id": "arxiv-2612.39450v1",
+      "title": "FPDou: Mastering DouDizhu with Fictitious Play",
       "category": "Research Papers",
-      "summary": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping ",
+      "summary": "DouDizhu is a challenging three-player imperfect-information game involving competition and cooperation. While existing reinforcement learning (RL) methods have achieved strong performance, they typically rely on heuristic designs that overlook the non-stationary nature of three-player simultaneous ",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.37755v1",
-      "publishedAt": "2026-12-22T18:59:59Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.39450v1",
+      "publishedAt": "2026-12-23T16:23:47Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.37753v1",
-      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "id": "arxiv-2612.39449v1",
+      "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
       "category": "Research Papers",
-      "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We pres",
+      "summary": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the grouped-query attention (GQA) head dimension: a static binary mask retains every visual position on selec",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.37753v1",
-      "publishedAt": "2026-12-22T18:59:58Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.39449v1",
+      "publishedAt": "2026-12-23T16:23:43Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -241,7 +241,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-23T22:39:23Z",
+      "publishedAt": "2026-12-24T05:16:58Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -257,7 +257,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-23T22:33:52Z",
+      "publishedAt": "2026-12-24T05:16:11Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -273,7 +273,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-23T22:08:17Z",
+      "publishedAt": "2026-12-24T02:44:59Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -328,18 +328,18 @@
       "isTrending": false
     },
     {
-      "id": "gh-21289110",
-      "title": "awesome-python",
+      "id": "gh-1073224795",
+      "title": "superpowers",
       "category": "Open-Source & Dev",
-      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "summary": "An agentic skills framework & software development methodology that works.",
       "tags": [
         "github",
         "popular",
-        "Python",
+        "Shell",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-23T18:00:14Z",
+      "sourceUrl": "https://github.com/obra/superpowers",
+      "publishedAt": "2026-12-24T02:10:43Z",
       "trendingScore": 0,
       "isTrending": false
     }
