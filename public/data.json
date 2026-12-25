@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-25T13:14:47.498Z",
+    "lastUpdated": "2026-12-25T22:34:30.546Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 4,
     "actionableTools": 3
   },
   "featured": {
@@ -71,7 +71,7 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-25T13:14:41Z",
+      "publishedAt": "2026-12-25T22:32:58Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -87,263 +87,266 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-25T13:13:02Z",
+      "publishedAt": "2026-12-25T22:32:38Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-36633370",
-      "title": "awesome-selfhosted",
+      "id": "gh-1073224795",
+      "title": "superpowers",
       "category": "Open-Source & Dev",
-      "summary": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "summary": "An agentic skills framework & software development methodology that works.",
       "tags": [
         "github",
         "popular",
+        "Shell",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-25T10:19:04Z",
+      "sourceUrl": "https://github.com/obra/superpowers",
+      "publishedAt": "2026-12-25T21:18:50Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "hn-51048456",
-      "title": "Show HN: Open-source Pixel Art games harness",
+      "id": "hn-51053961",
+      "title": "/visualize (open-source skill to visualize anything)",
       "category": "Security",
-      "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
+      "summary": "/visualize (open-source skill to visualize anything)",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://pixelart.studio/",
-      "publishedAt": "2026-12-25T11:34:31.000Z",
-      "hnScore": 25,
-      "hnComments": 13,
+      "sourceUrl": "https://aaryan1524.github.io/Visualize/",
+      "publishedAt": "2026-12-25T21:11:10.000Z",
+      "hnScore": 42,
+      "hnComments": 9,
+      "trendingScore": 96,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51053511",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "category": "Tech News",
+      "summary": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://github.com/daedlock/hyperbox",
+      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "hnScore": 52,
+      "hnComments": 10,
+      "trendingScore": 116,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51053272",
+      "title": "I Built a Ruby Compiler",
+      "category": "Tech News",
+      "summary": "I Built a Ruby Compiler",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "publishedAt": "2026-12-25T20:05:39.000Z",
+      "hnScore": 57,
+      "hnComments": 40,
+      "trendingScore": 170,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51053113",
+      "title": "Hy4.1 Flash",
+      "category": "Tech News",
+      "summary": "Hy4.1 Flash",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "publishedAt": "2026-12-25T19:50:33.000Z",
+      "hnScore": 77,
+      "hnComments": 8,
+      "trendingScore": 161,
+      "isTrending": true
+    },
+    {
+      "id": "devto-5368741",
+      "title": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
+      "category": "Developer Articles",
+      "summary": "In one tab, I'm pulling all-nighters tuning a 2.5D stop-motion forest animation frame by frame. In...",
+      "tags": [
+        "devto",
+        "programming",
+        "discuss",
+        "beginners",
+        "gamedev",
+        "programming",
+        "field-gaming"
+      ],
+      "sourceUrl": "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj",
+      "publishedAt": "2026-12-25T14:17:06Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5368516",
+      "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+      "category": "Developer Articles",
+      "summary": "A few days back, while learning networking, I had a very basic doubt. If DNS already gave me the IP...",
+      "tags": [
+        "devto",
+        "productivity",
+        "programming",
+        "discuss",
+        "ai",
+        "productivity"
+      ],
+      "sourceUrl": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+      "publishedAt": "2026-12-25T13:44:20Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5368031",
+      "title": "We record every lesson as an event stream: building a seekable whiteboard replay",
+      "category": "Developer Articles",
+      "summary": "We record every lesson as an event stream: building a seekable whiteboard replay When your...",
+      "tags": [
+        "devto",
+        "webdev",
+        "architecture",
+        "typescript",
+        "edtech",
+        "webdev",
+        "field-education"
+      ],
+      "sourceUrl": "https://dev.to/naizi_online/we-record-every-lesson-as-an-event-stream-building-a-seekable-whiteboard-replay-3ne",
+      "publishedAt": "2026-12-25T12:34:06Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-54346799",
+      "title": "public-apis",
+      "category": "Open-Source & Dev",
+      "summary": "A collective list of free APIs",
+      "tags": [
+        "github",
+        "popular",
+        "Python",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/public-apis/public-apis",
+      "publishedAt": "2026-12-25T20:22:14Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51052363",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "category": "Tech News",
+      "summary": "https://www.space.com/space-exploration/international-space-...",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "hnScore": 66,
+      "hnComments": 0,
+      "trendingScore": 126,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51052301",
+      "title": "Challenging projects every programmer should try (2019)",
+      "category": "Tech News",
+      "summary": "Challenging projects every programmer should try (2019)",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://austinhenley.com/blog/challengingprojects.html",
+      "publishedAt": "2026-12-25T18:26:27.000Z",
+      "hnScore": 95,
+      "hnComments": 38,
+      "trendingScore": 236,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51052051",
+      "title": "Freenet 1.0",
+      "category": "Tech News",
+      "summary": "Freenet 1.0",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://freenet.org/about/news/freenet-1-0/",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "hnScore": 485,
+      "hnComments": 163,
+      "trendingScore": 1157,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51051998",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "category": "Tech News",
+      "summary": "World's largest telescope dome perform its first half-turn",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "publishedAt": "2026-12-25T17:57:49.000Z",
+      "hnScore": 34,
+      "hnComments": 2,
       "trendingScore": 68,
       "isTrending": false
     },
     {
-      "id": "hn-51045551",
-      "title": "Zerotier Data Security Incident",
-      "category": "Security",
-      "summary": "Zerotier Data Security Incident",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "publishedAt": "2026-12-25T02:49:27.000Z",
-      "hnScore": 144,
-      "hnComments": 56,
-      "trendingScore": 332,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51027595",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "category": "Security",
-      "summary": "Open-source AI backers are organizing for a Washington fight",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "publishedAt": "2026-12-23T19:17:45.000Z",
-      "hnScore": 1701,
-      "hnComments": 610,
-      "trendingScore": 2431,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51048937",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "id": "hn-51051890",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
       "category": "Tech News",
-      "summary": "Opus disagreed with my decisions changed my project and lied about it",
+      "summary": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "publishedAt": "2026-12-25T12:45:18.000Z",
-      "hnScore": 30,
-      "hnComments": 3,
-      "trendingScore": 64,
+      "sourceUrl": "https://github.com/italianconcerto/roguelm",
+      "publishedAt": "2026-12-25T17:48:18.000Z",
+      "hnScore": 51,
+      "hnComments": 6,
+      "trendingScore": 105,
       "isTrending": false
     },
     {
-      "id": "hn-51048515",
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "id": "hn-51050669",
+      "title": "Inference Cooperative",
       "category": "Tech News",
-      "summary": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "summary": "Inference Cooperative",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://yle.fi/a/74-20264001",
-      "publishedAt": "2026-12-25T11:44:04.000Z",
-      "hnScore": 209,
-      "hnComments": 162,
-      "trendingScore": 651,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51046821",
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "category": "Tech News",
-      "summary": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://regolith-desktop.com/",
-      "publishedAt": "2026-12-25T06:44:12.000Z",
-      "hnScore": 56,
-      "hnComments": 34,
-      "trendingScore": 152,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5368030",
-      "title": "Our AI tutor grades its own homework: visual self-verification of a generated whiteboard",
-      "category": "Developer Articles",
-      "summary": "Here's a failure mode nobody warns you about when you let a language model drive a visual canvas: the...",
-      "tags": [
-        "devto",
-        "ai",
-        "llm",
-        "agents",
-        "edtech",
-        "ai",
-        "field-education"
-      ],
-      "sourceUrl": "https://dev.to/naizi_online/our-ai-tutor-grades-its-own-homework-visual-self-verification-of-a-generated-whiteboard-2i5d",
-      "publishedAt": "2026-12-25T12:33:50Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5357033",
-      "title": "Free Coffee for Anyone Who Doesn't Ask",
-      "category": "Developer Articles",
-      "summary": "At 9 PM on Christmas Eve, Dennis had a window seat, total confidence and no coffee. The confidence...",
-      "tags": [
-        "devto",
-        "discuss",
-        "watercooler",
-        "ai",
-        "discuss"
-      ],
-      "sourceUrl": "https://dev.to/shubhradev/free-coffee-for-anyone-who-doesnt-ask-2d1e",
-      "publishedAt": "2026-12-25T11:20:18Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5366296",
-      "title": "The Payment Webhook Arrived Twice. Did You Credit the User Twice?",
-      "category": "Developer Articles",
-      "summary": "A customer sends 125 USDC. The webhook handler commits a $125 credit and crashes before sending 200....",
-      "tags": [
-        "devto",
-        "webdev",
-        "fintech",
-        "sqlite",
-        "javascript",
-        "webdev",
-        "field-finance"
-      ],
-      "sourceUrl": "https://dev.to/azaleakuts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice-3p6f",
-      "publishedAt": "2026-12-25T08:46:45Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
-      "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-25T08:59:49Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-85077558",
-      "title": "developer-roadmap",
-      "category": "Open-Source & Dev",
-      "summary": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/nilbuild/developer-roadmap",
-      "publishedAt": "2026-12-25T08:49:56Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51046440",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "category": "Tech News",
-      "summary": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "publishedAt": "2026-12-25T05:34:38.000Z",
-      "hnScore": 915,
-      "hnComments": 301,
-      "trendingScore": 2099,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51045657",
-      "title": "Anacron was backdoored, what now",
-      "category": "Tech News",
-      "summary": "Anacron was backdoored, what now",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "publishedAt": "2026-12-25T03:05:17.000Z",
-      "hnScore": 124,
-      "hnComments": 85,
-      "trendingScore": 336,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51045612",
-      "title": "What's New in Ruby 4.1",
-      "category": "Tech News",
-      "summary": "What's New in Ruby 4.1",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://nithinbekal.com/posts/ruby-4-1/",
-      "publishedAt": "2026-12-25T02:58:54.000Z",
-      "hnScore": 207,
-      "hnComments": 77,
-      "trendingScore": 473,
+      "sourceUrl": "https://docs.inference.coop/",
+      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "hnScore": 238,
+      "hnComments": 92,
+      "trendingScore": 571,
       "isTrending": true
     }
   ],
@@ -361,17 +364,17 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 4
     },
     {
       "id": "security",
       "label": "Security",
-      "count": 3
+      "count": 1
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 6
+      "count": 9
     },
     {
       "id": "developer-articles",
@@ -381,456 +384,325 @@
   ],
   "topTools": [
     {
-      "id": "repo-1209966933",
-      "name": "morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "url": "https://github.com/morluto/rea",
-      "stars": 510415,
-      "forks": 121389,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "claude-code",
-        "cli",
-        "cpp"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-25T13:14:41Z",
-      "owner": {
-        "name": "morluto",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4"
-      }
-    },
-    {
-      "id": "repo-1266797999",
-      "name": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 219546,
-      "forks": 12999,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "cursor-rules"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-14T17:44:57Z",
-      "owner": {
-        "name": "DietrichGebert",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/137048761?v=4"
-      }
-    },
-    {
-      "id": "repo-193215554",
-      "name": "n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "url": "https://github.com/n8n-io/n8n",
-      "stars": 215499,
-      "forks": 61996,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "apis",
-        "automation",
-        "cli",
-        "data-flow",
-        "development"
-      ],
-      "category": "MCP Server",
-      "pushedAt": "2026-12-25T12:24:41Z",
-      "owner": {
-        "name": "n8n-io",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/45487711?v=4"
-      }
-    },
-    {
-      "id": "repo-1061953414",
-      "name": "anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "url": "https://github.com/anthropics/skills",
-      "stars": 212141,
-      "forks": 24731,
+      "id": "repo-1147094660",
+      "name": "HKUDS/nanobot",
+      "description": "Your lightweight open-source personal agent.",
+      "url": "https://github.com/HKUDS/nanobot",
+      "stars": 51000,
+      "forks": 8851,
       "language": "Python",
       "topics": [
-        "agent-skills"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-22T19:50:01Z",
-      "owner": {
-        "name": "anthropics",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4"
-      }
-    },
-    {
-      "id": "repo-1179264259",
-      "name": "garrytan/gstack",
-      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-      "url": "https://github.com/garrytan/gstack",
-      "stars": 145747,
-      "forks": 21522,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
+        "agent-framework",
+        "ai-agent",
         "ai-agents",
-        "claude-code",
-        "code-review",
-        "codex"
+        "chatbot",
+        "chatops",
+        "discord-bot"
       ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-25T12:16:29Z",
+      "category": "MCP Server",
+      "pushedAt": "2026-12-25T20:38:53Z",
       "owner": {
-        "name": "garrytan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/19957?v=4"
+        "name": "HKUDS",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4"
       }
     },
     {
-      "id": "repo-1162099055",
-      "name": "Leonxlnx/taste-skill",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "url": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 133445,
-      "forks": 9073,
-      "language": "JavaScript",
+      "id": "repo-221654678",
+      "name": "deepset-ai/haystack",
+      "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+      "url": "https://github.com/deepset-ai/haystack",
+      "stars": 27329,
+      "forks": 3662,
+      "language": "Python",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "anti-slop",
-        "claude-code",
-        "codex",
-        "cursor"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-25T07:06:10Z",
-      "owner": {
-        "name": "Leonxlnx",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/219127460?v=4"
-      }
-    },
-    {
-      "id": "repo-1097346685",
-      "name": "pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "url": "https://github.com/pbakaus/impeccable",
-      "stars": 130794,
-      "forks": 8002,
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "anti-slop",
-        "design",
-        "slop"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-25T01:55:28Z",
-      "owner": {
-        "name": "pbakaus",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4"
-      }
-    },
-    {
-      "id": "repo-1158722119",
-      "name": "addyosmani/agent-skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "stars": 126696,
-      "forks": 13177,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "skills"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-23T22:32:00Z",
-      "owner": {
-        "name": "addyosmani",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/110953?v=4"
-      }
-    },
-    {
-      "id": "repo-1170821064",
-      "name": "paperclipai/paperclip",
-      "description": "The open-source app everyone uses to manage agents at work",
-      "url": "https://github.com/paperclipai/paperclip",
-      "stars": 124293,
-      "forks": 20754,
-      "language": "TypeScript",
-      "topics": [
-        "acpx",
-        "agent-orchestration",
-        "agent-skills",
+        "agent-framework",
         "agentic-ai",
-        "ai-agents",
-        "ai-engineering"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-25T11:20:17Z",
-      "owner": {
-        "name": "paperclipai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4"
-      }
-    },
-    {
-      "id": "repo-1211139949",
-      "name": "tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "url": "https://github.com/tt-a1i/archify",
-      "stars": 114013,
-      "forks": 7829,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "architecture-diagram",
-        "claude-code",
-        "claude-skills",
-        "code-analysis"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-25T03:05:38Z",
-      "owner": {
-        "name": "tt-a1i",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4"
-      }
-    },
-    {
-      "id": "repo-1177402105",
-      "name": "heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 113650,
-      "forks": 10749,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
+        "agentic-rag",
+        "agents",
         "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation"
+        "ai-agents"
       ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-25T13:14:42Z",
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-25T14:23:01Z",
       "owner": {
-        "name": "heygen-com",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/65394575?v=4"
+        "name": "deepset-ai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/51827949?v=4"
       }
     },
     {
-      "id": "repo-1223170290",
-      "name": "nexu-io/open-design",
-      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "url": "https://github.com/nexu-io/open-design",
-      "stars": 113502,
-      "forks": 12689,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-design",
-        "byok",
-        "claude-code-for-design",
-        "claude-design",
-        "codex-design"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-25T12:51:32Z",
-      "owner": {
-        "name": "nexu-io",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4"
-      }
-    },
-    {
-      "id": "repo-872119017",
-      "name": "D4Vinci/Scrapling",
-      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-      "url": "https://github.com/D4Vinci/Scrapling",
-      "stars": 110530,
-      "forks": 11675,
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-scraping",
-        "automation",
-        "crawler",
-        "crawling",
-        "crawling-python"
-      ],
-      "category": "MCP Server",
-      "pushedAt": "2026-12-25T02:28:09Z",
-      "owner": {
-        "name": "D4Vinci",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/20604835?v=4"
-      }
-    },
-    {
-      "id": "repo-968197216",
-      "name": "google-gemini/gemini-cli",
-      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 110254,
-      "forks": 15210,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "cli",
-        "gemini",
-        "gemini-api",
-        "mcp-client"
-      ],
-      "category": "MCP Server",
-      "pushedAt": "2026-12-24T01:27:37Z",
-      "owner": {
-        "name": "google-gemini",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/161781182?v=4"
-      }
-    },
-    {
-      "id": "repo-1130564872",
-      "name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "url": "https://github.com/koala73/worldmonitor",
-      "stars": 96179,
-      "forks": 14736,
-      "language": "TypeScript",
+      "id": "repo-1003143578",
+      "name": "NirDiamant/agents-towards-production",
+      "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
+      "url": "https://github.com/NirDiamant/agents-towards-production",
+      "stars": 22181,
+      "forks": 2914,
+      "language": "Jupyter Notebook",
       "topics": [
         "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp"
+        "agent-framework",
+        "agentic-ai",
+        "agents",
+        "ai-agents",
+        "deployment"
       ],
-      "category": "MCP Server",
-      "pushedAt": "2026-12-25T10:14:32Z",
+      "category": "Agent Tooling",
+      "pushedAt": "2026-11-15T15:18:58Z",
       "owner": {
-        "name": "koala73",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/996596?v=4"
+        "name": "NirDiamant",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/28316913?v=4"
       }
     },
     {
-      "id": "repo-1201476594",
-      "name": "career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "stars": 90565,
-      "forks": 16364,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "ai-job-search",
-        "ats",
-        "career-ops",
-        "claude-code"
-      ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-24T19:29:32Z",
-      "owner": {
-        "name": "career-ops-hq",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/323287742?v=4"
-      }
-    },
-    {
-      "id": "repo-1140843380",
-      "name": "mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 87498,
-      "forks": 7782,
+      "id": "repo-1155576139",
+      "name": "rocketride-org/rocketride-server",
+      "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "stars": 19801,
+      "forks": 8506,
       "language": "Python",
       "topics": [
-        "agent-skills",
-        "ai-agent",
-        "artificial-intelligence",
-        "automation",
-        "claude-code-plugin",
-        "claude-code-skills"
-      ],
-      "category": "MCP Server",
-      "pushedAt": "2026-12-25T06:28:21Z",
-      "owner": {
-        "name": "mvanhorn",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/455140?v=4"
-      }
-    },
-    {
-      "id": "repo-995029641",
-      "name": "ruvnet/ruflo",
-      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "url": "https://github.com/ruvnet/ruflo",
-      "stars": 85190,
-      "forks": 10002,
-      "language": "TypeScript",
-      "topics": [
-        "agent-memory",
+        "agent-framework",
+        "agent-harness",
         "agent-orchestration",
         "agentic-ai",
-        "agentic-workflow",
         "ai-agents",
-        "autonomous-agents"
+        "ai-observability"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-25T11:20:59Z",
+      "pushedAt": "2026-12-25T09:29:23Z",
       "owner": {
-        "name": "ruvnet",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?v=4"
+        "name": "rocketride-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/258325502?v=4"
       }
     },
     {
-      "id": "repo-1136666433",
-      "name": "blader/humanizer",
-      "description": "Agent skill that removes signs of AI-generated writing from text",
-      "url": "https://github.com/blader/humanizer",
-      "stars": 84330,
-      "forks": 6716,
+      "id": "repo-1266212515",
+      "name": "omnigent-ai/omnigent",
+      "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "stars": 11940,
+      "forks": 2048,
       "language": "Python",
       "topics": [
-        "agent-skills",
-        "ai-humanizer",
-        "ai-writing",
-        "chatgpt",
-        "claude",
-        "claude-code"
+        "agent-framework",
+        "agent-governance",
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "ai-agent"
       ],
-      "category": "Agent Skill",
-      "pushedAt": "2026-12-24T07:18:52Z",
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-25T22:23:51Z",
       "owner": {
-        "name": "blader",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/1672?v=4"
+        "name": "omnigent-ai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/292215228?v=4"
       }
     },
     {
-      "id": "repo-1212769188",
-      "name": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 83996,
-      "forks": 5678,
-      "language": "HTML",
+      "id": "repo-983715534",
+      "name": "strands-agents/harness-sdk",
+      "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
+      "url": "https://github.com/strands-agents/harness-sdk",
+      "stars": 9565,
+      "forks": 1713,
+      "language": "TypeScript",
       "topics": [
+        "agent-framework",
+        "agentic",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents"
+      ],
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-25T08:00:33Z",
+      "owner": {
+        "name": "strands-agents",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/209155962?v=4"
+      }
+    },
+    {
+      "id": "repo-1179959183",
+      "name": "BuilderIO/agent-native",
+      "description": "Apps that adapt to every person",
+      "url": "https://github.com/BuilderIO/agent-native",
+      "stars": 7892,
+      "forks": 750,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "agent-native",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents"
+      ],
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-25T22:29:28Z",
+      "owner": {
+        "name": "BuilderIO",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/35700027?v=4"
+      }
+    },
+    {
+      "id": "repo-1197656406",
+      "name": "open-multi-agent/open-multi-agent",
+      "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
+      "url": "https://github.com/open-multi-agent/open-multi-agent",
+      "stars": 7199,
+      "forks": 2453,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "agent-orchestration",
+        "agentic-ai",
+        "ai-agents",
+        "ai-governance",
+        "anthropic"
+      ],
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-24T09:19:52Z",
+      "owner": {
+        "name": "open-multi-agent",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/279300633?v=4"
+      }
+    },
+    {
+      "id": "repo-1171111467",
+      "name": "microsoft/agent-governance-toolkit",
+      "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
+      "url": "https://github.com/microsoft/agent-governance-toolkit",
+      "stars": 6863,
+      "forks": 1106,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "ai-safety",
+        "compliance",
+        "governance",
+        "microsoft"
+      ],
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-25T15:28:04Z",
+      "owner": {
+        "name": "microsoft",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4"
+      }
+    },
+    {
+      "id": "repo-1490952445",
+      "name": "future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "url": "https://github.com/future-agi/omega",
+      "stars": 5774,
+      "forks": 131,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source"
+      ],
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-25T22:30:41Z",
+      "owner": {
+        "name": "future-agi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4"
+      }
+    },
+    {
+      "id": "repo-1204451436",
+      "name": "alchaincyf/hermes-agent-orange-book",
+      "description": "Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南",
+      "url": "https://github.com/alchaincyf/hermes-agent-orange-book",
+      "stars": 5126,
+      "forks": 502,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "ebook",
+        "guide",
+        "hermes-agent",
+        "llm"
+      ],
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-08T04:00:04Z",
+      "owner": {
+        "name": "alchaincyf",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/127714341?v=4"
+      }
+    },
+    {
+      "id": "repo-1329163060",
+      "name": "HarnessRouter/harnessrouter",
+      "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
+      "url": "https://github.com/HarnessRouter/harnessrouter",
+      "stars": 4823,
+      "forks": 545,
+      "language": "Python",
+      "topics": [
+        "agent-api",
+        "agent-framework",
+        "agent-harness",
+        "ai-agents",
+        "ai-infrastructure",
+        "coding-agent"
+      ],
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-25T22:11:05Z",
+      "owner": {
+        "name": "HarnessRouter",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/306618541?v=4"
+      }
+    },
+    {
+      "id": "repo-924568745",
+      "name": "crmne/ruby_llm",
+      "description": "The Ruby AI framework.",
+      "url": "https://github.com/crmne/ruby_llm",
+      "stars": 4551,
+      "forks": 563,
+      "language": "Ruby",
+      "topics": [
+        "agent-framework",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-framework"
+      ],
+      "category": "Agent Tooling",
+      "pushedAt": "2026-12-25T16:12:22Z",
+      "owner": {
+        "name": "crmne",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/106617?v=4"
+      }
+    },
+    {
+      "id": "repo-1164005541",
+      "name": "foryourhealth111-pixel/Vibe-Skills",
+      "description": "Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
+      "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
+      "stars": 3891,
+      "forks": 347,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
         "agent-skills",
-        "claude-code",
-        "codex",
-        "data-visualization",
-        "diagrams",
-        "drawio"
+        "agentic-coding",
+        "ai-agents",
+        "ai-scientist",
+        "ai-skills"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-22T19:59:33Z",
+      "pushedAt": "2026-12-22T01:08:20Z",
       "owner": {
-        "name": "cathrynlavery",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/50469282?v=4"
+        "name": "foryourhealth111-pixel",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/251585801?v=4"
       }
     }
   ],
@@ -839,33 +711,21 @@
     "title": "AI Trending News — December 25, 2026",
     "items": [
       {
-        "headline": "Show HN: Open-source Pixel Art games harness",
-        "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
-        "url": "https://pixelart.studio/",
-        "source": "Hacker News"
-      },
-      {
-        "headline": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-        "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal ",
-        "url": "http://arxiv.org/abs/2612.41457v1",
-        "source": "arXiv"
-      },
-      {
         "headline": "openclaw",
         "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
         "url": "https://github.com/openclaw/openclaw",
         "source": "GitHub"
       },
       {
-        "headline": "Our AI tutor grades its own homework: visual self-verification of a generated whiteboard",
-        "summary": "Here's a failure mode nobody warns you about when you let a language model drive a visual canvas: the...",
-        "url": "https://dev.to/naizi_online/our-ai-tutor-grades-its-own-homework-visual-self-verification-of-a-generated-whiteboard-2i5d",
-        "source": "Dev.to"
+        "headline": "superpowers",
+        "summary": "An agentic skills framework & software development methodology that works.",
+        "url": "https://github.com/obra/superpowers",
+        "source": "GitHub"
       },
       {
-        "headline": "Free Coffee for Anyone Who Doesn't Ask",
-        "summary": "At 9 PM on Christmas Eve, Dennis had a window seat, total confidence and no coffee. The confidence...",
-        "url": "https://dev.to/shubhradev/free-coffee-for-anyone-who-doesnt-ask-2d1e",
+        "headline": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+        "summary": "A few days back, while learning networking, I had a very basic doubt. If DNS already gave me the IP...",
+        "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
         "source": "Dev.to"
       }
     ]
@@ -892,29 +752,29 @@
     {
       "field": "education",
       "label": "Education",
-      "headline": "Letting an AI agent team write robot code without grading its own homework",
-      "summary": "What a spec-first, gate-checked agent workflow caught on its first robotics milestone",
-      "url": "https://dev.to/cjhuanglab/letting-an-ai-agent-team-write-robot-code-without-grading-its-own-homework-35gd",
+      "headline": "Our AI tutor grades its own homework: visual self-verification of a generated whiteboard",
+      "summary": "Here's a failure mode nobody warns you about when you let a language model drive a visual canvas: the...",
+      "url": "https://dev.to/naizi_online/our-ai-tutor-grades-its-own-homework-visual-self-verification-of-a-generated-whiteboard-2i5d",
       "source": "Dev.to",
-      "publishedAt": "2026-12-16T18:16:19Z"
+      "publishedAt": "2026-12-25T12:33:50Z"
     },
     {
       "field": "gaming",
       "label": "Gaming & Entertainment",
-      "headline": "How a browser god game simulates 45 eras of language and religion with no server and no LLM",
-      "summary": "I have been looking for a WorldBox-style civilization sim I could open in a tab: no installer, no...",
-      "url": "https://dev.to/mhomsi/how-a-browser-god-game-simulates-45-eras-of-language-and-religion-with-no-server-and-no-llm-41ah",
+      "headline": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "summary": "Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...",
+      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
       "source": "Dev.to",
-      "publishedAt": "2026-12-01T08:11:44Z"
+      "publishedAt": "2026-12-25T11:38:04Z"
     },
     {
       "field": "science",
       "label": "Science & Research",
-      "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l",
-      "url": "http://arxiv.org/abs/2612.41450v1",
+      "headline": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models ar",
+      "url": "http://arxiv.org/abs/2612.41457v1",
       "source": "arXiv",
-      "publishedAt": "2026-12-24T18:59:37Z"
+      "publishedAt": "2026-12-24T18:59:57Z"
     },
     {
       "field": "legal",
@@ -941,7 +801,7 @@
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 219546,
+      "stars": 219698,
       "pushedAt": "2026-12-14T17:44:57Z"
     },
     {
@@ -949,7 +809,7 @@
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 181468,
+      "stars": 181516,
       "pushedAt": "2026-12-24T07:09:33Z"
     },
     {
@@ -957,7 +817,7 @@
       "name": "JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "url": "https://github.com/JuliusBrussee/caveman",
-      "stars": 128691,
+      "stars": 128747,
       "pushedAt": "2026-12-23T03:28:39Z"
     },
     {
@@ -965,7 +825,7 @@
       "name": "microsoft/generative-ai-for-beginners",
       "description": "21 Lessons, Get Started Building with Generative AI ",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "stars": 125966,
+      "stars": 125987,
       "pushedAt": "2026-12-24T03:44:59Z"
     },
     {
@@ -973,7 +833,7 @@
       "name": "blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer",
-      "stars": 84330,
+      "stars": 84422,
       "pushedAt": "2026-12-24T07:18:52Z"
     },
     {
@@ -981,7 +841,7 @@
       "name": "headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "url": "https://github.com/headroomlabs-ai/headroom",
-      "stars": 82577,
+      "stars": 82594,
       "pushedAt": "2026-12-25T05:28:00Z"
     }
   ]
