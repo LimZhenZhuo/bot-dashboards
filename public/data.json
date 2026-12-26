@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-26T04:58:05.406Z",
+    "lastUpdated": "2026-12-26T12:37:15.547Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 5,
+    "openSourceReleases": 6,
     "actionableTools": 3
   },
   "featured": {
@@ -60,22 +60,6 @@
       "isTrending": false
     },
     {
-      "id": "gh-1103012935",
-      "title": "openclaw",
-      "category": "Open-Source & Dev",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-26T04:57:38Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
       "id": "gh-1209966933",
       "title": "rea",
       "category": "Open-Source & Dev",
@@ -87,75 +71,126 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-26T04:56:45Z",
+      "publishedAt": "2026-12-26T12:37:08Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-28457823",
-      "title": "freeCodeCamp",
+      "id": "gh-1103012935",
+      "title": "openclaw",
       "category": "Open-Source & Dev",
-      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "tags": [
         "github",
         "popular",
         "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "publishedAt": "2026-12-26T00:43:12Z",
+      "sourceUrl": "https://github.com/openclaw/openclaw",
+      "publishedAt": "2026-12-26T12:37:08Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "hn-51056536",
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "category": "Tech News",
-      "summary": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "id": "gh-21289110",
+      "title": "awesome-python",
+      "category": "Open-Source & Dev",
+      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "tags": [
+        "github",
+        "popular",
+        "Python",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/vinta/awesome-python",
+      "publishedAt": "2026-12-26T05:55:18Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51059804",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "category": "Security",
+      "summary": "London's facial recognition cameras blur the lines between security and privacy",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://mindstalk.net/vinge/vinge-sing.html",
-      "publishedAt": "2026-12-26T02:23:44.000Z",
-      "hnScore": 13,
+      "sourceUrl": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "publishedAt": "2026-12-26T11:10:31.000Z",
+      "hnScore": 41,
+      "hnComments": 14,
+      "trendingScore": 101,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51060154",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "category": "Tech News",
+      "summary": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://9mothers.com/careers",
+      "publishedAt": "2026-12-26T12:00:09.000Z",
+      "hnScore": 1,
       "hnComments": 0,
-      "trendingScore": 25,
+      "trendingScore": 2,
       "isTrending": false
     },
     {
-      "id": "hn-51056331",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "id": "hn-51059526",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
       "category": "Tech News",
-      "summary": "In-browser STM32 bare metal Arduino-like IDE",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "publishedAt": "2026-12-26T01:53:14.000Z",
-      "hnScore": 21,
-      "hnComments": 1,
-      "trendingScore": 42,
+      "sourceUrl": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "publishedAt": "2026-12-26T10:26:18.000Z",
+      "hnScore": 56,
+      "hnComments": 6,
+      "trendingScore": 118,
       "isTrending": false
     },
     {
-      "id": "hn-51055742",
-      "title": "Thin NbP wires outperform copper in computer chips",
+      "id": "hn-51058181",
+      "title": "Happy Eyeballs v3 in Firefox",
       "category": "Tech News",
-      "summary": "Thin NbP wires outperform copper in computer chips",
+      "summary": "Happy Eyeballs v3 in Firefox",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "publishedAt": "2026-12-26T00:39:14.000Z",
-      "hnScore": 32,
-      "hnComments": 25,
-      "trendingScore": 97,
+      "sourceUrl": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "publishedAt": "2026-12-26T06:49:32.000Z",
+      "hnScore": 90,
+      "hnComments": 45,
+      "trendingScore": 233,
+      "isTrending": true
+    },
+    {
+      "id": "devto-5370925",
+      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
+      "category": "Developer Articles",
+      "summary": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result.",
+      "tags": [
+        "devto",
+        "gemma",
+        "adk",
+        "ai",
+        "agents",
+        "gemma"
+      ],
+      "sourceUrl": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
+      "publishedAt": "2026-12-25T19:40:55Z",
+      "trendingScore": 0,
       "isTrending": false
     },
     {
@@ -174,24 +209,6 @@
       ],
       "sourceUrl": "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj",
       "publishedAt": "2026-12-25T14:17:06Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5368516",
-      "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
-      "category": "Developer Articles",
-      "summary": "A few days back, while learning networking, I had a very basic doubt. If DNS already gave me the IP...",
-      "tags": [
-        "devto",
-        "productivity",
-        "programming",
-        "discuss",
-        "ai",
-        "productivity"
-      ],
-      "sourceUrl": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
-      "publishedAt": "2026-12-25T13:44:20Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -215,20 +232,53 @@
       "isTrending": false
     },
     {
-      "id": "hn-51054983",
-      "title": "Evil Attractor States in LLMs",
+      "id": "hn-51058031",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "category": "Tech News",
-      "summary": "Evil Attractor States in LLMs",
+      "summary": "Abandonment of safe medical advice by LLMs under patient resistance",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "publishedAt": "2026-12-25T23:17:07.000Z",
-      "hnScore": 145,
-      "hnComments": 93,
-      "trendingScore": 404,
+      "sourceUrl": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "publishedAt": "2026-12-26T06:21:09.000Z",
+      "hnScore": 87,
+      "hnComments": 95,
+      "trendingScore": 296,
+      "isTrending": true
+    },
+    {
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-26T00:43:12Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51055742",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "category": "Tech News",
+      "summary": "Thin NbP wires outperform copper in computer chips",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "publishedAt": "2026-12-26T00:39:14.000Z",
+      "hnScore": 99,
+      "hnComments": 62,
+      "trendingScore": 255,
       "isTrending": true
     },
     {
@@ -243,10 +293,27 @@
       ],
       "sourceUrl": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "publishedAt": "2026-12-25T22:34:07.000Z",
-      "hnScore": 73,
-      "hnComments": 22,
-      "trendingScore": 167,
-      "isTrending": false
+      "hnScore": 112,
+      "hnComments": 35,
+      "trendingScore": 236,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51054158",
+      "title": "End of an Era",
+      "category": "Tech News",
+      "summary": "End of an Era",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "publishedAt": "2026-12-25T21:29:57.000Z",
+      "hnScore": 536,
+      "hnComments": 475,
+      "trendingScore": 1503,
+      "isTrending": true
     },
     {
       "id": "gh-1073224795",
@@ -265,23 +332,6 @@
       "isTrending": false
     },
     {
-      "id": "hn-51053511",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "category": "Tech News",
-      "summary": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://github.com/daedlock/hyperbox",
-      "publishedAt": "2026-12-25T20:26:59.000Z",
-      "hnScore": 144,
-      "hnComments": 75,
-      "trendingScore": 365,
-      "isTrending": true
-    },
-    {
       "id": "gh-54346799",
       "title": "public-apis",
       "category": "Open-Source & Dev",
@@ -296,57 +346,6 @@
       "publishedAt": "2026-12-25T20:22:14Z",
       "trendingScore": 0,
       "isTrending": false
-    },
-    {
-      "id": "hn-51053272",
-      "title": "I Built a Ruby Compiler",
-      "category": "Tech News",
-      "summary": "I Built a Ruby Compiler",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "publishedAt": "2026-12-25T20:05:39.000Z",
-      "hnScore": 120,
-      "hnComments": 72,
-      "trendingScore": 316,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51053147",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "category": "Tech News",
-      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read th",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=51053147",
-      "publishedAt": "2026-12-25T19:53:20.000Z",
-      "hnScore": 261,
-      "hnComments": 461,
-      "trendingScore": 1099,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51052363",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "category": "Tech News",
-      "summary": "https://www.space.com/space-exploration/international-space-...",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "publishedAt": "2026-12-25T18:32:19.000Z",
-      "hnScore": 148,
-      "hnComments": 13,
-      "trendingScore": 281,
-      "isTrending": true
     }
   ],
   "categories": [
@@ -363,12 +362,17 @@
     {
       "id": "open-source-dev",
       "label": "Open-Source & Dev",
-      "count": 5
+      "count": 6
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "count": 1
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 7
     },
     {
       "id": "developer-articles",
@@ -382,8 +386,8 @@
       "name": "morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "url": "https://github.com/morluto/rea",
-      "stars": 510963,
-      "forks": 121449,
+      "stars": 511261,
+      "forks": 121484,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -394,7 +398,7 @@
         "cpp"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T04:56:45Z",
+      "pushedAt": "2026-12-26T12:37:08Z",
       "owner": {
         "name": "morluto",
         "avatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4"
@@ -405,8 +409,8 @@
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 219792,
-      "forks": 13024,
+      "stars": 219904,
+      "forks": 13035,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -428,7 +432,7 @@
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 215565,
+      "stars": 215605,
       "forks": 62000,
       "language": "TypeScript",
       "topics": [
@@ -440,7 +444,7 @@
         "development"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-26T02:36:33Z",
+      "pushedAt": "2026-12-26T11:06:54Z",
       "owner": {
         "name": "n8n-io",
         "avatarUrl": "https://avatars.githubusercontent.com/u/45487711?v=4"
@@ -451,8 +455,8 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 212293,
-      "forks": 24751,
+      "stars": 212383,
+      "forks": 24764,
       "language": "Python",
       "topics": [
         "agent-skills"
@@ -469,8 +473,8 @@
       "name": "garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 145825,
-      "forks": 21529,
+      "stars": 145858,
+      "forks": 21532,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -480,7 +484,7 @@
         "codex"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T04:28:09Z",
+      "pushedAt": "2026-12-26T12:34:54Z",
       "owner": {
         "name": "garrytan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/19957?v=4"
@@ -491,8 +495,8 @@
       "name": "Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "url": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 133642,
-      "forks": 9086,
+      "stars": 133742,
+      "forks": 9096,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -503,7 +507,7 @@
         "cursor"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T04:12:40Z",
+      "pushedAt": "2026-12-26T12:06:57Z",
       "owner": {
         "name": "Leonxlnx",
         "avatarUrl": "https://avatars.githubusercontent.com/u/219127460?v=4"
@@ -514,8 +518,8 @@
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 130969,
-      "forks": 8006,
+      "stars": 131073,
+      "forks": 8015,
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -525,7 +529,7 @@
         "slop"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T04:07:47Z",
+      "pushedAt": "2026-12-26T12:25:24Z",
       "owner": {
         "name": "pbakaus",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4"
@@ -536,8 +540,8 @@
       "name": "addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
       "url": "https://github.com/addyosmani/agent-skills",
-      "stars": 126777,
-      "forks": 13186,
+      "stars": 126818,
+      "forks": 13189,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -559,8 +563,8 @@
       "name": "paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "url": "https://github.com/paperclipai/paperclip",
-      "stars": 124421,
-      "forks": 20772,
+      "stars": 124499,
+      "forks": 20791,
       "language": "TypeScript",
       "topics": [
         "acpx",
@@ -571,7 +575,7 @@
         "ai-engineering"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T04:29:00Z",
+      "pushedAt": "2026-12-26T09:44:46Z",
       "owner": {
         "name": "paperclipai",
         "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4"
@@ -582,8 +586,8 @@
       "name": "tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "url": "https://github.com/tt-a1i/archify",
-      "stars": 114140,
-      "forks": 7835,
+      "stars": 114250,
+      "forks": 7847,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -594,7 +598,7 @@
         "code-analysis"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T04:12:47Z",
+      "pushedAt": "2026-12-26T11:29:16Z",
       "owner": {
         "name": "tt-a1i",
         "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4"
@@ -605,8 +609,8 @@
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 113939,
-      "forks": 10808,
+      "stars": 114152,
+      "forks": 10862,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -617,7 +621,7 @@
         "animation"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T04:56:29Z",
+      "pushedAt": "2026-12-26T12:25:51Z",
       "owner": {
         "name": "heygen-com",
         "avatarUrl": "https://avatars.githubusercontent.com/u/65394575?v=4"
@@ -628,8 +632,8 @@
       "name": "nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "url": "https://github.com/nexu-io/open-design",
-      "stars": 113560,
-      "forks": 12697,
+      "stars": 113591,
+      "forks": 12698,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -640,7 +644,7 @@
         "codex-design"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T04:47:40Z",
+      "pushedAt": "2026-12-26T12:33:30Z",
       "owner": {
         "name": "nexu-io",
         "avatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4"
@@ -651,8 +655,8 @@
       "name": "D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "url": "https://github.com/D4Vinci/Scrapling",
-      "stars": 110586,
-      "forks": 11677,
+      "stars": 110618,
+      "forks": 11680,
       "language": "Python",
       "topics": [
         "ai",
@@ -674,8 +678,8 @@
       "name": "google-gemini/gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 110269,
-      "forks": 15216,
+      "stars": 110283,
+      "forks": 15224,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -697,8 +701,8 @@
       "name": "koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "url": "https://github.com/koala73/worldmonitor",
-      "stars": 96206,
-      "forks": 14736,
+      "stars": 96223,
+      "forks": 14739,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -709,7 +713,7 @@
         "mcp"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-25T20:36:18Z",
+      "pushedAt": "2026-12-26T11:35:12Z",
       "owner": {
         "name": "koala73",
         "avatarUrl": "https://avatars.githubusercontent.com/u/996596?v=4"
@@ -720,8 +724,8 @@
       "name": "career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "stars": 90676,
-      "forks": 16382,
+      "stars": 90746,
+      "forks": 16383,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -732,7 +736,7 @@
         "claude-code"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T01:34:35Z",
+      "pushedAt": "2026-12-26T12:30:05Z",
       "owner": {
         "name": "career-ops-hq",
         "avatarUrl": "https://avatars.githubusercontent.com/u/323287742?v=4"
@@ -743,8 +747,8 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 87657,
-      "forks": 7794,
+      "stars": 87738,
+      "forks": 7801,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -755,7 +759,7 @@
         "claude-code-skills"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-25T06:28:21Z",
+      "pushedAt": "2026-12-26T06:26:18Z",
       "owner": {
         "name": "mvanhorn",
         "avatarUrl": "https://avatars.githubusercontent.com/u/455140?v=4"
@@ -766,8 +770,8 @@
       "name": "ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "url": "https://github.com/ruvnet/ruflo",
-      "stars": 85260,
-      "forks": 10009,
+      "stars": 85294,
+      "forks": 10014,
       "language": "TypeScript",
       "topics": [
         "agent-memory",
@@ -778,7 +782,7 @@
         "autonomous-agents"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-25T11:20:59Z",
+      "pushedAt": "2026-12-26T07:27:56Z",
       "owner": {
         "name": "ruvnet",
         "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?v=4"
@@ -789,8 +793,8 @@
       "name": "blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer",
-      "stars": 84474,
-      "forks": 6735,
+      "stars": 84565,
+      "forks": 6745,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -812,8 +816,8 @@
       "name": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 84067,
-      "forks": 5673,
+      "stars": 84127,
+      "forks": 5679,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -842,9 +846,9 @@
         "source": "GitHub"
       },
       {
-        "headline": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
-        "summary": "A few days back, while learning networking, I had a very basic doubt. If DNS already gave me the IP...",
-        "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+        "headline": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
+        "summary": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result.",
+        "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
         "source": "Dev.to"
       },
       {
@@ -864,15 +868,6 @@
       "url": "https://dev.to/akshit_behera/i-connected-a-freestyle-libre-to-claude-the-data-was-the-easy-part-32ob",
       "source": "Dev.to",
       "publishedAt": "2026-12-21T06:58:08Z"
-    },
-    {
-      "field": "finance",
-      "label": "Finance & Business",
-      "headline": "My AP agent can lower a payment on its own. Raising one takes a signature.",
-      "summary": "In my accounts-payable agent, the model can lower a payment on its own, below a set limit. It can...",
-      "url": "https://dev.to/faranmustafa/my-ap-agent-can-lower-a-payment-on-its-own-raising-one-takes-a-signature-5402",
-      "source": "Dev.to",
-      "publishedAt": "2026-11-27T17:13:36Z"
     },
     {
       "field": "education",
@@ -926,7 +921,7 @@
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 219792,
+      "stars": 219904,
       "pushedAt": "2026-12-14T17:44:57Z"
     },
     {
@@ -934,7 +929,7 @@
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 181539,
+      "stars": 181569,
       "pushedAt": "2026-12-24T07:09:33Z"
     },
     {
@@ -942,7 +937,7 @@
       "name": "JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "url": "https://github.com/JuliusBrussee/caveman",
-      "stars": 128776,
+      "stars": 128823,
       "pushedAt": "2026-12-23T03:28:39Z"
     },
     {
@@ -950,7 +945,7 @@
       "name": "microsoft/generative-ai-for-beginners",
       "description": "21 Lessons, Get Started Building with Generative AI ",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "stars": 125999,
+      "stars": 126015,
       "pushedAt": "2026-12-24T03:44:59Z"
     },
     {
@@ -958,7 +953,7 @@
       "name": "blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer",
-      "stars": 84474,
+      "stars": 84565,
       "pushedAt": "2026-12-24T07:18:52Z"
     },
     {
@@ -966,7 +961,7 @@
       "name": "headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "url": "https://github.com/headroomlabs-ai/headroom",
-      "stars": 82599,
+      "stars": 82615,
       "pushedAt": "2026-12-25T05:28:00Z"
     }
   ]
