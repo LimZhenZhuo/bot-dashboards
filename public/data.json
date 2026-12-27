@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-27T12:48:36.515Z",
+    "lastUpdated": "2026-12-27T21:57:07.996Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
@@ -12,57 +12,40 @@
     "actionableTools": 3
   },
   "featured": {
-    "id": "hn-51072023",
-    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "id": "hn-51077249",
+    "title": "AI debt insurance cost surges to record level",
     "category": "AI & Models",
-    "summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "summary": "AI debt insurance cost surges to record level",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://www.nippon.com/en/articles/-/58275",
-    "publishedAt": "2026-12-27T09:16:39.000Z",
-    "hnScore": 160,
-    "hnComments": 108,
-    "trendingScore": 464,
-    "isTrending": true,
+    "sourceUrl": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "publishedAt": "2026-12-27T19:28:49.000Z",
+    "hnScore": 88,
+    "hnComments": 31,
+    "trendingScore": 217,
+    "isTrending": false,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "hn-51070459",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "id": "hn-51073598",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "category": "AI & Models",
-      "summary": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "publishedAt": "2026-12-27T04:46:00.000Z",
-      "hnScore": 71,
-      "hnComments": 30,
-      "trendingScore": 171,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51062875",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "category": "AI & Models",
-      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "publishedAt": "2026-12-26T16:19:19.000Z",
-      "hnScore": 1079,
-      "hnComments": 422,
-      "trendingScore": 2195,
+      "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "publishedAt": "2026-12-27T13:29:24.000Z",
+      "hnScore": 303,
+      "hnComments": 219,
+      "trendingScore": 852,
       "isTrending": true
     },
     {
@@ -111,22 +94,6 @@
       "isTrending": false
     },
     {
-      "id": "gh-1103012935",
-      "title": "openclaw",
-      "category": "Open-Source & Dev",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-27T12:47:16Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
       "id": "gh-1209966933",
       "title": "rea",
       "category": "Open-Source & Dev",
@@ -138,7 +105,145 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-27T12:45:16Z",
+      "publishedAt": "2026-12-27T21:55:48Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1103012935",
+      "title": "openclaw",
+      "category": "Open-Source & Dev",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/openclaw/openclaw",
+      "publishedAt": "2026-12-27T21:55:06Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1148788086",
+      "title": "skills",
+      "category": "Open-Source & Dev",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "tags": [
+        "github",
+        "popular",
+        "Shell",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/mattpocock/skills",
+      "publishedAt": "2026-12-27T21:34:04Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51076992",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "category": "Tech News",
+      "summary": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "publishedAt": "2026-12-27T19:02:55.000Z",
+      "hnScore": 14,
+      "hnComments": 3,
+      "trendingScore": 32,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51076855",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "category": "Tech News",
+      "summary": "New stool test detects 90% of colorectal cancer cases",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "publishedAt": "2026-12-27T18:46:34.000Z",
+      "hnScore": 145,
+      "hnComments": 53,
+      "trendingScore": 357,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51075712",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "category": "Tech News",
+      "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "http://chunkofcoal.com/posts/gpu-json/",
+      "publishedAt": "2026-12-27T16:51:00.000Z",
+      "hnScore": 350,
+      "hnComments": 65,
+      "trendingScore": 755,
+      "isTrending": true
+    },
+    {
+      "id": "devto-5378096",
+      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "category": "Developer Articles",
+      "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
+      "tags": [
+        "devto",
+        "ai",
+        "tutorial",
+        "discuss",
+        "opensource",
+        "ai"
+      ],
+      "sourceUrl": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+      "publishedAt": "2026-12-27T12:20:18Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5381370",
+      "title": "How I design law firm client intake automation with conflict checks",
+      "category": "Developer Articles",
+      "summary": "Client intake looks simple until a real law firm tries to automate it. A form collects a name, an...",
+      "tags": [
+        "devto",
+        "ai",
+        "automation",
+        "legaltech",
+        "n8n",
+        "ai",
+        "field-legal"
+      ],
+      "sourceUrl": "https://dev.to/samiullah156creator/how-i-design-law-firm-client-intake-automation-with-conflict-checks-3153",
+      "publishedAt": "2026-12-27T03:16:09Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5378971",
+      "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+      "category": "Developer Articles",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge A phone photo of one homework page costs...",
+      "tags": [
+        "devto",
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "python",
+        "devchallenge"
+      ],
+      "sourceUrl": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+      "publishedAt": "2026-12-26T18:11:13Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -153,195 +258,93 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "publishedAt": "2026-12-27T12:33:50Z",
+      "publishedAt": "2026-12-27T20:02:04Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "hn-51035138",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "category": "Security",
-      "summary": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "publishedAt": "2026-12-24T09:07:27.000Z",
-      "hnScore": 79,
-      "hnComments": 31,
-      "trendingScore": 102,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51072633",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "id": "hn-51075346",
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
       "category": "Tech News",
-      "summary": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "summary": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://eprint.iacr.org/2026/3595",
-      "publishedAt": "2026-12-27T11:10:56.000Z",
-      "hnScore": 101,
-      "hnComments": 27,
-      "trendingScore": 238,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51072336",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "category": "Tech News",
-      "summary": "Asahi Linux Progress Linux 7.4",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "publishedAt": "2026-12-27T10:13:54.000Z",
-      "hnScore": 101,
-      "hnComments": 47,
-      "trendingScore": 265,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51071146",
-      "title": "Dav1d 1.6.0 Concorde",
-      "category": "Tech News",
-      "summary": "Dav1d 1.6.0 Concorde",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "publishedAt": "2026-12-27T06:48:48.000Z",
-      "hnScore": 166,
-      "hnComments": 34,
-      "trendingScore": 359,
-      "isTrending": true
-    },
-    {
-      "id": "devto-5377479",
-      "title": "Stop letting LLMs guess arbitration fees and data breach deadlines",
-      "category": "Developer Articles",
-      "summary": "Ask a general LLM to calculate ICC, SIAC, and DIS arbitration fees for a USD 1,000,000 commercial...",
-      "tags": [
-        "devto",
-        "legaltech",
-        "legaltech",
-        "field-legal"
-      ],
-      "sourceUrl": "https://dev.to/lui8998/stop-letting-llms-guess-arbitration-fees-and-data-breach-deadlines-3bde",
-      "publishedAt": "2026-12-26T14:29:06Z",
-      "trendingScore": 0,
+      "sourceUrl": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "publishedAt": "2026-12-27T16:16:26.000Z",
+      "hnScore": 56,
+      "hnComments": 3,
+      "trendingScore": 110,
       "isTrending": false
     },
     {
-      "id": "devto-5278047",
-      "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
-      "category": "Developer Articles",
-      "summary": "This is a submission for the Sentry Agent Tracing Challenge. Notes for the...",
-      "tags": [
-        "devto",
-        "devchallenge",
-        "sentrychallenge",
-        "python",
-        "ai",
-        "devchallenge"
-      ],
-      "sourceUrl": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
-      "publishedAt": "2026-12-26T06:40:48Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5370925",
-      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
-      "category": "Developer Articles",
-      "summary": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result.",
-      "tags": [
-        "devto",
-        "gemma",
-        "adk",
-        "ai",
-        "agents",
-        "gemma"
-      ],
-      "sourceUrl": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
-      "publishedAt": "2026-12-25T19:40:55Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-21289110",
-      "title": "awesome-python",
+      "id": "gh-13491895",
+      "title": "free-programming-books",
       "category": "Open-Source & Dev",
-      "summary": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "summary": ":books: Freely available programming books",
       "tags": [
         "github",
         "popular",
         "Python",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/vinta/awesome-python",
-      "publishedAt": "2026-12-27T10:01:40Z",
+      "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
+      "publishedAt": "2026-12-27T15:25:44Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-54346799",
-      "title": "public-apis",
-      "category": "Open-Source & Dev",
-      "summary": "A collective list of free APIs",
-      "tags": [
-        "github",
-        "popular",
-        "Python",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/public-apis/public-apis",
-      "publishedAt": "2026-12-27T07:32:06Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51070392",
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "id": "hn-51074580",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
       "category": "Tech News",
-      "summary": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "summary": "Model_Citizens: 40th Chaos Communication Congress",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "publishedAt": "2026-12-27T04:36:46.000Z",
-      "hnScore": 85,
-      "hnComments": 7,
-      "trendingScore": 165,
-      "isTrending": false
+      "sourceUrl": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "publishedAt": "2026-12-27T15:05:27.000Z",
+      "hnScore": 177,
+      "hnComments": 85,
+      "trendingScore": 447,
+      "isTrending": true
     },
     {
-      "id": "hn-51070142",
-      "title": "Dither is a programming language for creative coding",
+      "id": "hn-51074546",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
       "category": "Tech News",
-      "summary": "Dither is a programming language for creative coding",
+      "summary": "Pulling Up the Ladder, Locking Down the Future",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://dither-lang.netlify.app/",
-      "publishedAt": "2026-12-27T03:57:34.000Z",
-      "hnScore": 110,
-      "hnComments": 24,
-      "trendingScore": 232,
-      "isTrending": false
+      "sourceUrl": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "publishedAt": "2026-12-27T15:02:38.000Z",
+      "hnScore": 570,
+      "hnComments": 237,
+      "trendingScore": 1388,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51073734",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "category": "Tech News",
+      "summary": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://tinyapps.org/",
+      "publishedAt": "2026-12-27T13:45:12.000Z",
+      "hnScore": 269,
+      "hnComments": 49,
+      "trendingScore": 559,
+      "isTrending": true
     }
   ],
   "categories": [
@@ -353,7 +356,7 @@
     {
       "id": "ai-models",
       "label": "AI & Models",
-      "count": 3
+      "count": 2
     },
     {
       "id": "research-papers",
@@ -366,14 +369,9 @@
       "count": 5
     },
     {
-      "id": "security",
-      "label": "Security",
-      "count": 1
-    },
-    {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 5
+      "count": 7
     },
     {
       "id": "developer-articles",
@@ -387,8 +385,8 @@
       "name": "morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "url": "https://github.com/morluto/rea",
-      "stars": 512233,
-      "forks": 121597,
+      "stars": 512648,
+      "forks": 121624,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -399,7 +397,7 @@
         "cli"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-27T12:45:16Z",
+      "pushedAt": "2026-12-27T21:55:48Z",
       "owner": {
         "name": "morluto",
         "avatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4"
@@ -410,8 +408,8 @@
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 220316,
-      "forks": 13088,
+      "stars": 220538,
+      "forks": 13117,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -433,8 +431,8 @@
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 215710,
-      "forks": 62006,
+      "stars": 215748,
+      "forks": 62014,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -445,7 +443,7 @@
         "development"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-27T11:08:14Z",
+      "pushedAt": "2026-12-27T20:45:46Z",
       "owner": {
         "name": "n8n-io",
         "avatarUrl": "https://avatars.githubusercontent.com/u/45487711?v=4"
@@ -456,8 +454,8 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 212690,
-      "forks": 24804,
+      "stars": 212809,
+      "forks": 24821,
       "language": "Python",
       "topics": [
         "agent-skills"
@@ -474,8 +472,8 @@
       "name": "garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 146006,
-      "forks": 21552,
+      "stars": 146068,
+      "forks": 21559,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -485,7 +483,7 @@
         "codex"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-27T12:06:24Z",
+      "pushedAt": "2026-12-27T18:40:37Z",
       "owner": {
         "name": "garrytan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/19957?v=4"
@@ -496,8 +494,8 @@
       "name": "Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "url": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 134067,
-      "forks": 9116,
+      "stars": 134209,
+      "forks": 9127,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -508,7 +506,7 @@
         "cursor"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-27T11:14:43Z",
+      "pushedAt": "2026-12-27T21:52:18Z",
       "owner": {
         "name": "Leonxlnx",
         "avatarUrl": "https://avatars.githubusercontent.com/u/219127460?v=4"
@@ -519,8 +517,8 @@
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 131493,
-      "forks": 8052,
+      "stars": 131671,
+      "forks": 8069,
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -530,7 +528,7 @@
         "slop"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-27T10:16:05Z",
+      "pushedAt": "2026-12-27T14:19:51Z",
       "owner": {
         "name": "pbakaus",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4"
@@ -541,8 +539,8 @@
       "name": "addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
       "url": "https://github.com/addyosmani/agent-skills",
-      "stars": 126948,
-      "forks": 13206,
+      "stars": 127010,
+      "forks": 13214,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -564,8 +562,8 @@
       "name": "paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "url": "https://github.com/paperclipai/paperclip",
-      "stars": 124690,
-      "forks": 20811,
+      "stars": 124789,
+      "forks": 20824,
       "language": "TypeScript",
       "topics": [
         "acpx",
@@ -576,7 +574,7 @@
         "ai-engineering"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-27T12:39:47Z",
+      "pushedAt": "2026-12-27T21:55:39Z",
       "owner": {
         "name": "paperclipai",
         "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4"
@@ -587,8 +585,8 @@
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 114735,
-      "forks": 10976,
+      "stars": 114987,
+      "forks": 11018,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -599,7 +597,7 @@
         "animation"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-27T12:45:45Z",
+      "pushedAt": "2026-12-27T17:30:49Z",
       "owner": {
         "name": "heygen-com",
         "avatarUrl": "https://avatars.githubusercontent.com/u/65394575?v=4"
@@ -610,8 +608,8 @@
       "name": "tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "url": "https://github.com/tt-a1i/archify",
-      "stars": 114530,
-      "forks": 7884,
+      "stars": 114656,
+      "forks": 7896,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -622,7 +620,7 @@
         "code-analysis"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-27T12:14:57Z",
+      "pushedAt": "2026-12-27T16:48:14Z",
       "owner": {
         "name": "tt-a1i",
         "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4"
@@ -633,8 +631,8 @@
       "name": "nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "url": "https://github.com/nexu-io/open-design",
-      "stars": 113693,
-      "forks": 12704,
+      "stars": 113733,
+      "forks": 12703,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -645,7 +643,7 @@
         "codex-design"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-27T05:29:08Z",
+      "pushedAt": "2026-12-27T18:04:16Z",
       "owner": {
         "name": "nexu-io",
         "avatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4"
@@ -656,8 +654,8 @@
       "name": "D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "url": "https://github.com/D4Vinci/Scrapling",
-      "stars": 110724,
-      "forks": 11688,
+      "stars": 110762,
+      "forks": 11698,
       "language": "Python",
       "topics": [
         "ai",
@@ -679,8 +677,8 @@
       "name": "google-gemini/gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 110304,
-      "forks": 15231,
+      "stars": 110313,
+      "forks": 15239,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -702,8 +700,8 @@
       "name": "koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "url": "https://github.com/koala73/worldmonitor",
-      "stars": 96266,
-      "forks": 14742,
+      "stars": 96283,
+      "forks": 14750,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -714,7 +712,7 @@
         "mcp"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-27T12:44:51Z",
+      "pushedAt": "2026-12-27T21:41:33Z",
       "owner": {
         "name": "koala73",
         "avatarUrl": "https://avatars.githubusercontent.com/u/996596?v=4"
@@ -725,8 +723,8 @@
       "name": "career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "stars": 90942,
-      "forks": 16414,
+      "stars": 91007,
+      "forks": 16416,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -737,7 +735,7 @@
         "claude-code"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-27T12:29:40Z",
+      "pushedAt": "2026-12-27T21:56:11Z",
       "owner": {
         "name": "career-ops-hq",
         "avatarUrl": "https://avatars.githubusercontent.com/u/323287742?v=4"
@@ -748,8 +746,8 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 87989,
-      "forks": 7816,
+      "stars": 88117,
+      "forks": 7829,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -760,7 +758,7 @@
         "claude-code-skills"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-27T06:26:00Z",
+      "pushedAt": "2026-12-27T18:42:21Z",
       "owner": {
         "name": "mvanhorn",
         "avatarUrl": "https://avatars.githubusercontent.com/u/455140?v=4"
@@ -771,8 +769,8 @@
       "name": "ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "url": "https://github.com/ruvnet/ruflo",
-      "stars": 85390,
-      "forks": 10031,
+      "stars": 85439,
+      "forks": 10039,
       "language": "TypeScript",
       "topics": [
         "agent-memory",
@@ -794,8 +792,8 @@
       "name": "blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer",
-      "stars": 84848,
-      "forks": 6775,
+      "stars": 84968,
+      "forks": 6784,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -817,8 +815,8 @@
       "name": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 84284,
-      "forks": 5693,
+      "stars": 84340,
+      "forks": 5700,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -841,21 +839,15 @@
     "title": "AI Trending News — December 27, 2026",
     "items": [
       {
-        "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-        "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "summary": "Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale. We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. The larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow. We define a single EUV exposure as each time a silicon wafer, the disc that chips are built on, passes through ",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
         "source": "Hacker News"
       },
       {
-        "headline": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-        "summary": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.",
-        "url": "https://www.nippon.com/en/articles/-/58275",
-        "source": "Hacker News"
-      },
-      {
-        "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "summary": "Rapid model enablement, strong inference performance, and an open software ecosystem built for the next generation of AI.",
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "headline": "AI debt insurance cost surges to record level",
+        "summary": "AI debt insurance cost surges to record level",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
         "source": "Hacker News"
       },
       {
@@ -865,9 +857,15 @@
         "source": "GitHub"
       },
       {
-        "headline": "Stop letting LLMs guess arbitration fees and data breach deadlines",
-        "summary": "Ask a general LLM to calculate ICC, SIAC, and DIS arbitration fees for a USD 1,000,000 commercial...",
-        "url": "https://dev.to/lui8998/stop-letting-llms-guess-arbitration-fees-and-data-breach-deadlines-3bde",
+        "headline": "skills",
+        "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+        "url": "https://github.com/mattpocock/skills",
+        "source": "GitHub"
+      },
+      {
+        "headline": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+        "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
+        "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
         "source": "Dev.to"
       }
     ]
@@ -894,11 +892,11 @@
     {
       "field": "education",
       "label": "Education",
-      "headline": "Our AI tutor grades its own homework: visual self-verification of a generated whiteboard",
-      "summary": "Here's a failure mode nobody warns you about when you let a language model drive a visual canvas: the...",
-      "url": "https://dev.to/naizi_online/our-ai-tutor-grades-its-own-homework-visual-self-verification-of-a-generated-whiteboard-2i5d",
+      "headline": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge A phone photo of one homework page costs...",
+      "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
       "source": "Dev.to",
-      "publishedAt": "2026-12-25T12:33:50Z"
+      "publishedAt": "2026-12-26T18:11:13Z"
     },
     {
       "field": "gaming",
@@ -912,20 +910,20 @@
     {
       "field": "science",
       "label": "Science & Research",
-      "headline": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
-      "summary": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result.",
-      "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
+      "headline": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
+      "summary": "Using AI swarms and physics simulation to find practical chemo-care choices Before my family...",
+      "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6",
       "source": "Dev.to",
-      "publishedAt": "2026-12-25T19:40:55Z"
+      "publishedAt": "2026-12-16T06:52:14Z"
     },
     {
       "field": "legal",
       "label": "Legal & Compliance",
-      "headline": "15 contract notice-clause test cases, with expected answers: an open test set for deadline tools",
-      "summary": "If a tool reads contracts and gives you notice deadlines, how would you know it gets them right?...",
-      "url": "https://dev.to/colleagueai/15-contract-notice-clause-test-cases-with-expected-answers-an-open-test-set-for-deadline-tools-3j97",
+      "headline": "How I design law firm client intake automation with conflict checks",
+      "summary": "Client intake looks simple until a real law firm tries to automate it. A form collects a name, an...",
+      "url": "https://dev.to/samiullah156creator/how-i-design-law-firm-client-intake-automation-with-conflict-checks-3153",
       "source": "Dev.to",
-      "publishedAt": "2026-12-09T08:39:28Z"
+      "publishedAt": "2026-12-27T03:16:09Z"
     },
     {
       "field": "robotics",
@@ -943,7 +941,7 @@
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 220316,
+      "stars": 220538,
       "pushedAt": "2026-12-14T17:44:57Z"
     },
     {
@@ -951,7 +949,7 @@
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 181652,
+      "stars": 181665,
       "pushedAt": "2026-12-24T07:09:33Z"
     },
     {
@@ -959,7 +957,7 @@
       "name": "JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "url": "https://github.com/JuliusBrussee/caveman",
-      "stars": 128990,
+      "stars": 129048,
       "pushedAt": "2026-12-23T03:28:39Z"
     },
     {
@@ -967,7 +965,7 @@
       "name": "microsoft/generative-ai-for-beginners",
       "description": "21 Lessons, Get Started Building with Generative AI ",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "stars": 126076,
+      "stars": 126103,
       "pushedAt": "2026-12-24T03:44:59Z"
     },
     {
@@ -975,7 +973,7 @@
       "name": "blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer",
-      "stars": 84848,
+      "stars": 84968,
       "pushedAt": "2026-12-24T07:18:52Z"
     },
     {
@@ -983,7 +981,7 @@
       "name": "headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "url": "https://github.com/headroomlabs-ai/headroom",
-      "stars": 82655,
+      "stars": 82670,
       "pushedAt": "2026-12-26T22:08:24Z"
     }
   ]
