@@ -1,53 +1,36 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-28T15:49:06.474Z",
+    "lastUpdated": "2026-12-29T01:33:28.066Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
     "researchPapers": 3,
-    "openSourceReleases": 0,
-    "actionableTools": 4
+    "openSourceReleases": 3,
+    "actionableTools": 3
   },
   "featured": {
-    "id": "hn-51086663",
-    "title": "SomebodyGPT – Humans Replace AI",
+    "id": "hn-51093899",
+    "title": "Fraude – Anthropic Wall of Shame",
     "category": "AI & Models",
-    "summary": "SomebodyGPT – Humans Replace AI",
+    "summary": "Fraude – Anthropic Wall of Shame",
     "tags": [
       "hackernews",
       "tech",
       "link",
       "featured"
     ],
-    "sourceUrl": "https://somebodygpt.com/",
-    "publishedAt": "2026-12-28T12:39:41.000Z",
-    "hnScore": 205,
-    "hnComments": 104,
-    "trendingScore": 547,
+    "sourceUrl": "https://edison-land.github.io/fraude/?lang=en",
+    "publishedAt": "2026-12-28T20:39:57.000Z",
+    "hnScore": 394,
+    "hnComments": 80,
+    "trendingScore": 862,
     "isTrending": true,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
-    {
-      "id": "hn-51086611",
-      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-      "category": "AI & Models",
-      "summary": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "publishedAt": "2026-12-28T12:36:17.000Z",
-      "hnScore": 473,
-      "hnComments": 124,
-      "trendingScore": 1094,
-      "isTrending": true
-    },
     {
       "id": "arxiv-2612.41457v1",
       "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
@@ -94,71 +77,172 @@
       "isTrending": false
     },
     {
-      "id": "hn-51081476",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "id": "gh-1103012935",
+      "title": "openclaw",
+      "category": "Open-Source & Dev",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/openclaw/openclaw",
+      "publishedAt": "2026-12-29T01:33:12Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1209966933",
+      "title": "rea",
+      "category": "Open-Source & Dev",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/morluto/rea",
+      "publishedAt": "2026-12-29T01:30:39Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "gh-1136590548",
+      "title": "ECC",
+      "category": "Open-Source & Dev",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "tags": [
+        "github",
+        "popular",
+        "JavaScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "publishedAt": "2026-12-29T00:17:44Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51095312",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
       "category": "Security",
-      "summary": "University of Arizona Systems Down After Cybersecurity Incident",
+      "summary": "The recovery of the Morris Worm's original source code, after 38 years",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://it.arizona.edu/incident",
-      "publishedAt": "2026-12-28T03:45:35.000Z",
-      "hnScore": 179,
+      "sourceUrl": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "publishedAt": "2026-12-28T22:13:22.000Z",
+      "hnScore": 69,
       "hnComments": 15,
-      "trendingScore": 333,
+      "trendingScore": 155,
       "isTrending": false
     },
     {
-      "id": "hn-51088841",
-      "title": "Why you can't get into big marathons anymore",
-      "category": "Tech News",
-      "summary": "Why you can't get into big marathons anymore",
+      "id": "hn-51090466",
+      "title": "Major breach of Ansible's official registry",
+      "category": "Security",
+      "summary": "Major breach of Ansible's official registry",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
-      "publishedAt": "2026-12-28T15:13:28.000Z",
-      "hnScore": 19,
-      "hnComments": 38,
-      "trendingScore": 94,
-      "isTrending": false
+      "sourceUrl": "https://lava.security/blog/ansible-galaxy-compromise",
+      "publishedAt": "2026-12-28T17:00:54.000Z",
+      "hnScore": 436,
+      "hnComments": 99,
+      "trendingScore": 930,
+      "isTrending": true
     },
     {
-      "id": "hn-51087429",
-      "title": "OpenSSH 10.7 Released",
+      "id": "hn-51097345",
+      "title": "Springer Nature websites offline for days after cyberattack",
       "category": "Tech News",
-      "summary": "OpenSSH 10.7 Released",
+      "summary": "Springer Nature websites offline for days after cyberattack",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.openssh.org/releasenotes.html",
-      "publishedAt": "2026-12-28T13:41:43.000Z",
-      "hnScore": 209,
-      "hnComments": 34,
-      "trendingScore": 459,
+      "sourceUrl": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "publishedAt": "2026-12-29T01:05:50.000Z",
+      "hnScore": 13,
+      "hnComments": 3,
+      "trendingScore": 30,
       "isTrending": false
     },
     {
-      "id": "hn-51086990",
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "id": "hn-51096845",
+      "title": "Inference Cooperative",
       "category": "Tech News",
-      "summary": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "summary": "Inference Cooperative",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "publishedAt": "2026-12-28T13:07:00.000Z",
-      "hnScore": 84,
-      "hnComments": 10,
-      "trendingScore": 178,
+      "sourceUrl": "https://inference.coop/",
+      "publishedAt": "2026-12-29T00:18:46.000Z",
+      "hnScore": 17,
+      "hnComments": 3,
+      "trendingScore": 38,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51095595",
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "category": "Tech News",
+      "summary": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.petervijeh.com/projects/cuba-strike",
+      "publishedAt": "2026-12-28T22:35:04.000Z",
+      "hnScore": 151,
+      "hnComments": 61,
+      "trendingScore": 381,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5012296",
+      "title": "AI made Internet more accessible",
+      "category": "Developer Articles",
+      "summary": "Google AI Overview has been around for a while already. Most of the users read the AI summary at the...",
+      "tags": [
+        "devto",
+        "webdev",
+        "a11y",
+        "agents",
+        "webmcp",
+        "webdev"
+      ],
+      "sourceUrl": "https://dev.to/gdg/ai-made-internet-more-accessible-5dcd",
+      "publishedAt": "2026-12-28T18:09:40Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "devto-5396536",
+      "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers",
+      "category": "Developer Articles",
+      "summary": "A deep engineering breakdown of all 17 skills inside Google Antigravity's Google Cloud plugin: Starter Tier onboarding, independent Firestore rules auditing, PostgreSQL, Maps, Workspace, and Cloud Run deployment.",
+      "tags": [
+        "devto",
+        "googlecloud",
+        "firebase",
+        "ai",
+        "antigravity",
+        "googlecloud"
+      ],
+      "sourceUrl": "https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm",
+      "publishedAt": "2026-12-28T17:15:23Z",
+      "trendingScore": 0,
       "isTrending": false
     },
     {
@@ -180,177 +264,88 @@
       "isTrending": false
     },
     {
-      "id": "devto-5388156",
-      "title": "Over 400 comments fixed my AI audit record",
-      "category": "Developer Articles",
-      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
-      "tags": [
-        "devto",
-        "ai",
-        "discuss",
-        "security",
-        "startup",
-        "ai"
-      ],
-      "sourceUrl": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
-      "publishedAt": "2026-12-27T22:23:34Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "devto-5384712",
-      "title": "Replacing Dead Flash Virtual Microscopes: Serving 220 Optical Biology Slides with Calibrated Micron Scale Bars & Stateless MCP",
-      "category": "Developer Articles",
-      "summary": "If you search college and high-school biology syllabi for \"virtual microscope lab,\" you will still...",
-      "tags": [
-        "devto",
-        "webdev",
-        "mcp",
-        "science",
-        "edtech",
-        "webdev",
-        "field-education"
-      ],
-      "sourceUrl": "https://dev.to/wwaibio/replacing-dead-flash-virtual-microscopes-serving-220-optical-biology-slides-with-calibrated-micron-lbf",
-      "publishedAt": "2026-12-27T12:40:24Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51086720",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "id": "hn-51093891",
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
       "category": "Tech News",
-      "summary": "FastAPI now supports MCP (powered by FastMCP)",
+      "summary": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "publishedAt": "2026-12-28T12:43:26.000Z",
-      "hnScore": 73,
-      "hnComments": 20,
-      "trendingScore": 170,
+      "sourceUrl": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "publishedAt": "2026-12-28T20:39:24.000Z",
+      "hnScore": 111,
+      "hnComments": 32,
+      "trendingScore": 256,
       "isTrending": false
     },
     {
-      "id": "hn-51085572",
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "id": "hn-51093851",
+      "title": "Check if Claude's trojan ran on your device",
       "category": "Tech News",
-      "summary": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "summary": "Check if Claude's trojan ran on your device",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "publishedAt": "2026-12-28T11:09:37.000Z",
-      "hnScore": 196,
-      "hnComments": 62,
-      "trendingScore": 461,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51084462",
-      "title": "NetHack 5.0.1",
-      "category": "Tech News",
-      "summary": "NetHack 5.0.1",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.nethack.org/common/index.html",
-      "publishedAt": "2026-12-28T09:21:31.000Z",
-      "hnScore": 124,
-      "hnComments": 36,
-      "trendingScore": 282,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51084032",
-      "title": "Joining Thinking Machines",
-      "category": "Tech News",
-      "summary": "Joining Thinking Machines",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "publishedAt": "2026-12-28T08:42:48.000Z",
-      "hnScore": 129,
-      "hnComments": 48,
-      "trendingScore": 306,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51083345",
-      "title": "I'm Exhausted",
-      "category": "Tech News",
-      "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this chan",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=51083345",
-      "publishedAt": "2026-12-28T07:38:47.000Z",
-      "hnScore": 1667,
-      "hnComments": 666,
-      "trendingScore": 3964,
+      "sourceUrl": "https://github.com/LayoutXML/Umber-Finch-check",
+      "publishedAt": "2026-12-28T20:36:56.000Z",
+      "hnScore": 667,
+      "hnComments": 221,
+      "trendingScore": 1580,
       "isTrending": true
     },
     {
-      "id": "hn-51081074",
-      "title": "Writing Leads to Thinking",
+      "id": "hn-51093837",
+      "title": "Time to DeClaude",
       "category": "Tech News",
-      "summary": "Writing Leads to Thinking",
+      "summary": "Time to DeClaude",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "publishedAt": "2026-12-28T02:59:06.000Z",
-      "hnScore": 629,
-      "hnComments": 145,
-      "trendingScore": 1278,
+      "sourceUrl": "https://de-claude.net/",
+      "publishedAt": "2026-12-28T20:36:07.000Z",
+      "hnScore": 1174,
+      "hnComments": 236,
+      "trendingScore": 2563,
       "isTrending": true
     },
     {
-      "id": "hn-51080048",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "id": "hn-51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
       "category": "Tech News",
-      "summary": "M4 Max on Linux: up to 2.8× the battery life",
+      "summary": "Linux man-pages are no longer maintained due to lack of funding",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://axxzywastaken.github.io/aurora-feed/",
-      "publishedAt": "2026-12-28T00:56:44.000Z",
-      "hnScore": 657,
-      "hnComments": 329,
-      "trendingScore": 1527,
+      "sourceUrl": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "publishedAt": "2026-12-28T20:16:25.000Z",
+      "hnScore": 592,
+      "hnComments": 290,
+      "trendingScore": 1530,
       "isTrending": true
     },
     {
-      "id": "devto-5378096",
-      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
-      "category": "Developer Articles",
-      "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
+      "id": "hn-51093131",
+      "title": "The Mind of a DeepSeek Engineer",
+      "category": "Tech News",
+      "summary": "The Mind of a DeepSeek Engineer",
       "tags": [
-        "devto",
-        "ai",
-        "tutorial",
-        "discuss",
-        "opensource",
-        "ai"
+        "hackernews",
+        "tech",
+        "link"
       ],
-      "sourceUrl": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-      "publishedAt": "2026-12-27T12:20:18Z",
-      "trendingScore": 0,
+      "sourceUrl": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "publishedAt": "2026-12-28T19:51:59.000Z",
+      "hnScore": 275,
+      "hnComments": 153,
+      "trendingScore": 733,
       "isTrending": false
     }
   ],
@@ -363,7 +358,7 @@
     {
       "id": "ai-models",
       "label": "AI & Models",
-      "count": 2
+      "count": 1
     },
     {
       "id": "research-papers",
@@ -371,19 +366,24 @@
       "count": 3
     },
     {
+      "id": "open-source-dev",
+      "label": "Open-Source & Dev",
+      "count": 3
+    },
+    {
       "id": "security",
       "label": "Security",
-      "count": 1
+      "count": 2
     },
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 10
+      "count": 8
     },
     {
       "id": "developer-articles",
       "label": "Developer Articles",
-      "count": 4
+      "count": 3
     }
   ],
   "topTools": [
@@ -392,8 +392,8 @@
       "name": "morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "url": "https://github.com/morluto/rea",
-      "stars": 513709,
-      "forks": 121767,
+      "stars": 514149,
+      "forks": 121829,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -404,7 +404,7 @@
         "cli"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T15:48:51Z",
+      "pushedAt": "2026-12-29T01:30:39Z",
       "owner": {
         "name": "morluto",
         "avatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4"
@@ -415,8 +415,8 @@
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 220961,
-      "forks": 13141,
+      "stars": 221215,
+      "forks": 13160,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -438,8 +438,8 @@
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 215828,
-      "forks": 62030,
+      "stars": 215867,
+      "forks": 62032,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -450,7 +450,7 @@
         "development"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-28T15:45:11Z",
+      "pushedAt": "2026-12-29T00:21:39Z",
       "owner": {
         "name": "n8n-io",
         "avatarUrl": "https://avatars.githubusercontent.com/u/45487711?v=4"
@@ -461,8 +461,8 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 213043,
-      "forks": 24846,
+      "stars": 213199,
+      "forks": 24860,
       "language": "Python",
       "topics": [
         "agent-skills"
@@ -479,8 +479,8 @@
       "name": "garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 146175,
-      "forks": 21563,
+      "stars": 146241,
+      "forks": 21568,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -490,7 +490,7 @@
         "codex"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T12:35:44Z",
+      "pushedAt": "2026-12-29T01:29:03Z",
       "owner": {
         "name": "garrytan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/19957?v=4"
@@ -501,8 +501,8 @@
       "name": "Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "url": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 134492,
-      "forks": 9146,
+      "stars": 134635,
+      "forks": 9162,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -513,7 +513,7 @@
         "cursor"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T14:36:27Z",
+      "pushedAt": "2026-12-28T16:57:34Z",
       "owner": {
         "name": "Leonxlnx",
         "avatarUrl": "https://avatars.githubusercontent.com/u/219127460?v=4"
@@ -524,8 +524,8 @@
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 132051,
-      "forks": 8097,
+      "stars": 132227,
+      "forks": 8113,
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -535,7 +535,7 @@
         "slop"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T14:39:32Z",
+      "pushedAt": "2026-12-28T17:34:33Z",
       "owner": {
         "name": "pbakaus",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4"
@@ -546,8 +546,8 @@
       "name": "addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
       "url": "https://github.com/addyosmani/agent-skills",
-      "stars": 127136,
-      "forks": 13228,
+      "stars": 127206,
+      "forks": 13240,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -569,8 +569,8 @@
       "name": "paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "url": "https://github.com/paperclipai/paperclip",
-      "stars": 124956,
-      "forks": 20843,
+      "stars": 125035,
+      "forks": 20853,
       "language": "TypeScript",
       "topics": [
         "acpx",
@@ -581,7 +581,7 @@
         "ai-engineering"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T15:47:22Z",
+      "pushedAt": "2026-12-29T01:32:23Z",
       "owner": {
         "name": "paperclipai",
         "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4"
@@ -592,8 +592,8 @@
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 115475,
-      "forks": 11102,
+      "stars": 115698,
+      "forks": 11149,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -604,7 +604,7 @@
         "animation"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T15:48:52Z",
+      "pushedAt": "2026-12-29T00:33:57Z",
       "owner": {
         "name": "heygen-com",
         "avatarUrl": "https://avatars.githubusercontent.com/u/65394575?v=4"
@@ -615,8 +615,8 @@
       "name": "tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "url": "https://github.com/tt-a1i/archify",
-      "stars": 114920,
-      "forks": 7913,
+      "stars": 115035,
+      "forks": 7920,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -627,7 +627,7 @@
         "code-analysis"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T05:21:03Z",
+      "pushedAt": "2026-12-29T01:32:58Z",
       "owner": {
         "name": "tt-a1i",
         "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4"
@@ -638,8 +638,8 @@
       "name": "nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "url": "https://github.com/nexu-io/open-design",
-      "stars": 113820,
-      "forks": 12717,
+      "stars": 113871,
+      "forks": 12725,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -650,7 +650,7 @@
         "codex-design"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T15:48:25Z",
+      "pushedAt": "2026-12-29T01:13:03Z",
       "owner": {
         "name": "nexu-io",
         "avatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4"
@@ -661,8 +661,8 @@
       "name": "D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "url": "https://github.com/D4Vinci/Scrapling",
-      "stars": 110855,
-      "forks": 11710,
+      "stars": 110898,
+      "forks": 11716,
       "language": "Python",
       "topics": [
         "ai",
@@ -684,8 +684,8 @@
       "name": "google-gemini/gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 110347,
-      "forks": 15245,
+      "stars": 110364,
+      "forks": 15250,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -707,8 +707,8 @@
       "name": "koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "url": "https://github.com/koala73/worldmonitor",
-      "stars": 96329,
-      "forks": 14762,
+      "stars": 96364,
+      "forks": 14764,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -719,7 +719,7 @@
         "mcp"
       ],
       "category": "MCP Server",
-      "pushedAt": "2026-12-28T13:32:03Z",
+      "pushedAt": "2026-12-28T17:41:10Z",
       "owner": {
         "name": "koala73",
         "avatarUrl": "https://avatars.githubusercontent.com/u/996596?v=4"
@@ -730,8 +730,8 @@
       "name": "career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "stars": 91274,
-      "forks": 16442,
+      "stars": 91367,
+      "forks": 16451,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -742,7 +742,7 @@
         "claude-code"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T14:57:00Z",
+      "pushedAt": "2026-12-28T18:52:34Z",
       "owner": {
         "name": "career-ops-hq",
         "avatarUrl": "https://avatars.githubusercontent.com/u/323287742?v=4"
@@ -753,8 +753,8 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 88354,
-      "forks": 7853,
+      "stars": 88490,
+      "forks": 7856,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -776,8 +776,8 @@
       "name": "ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "url": "https://github.com/ruvnet/ruflo",
-      "stars": 85517,
-      "forks": 10051,
+      "stars": 85558,
+      "forks": 10057,
       "language": "TypeScript",
       "topics": [
         "agent-memory",
@@ -799,9 +799,9 @@
       "name": "blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer",
-      "stars": 85287,
-      "forks": 6804,
-      "language": "Python",
+      "stars": 85418,
+      "forks": 6809,
+      "language": "Unknown",
       "topics": [
         "agent-skills",
         "ai-humanizer",
@@ -811,7 +811,7 @@
         "claude-code"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-28T15:37:44Z",
+      "pushedAt": "2026-12-28T16:21:25Z",
       "owner": {
         "name": "blader",
         "avatarUrl": "https://avatars.githubusercontent.com/u/1672?v=4"
@@ -822,8 +822,8 @@
       "name": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 84447,
-      "forks": 5709,
+      "stars": 84544,
+      "forks": 5712,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -834,7 +834,7 @@
         "drawio"
       ],
       "category": "Agent Skill",
-      "pushedAt": "2026-12-26T19:29:46Z",
+      "pushedAt": "2026-12-28T19:39:37Z",
       "owner": {
         "name": "cathrynlavery",
         "avatarUrl": "https://avatars.githubusercontent.com/u/50469282?v=4"
@@ -842,38 +842,38 @@
     }
   ],
   "dailySummary": {
-    "date": "2026-12-28",
-    "title": "AI Trending News — December 28, 2026",
+    "date": "2026-12-29",
+    "title": "AI Trending News — December 29, 2026",
     "items": [
       {
-        "headline": "I'm Exhausted",
-        "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary pa",
-        "url": "https://news.ycombinator.com/item?id=51083345",
+        "headline": "Time to DeClaude",
+        "summary": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.",
+        "url": "https://de-claude.net/",
         "source": "Hacker News"
       },
       {
-        "headline": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-        "summary": "JavaScript is not available. We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.",
-        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "headline": "Check if Claude's trojan ran on your device",
+        "summary": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
         "source": "Hacker News"
       },
       {
-        "headline": "SomebodyGPT – Humans Replace AI",
-        "summary": "A fake AI that’s slower, moodier and wrong more often. Ask it anything, or take a 60-second shift and be the AI yourself. Free, no sign-up.",
-        "url": "https://somebodygpt.com/",
+        "headline": "Fraude – Anthropic Wall of Shame",
+        "summary": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+        "url": "https://edison-land.github.io/fraude/?lang=en",
         "source": "Hacker News"
       },
       {
-        "headline": "FastAPI now supports MCP (powered by FastMCP)",
-        "summary": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-        "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-        "source": "Hacker News"
+        "headline": "openclaw",
+        "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+        "url": "https://github.com/openclaw/openclaw",
+        "source": "GitHub"
       },
       {
-        "headline": "Trying to Get Hired While AI Writes the Code?",
-        "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
-        "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
-        "source": "Dev.to"
+        "headline": "ECC",
+        "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "url": "https://github.com/affaan-m/ECC",
+        "source": "GitHub"
       }
     ]
   },
@@ -939,7 +939,7 @@
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 220962,
+      "stars": 221215,
       "pushedAt": "2026-12-14T17:44:57Z"
     },
     {
@@ -947,7 +947,7 @@
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 181716,
+      "stars": 181736,
       "pushedAt": "2026-12-28T09:56:51Z"
     },
     {
@@ -955,15 +955,15 @@
       "name": "JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "url": "https://github.com/JuliusBrussee/caveman",
-      "stars": 129168,
-      "pushedAt": "2026-12-23T03:28:39Z"
+      "stars": 129248,
+      "pushedAt": "2026-12-28T16:39:55Z"
     },
     {
       "id": "prompt-655806940",
       "name": "microsoft/generative-ai-for-beginners",
       "description": "21 Lessons, Get Started Building with Generative AI ",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "stars": 126149,
+      "stars": 126174,
       "pushedAt": "2026-12-24T03:44:59Z"
     },
     {
@@ -971,16 +971,16 @@
       "name": "blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer",
-      "stars": 85287,
-      "pushedAt": "2026-12-28T15:37:44Z"
+      "stars": 85418,
+      "pushedAt": "2026-12-28T16:21:25Z"
     },
     {
       "id": "prompt-1129940957",
       "name": "headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "url": "https://github.com/headroomlabs-ai/headroom",
-      "stars": 82694,
-      "pushedAt": "2026-12-26T22:08:24Z"
+      "stars": 82715,
+      "pushedAt": "2026-12-28T21:27:23Z"
     }
   ]
 }
