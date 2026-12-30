@@ -1,77 +1,61 @@
 {
   "meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-29T23:12:59.895Z",
+    "lastUpdated": "2026-12-30T05:28:22.295Z",
     "source": "Auto-Updated by Bot (HN, Dev.to, GitHub, arXiv)",
     "schemaVersion": "1.0"
   },
   "stats": {
     "totalBriefs": 20,
-    "researchPapers": 3,
+    "researchPapers": 5,
     "openSourceReleases": 3,
-    "actionableTools": 4
+    "actionableTools": 3
   },
   "featured": {
-    "id": "arxiv-2612.45392v1",
-    "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+    "id": "arxiv-2612.47191v1",
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
     "category": "Research Papers",
-    "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than mode",
+    "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding",
     "tags": [
       "arxiv",
       "research",
       "paper",
       "featured"
     ],
-    "sourceUrl": "http://arxiv.org/abs/2612.45392v1",
-    "publishedAt": "2026-12-28T18:59:52Z",
+    "sourceUrl": "http://arxiv.org/abs/2612.47191v1",
+    "publishedAt": "2026-12-29T18:59:57Z",
     "trendingScore": 0,
     "isTrending": false,
     "whyItMatters": "This is the latest significant development from our curated sources, selected for its potential impact on the tech community."
   },
   "briefs": [
     {
-      "id": "arxiv-2612.45391v1",
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "id": "arxiv-2612.47188v1",
+      "title": "Imagine a World with an Evolving Panoramic Memory",
       "category": "Research Papers",
-      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif",
+      "summary": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, paralla",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.45391v1",
-      "publishedAt": "2026-12-28T18:59:43Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.47188v1",
+      "publishedAt": "2026-12-29T18:59:44Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "arxiv-2612.45387v1",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "id": "arxiv-2612.47187v1",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
       "category": "Research Papers",
-      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies tha",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations",
       "tags": [
         "arxiv",
         "research",
         "paper"
       ],
-      "sourceUrl": "http://arxiv.org/abs/2612.45387v1",
-      "publishedAt": "2026-12-28T18:59:09Z",
-      "trendingScore": 0,
-      "isTrending": false
-    },
-    {
-      "id": "gh-1103012935",
-      "title": "openclaw",
-      "category": "Open-Source & Dev",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "tags": [
-        "github",
-        "popular",
-        "TypeScript",
-        "open-source"
-      ],
-      "sourceUrl": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-29T23:11:26Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.47187v1",
+      "publishedAt": "2026-12-29T18:59:37Z",
       "trendingScore": 0,
       "isTrending": false
     },
@@ -87,41 +71,91 @@
         "open-source"
       ],
       "sourceUrl": "https://github.com/morluto/rea",
-      "publishedAt": "2026-12-29T23:10:45Z",
+      "publishedAt": "2026-12-30T05:25:25Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "gh-13491895",
-      "title": "free-programming-books",
+      "id": "gh-1103012935",
+      "title": "openclaw",
       "category": "Open-Source & Dev",
-      "summary": ":books: Freely available programming books",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "tags": [
         "github",
         "popular",
-        "Python",
+        "TypeScript",
         "open-source"
       ],
-      "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
-      "publishedAt": "2026-12-29T17:01:50Z",
+      "sourceUrl": "https://github.com/openclaw/openclaw",
+      "publishedAt": "2026-12-30T05:24:54Z",
       "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "hn-51108351",
-      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "id": "gh-28457823",
+      "title": "freeCodeCamp",
+      "category": "Open-Source & Dev",
+      "summary": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "github",
+        "popular",
+        "TypeScript",
+        "open-source"
+      ],
+      "sourceUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "publishedAt": "2026-12-30T04:57:41Z",
+      "trendingScore": 0,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51111927",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "category": "Security",
-      "summary": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "summary": "Happy 17th Birthday to Krebsonsecurity.com",
       "tags": [
         "hackernews",
         "tech",
         "link"
       ],
-      "sourceUrl": "https://pentester.ca/blog/troomi",
-      "publishedAt": "2026-12-29T19:11:52.000Z",
-      "hnScore": 53,
-      "hnComments": 10,
-      "trendingScore": 116,
+      "sourceUrl": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "publishedAt": "2026-12-29T23:33:38.000Z",
+      "hnScore": 210,
+      "hnComments": 17,
+      "trendingScore": 418,
+      "isTrending": true
+    },
+    {
+      "id": "hn-51114340",
+      "title": "I Can't Afford to Quit Facebook",
+      "category": "Tech News",
+      "summary": "I Can't Afford to Quit Facebook",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+      "publishedAt": "2026-12-30T04:23:57.000Z",
+      "hnScore": 46,
+      "hnComments": 39,
+      "trendingScore": 149,
+      "isTrending": false
+    },
+    {
+      "id": "hn-51114179",
+      "title": "France's National Assembly website defaced",
+      "category": "Tech News",
+      "summary": "France's National Assembly website defaced",
+      "tags": [
+        "hackernews",
+        "tech",
+        "link"
+      ],
+      "sourceUrl": "https://www.assemblee-nationale.fr/",
+      "publishedAt": "2026-12-30T04:01:11.000Z",
+      "hnScore": 32,
+      "hnComments": 7,
+      "trendingScore": 73,
       "isTrending": false
     },
     {
@@ -136,44 +170,28 @@
       ],
       "sourceUrl": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "publishedAt": "2026-12-29T22:09:08.000Z",
-      "hnScore": 57,
-      "hnComments": 14,
-      "trendingScore": 134,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51110347",
-      "title": "String operations are evil, pick a better data structure instead",
-      "category": "Tech News",
-      "summary": "String operations are evil, pick a better data structure instead",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://boppreh.com/strings",
-      "publishedAt": "2026-12-29T21:29:12.000Z",
-      "hnScore": 28,
-      "hnComments": 8,
-      "trendingScore": 67,
-      "isTrending": false
-    },
-    {
-      "id": "hn-51109767",
-      "title": "Ask HN: Best short but information dense books?",
-      "category": "Tech News",
-      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short an",
-      "tags": [
-        "hackernews",
-        "tech",
-        "discussion"
-      ],
-      "sourceUrl": "https://news.ycombinator.com/item?id=51109767",
-      "publishedAt": "2026-12-29T20:50:58.000Z",
-      "hnScore": 160,
-      "hnComments": 117,
-      "trendingScore": 483,
+      "hnScore": 425,
+      "hnComments": 290,
+      "trendingScore": 1187,
       "isTrending": true
+    },
+    {
+      "id": "devto-5393354",
+      "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+      "category": "Developer Articles",
+      "summary": "This is part of the Pip the Robot series. It began with Pip the Robot Who Forgot Everything, a...",
+      "tags": [
+        "devto",
+        "ai",
+        "agents",
+        "mcp",
+        "beginners",
+        "ai"
+      ],
+      "sourceUrl": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+      "publishedAt": "2026-12-30T02:15:00Z",
+      "trendingScore": 0,
+      "isTrending": false
     },
     {
       "id": "devto-5408157",
@@ -212,22 +230,38 @@
       "isTrending": false
     },
     {
-      "id": "devto-5223230",
-      "title": "My AI agent said it cleared two queues. It never made the call.",
-      "category": "Developer Articles",
-      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
+      "id": "hn-51110347",
+      "title": "String operations are evil",
+      "category": "Tech News",
+      "summary": "String operations are evil",
       "tags": [
-        "devto",
-        "ai",
-        "aws",
-        "devops",
-        "discuss",
-        "ai"
+        "hackernews",
+        "tech",
+        "link"
       ],
-      "sourceUrl": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
-      "publishedAt": "2026-12-29T18:22:09Z",
-      "trendingScore": 0,
+      "sourceUrl": "https://boppreh.com/strings",
+      "publishedAt": "2026-12-29T21:29:12.000Z",
+      "hnScore": 129,
+      "hnComments": 64,
+      "trendingScore": 325,
       "isTrending": false
+    },
+    {
+      "id": "hn-51109767",
+      "title": "Ask HN: Best short but information dense books?",
+      "category": "Tech News",
+      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short an",
+      "tags": [
+        "hackernews",
+        "tech",
+        "discussion"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=51109767",
+      "publishedAt": "2026-12-29T20:50:58.000Z",
+      "hnScore": 427,
+      "hnComments": 325,
+      "trendingScore": 1221,
+      "isTrending": true
     },
     {
       "id": "hn-51109304",
@@ -241,9 +275,9 @@
       ],
       "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
       "publishedAt": "2026-12-29T20:17:47.000Z",
-      "hnScore": 112,
-      "hnComments": 17,
-      "trendingScore": 242,
+      "hnScore": 198,
+      "hnComments": 32,
+      "trendingScore": 402,
       "isTrending": false
     },
     {
@@ -258,9 +292,9 @@
       ],
       "sourceUrl": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "publishedAt": "2026-12-29T20:01:30.000Z",
-      "hnScore": 489,
-      "hnComments": 160,
-      "trendingScore": 1178,
+      "hnScore": 918,
+      "hnComments": 375,
+      "trendingScore": 2162,
       "isTrending": true
     },
     {
@@ -275,78 +309,38 @@
       ],
       "sourceUrl": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
       "publishedAt": "2026-12-29T19:14:09.000Z",
-      "hnScore": 113,
-      "hnComments": 42,
-      "trendingScore": 277,
+      "hnScore": 183,
+      "hnComments": 97,
+      "trendingScore": 457,
       "isTrending": true
     },
     {
-      "id": "hn-51106581",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "category": "Tech News",
-      "summary": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "id": "arxiv-2612.47186v1",
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "category": "Research Papers",
+      "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-bas",
       "tags": [
-        "hackernews",
-        "tech",
-        "link"
+        "arxiv",
+        "research",
+        "paper"
       ],
-      "sourceUrl": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "publishedAt": "2026-12-29T17:06:32.000Z",
-      "hnScore": 90,
-      "hnComments": 4,
-      "trendingScore": 174,
+      "sourceUrl": "http://arxiv.org/abs/2612.47186v1",
+      "publishedAt": "2026-12-29T18:59:33Z",
+      "trendingScore": 0,
       "isTrending": false
     },
     {
-      "id": "hn-51106419",
-      "title": "Europe's Electricity, Live",
-      "category": "Tech News",
-      "summary": "Europe's Electricity, Live",
+      "id": "arxiv-2612.47176v1",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "category": "Research Papers",
+      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule th",
       "tags": [
-        "hackernews",
-        "tech",
-        "link"
+        "arxiv",
+        "research",
+        "paper"
       ],
-      "sourceUrl": "https://380kv.eu/",
-      "publishedAt": "2026-12-29T16:56:17.000Z",
-      "hnScore": 512,
-      "hnComments": 215,
-      "trendingScore": 1258,
-      "isTrending": true
-    },
-    {
-      "id": "hn-51105330",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "category": "Tech News",
-      "summary": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "tags": [
-        "hackernews",
-        "tech",
-        "link"
-      ],
-      "sourceUrl": "https://github.com/simeronAI/marlin",
-      "publishedAt": "2026-12-29T15:45:09.000Z",
-      "hnScore": 412,
-      "hnComments": 110,
-      "trendingScore": 912,
-      "isTrending": true
-    },
-    {
-      "id": "devto-5406514",
-      "title": "2026 in numbers: what I shipped, what broke, what got merged",
-      "category": "Developer Articles",
-      "summary": "A year of Tabibu Health in measured numbers, six failures with the dates I fixed them, and 14 of 27 open-source pull requests merged across 7 projects.",
-      "tags": [
-        "devto",
-        "ai",
-        "opensource",
-        "healthtech",
-        "kenya",
-        "ai",
-        "field-healthcare"
-      ],
-      "sourceUrl": "https://dev.to/xander-aj3/2026-in-numbers-what-i-shipped-what-broke-what-got-merged-350m",
-      "publishedAt": "2026-12-29T15:40:12Z",
+      "sourceUrl": "http://arxiv.org/abs/2612.47176v1",
+      "publishedAt": "2026-12-29T18:55:38Z",
       "trendingScore": 0,
       "isTrending": false
     }
@@ -360,7 +354,7 @@
     {
       "id": "research-papers",
       "label": "Research Papers",
-      "count": 3
+      "count": 5
     },
     {
       "id": "open-source-dev",
@@ -375,12 +369,12 @@
     {
       "id": "tech-news",
       "label": "Tech News",
-      "count": 9
+      "count": 8
     },
     {
       "id": "developer-articles",
       "label": "Developer Articles",
-      "count": 4
+      "count": 3
     }
   ],
   "topTools": [
@@ -839,14 +833,20 @@
     }
   ],
   "dailySummary": {
-    "date": "2026-12-29",
-    "title": "AI Trending News — December 29, 2026",
+    "date": "2026-12-30",
+    "title": "AI Trending News — December 30, 2026",
     "items": [
       {
         "headline": "openclaw",
         "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
         "url": "https://github.com/openclaw/openclaw",
         "source": "GitHub"
+      },
+      {
+        "headline": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+        "summary": "This is part of the Pip the Robot series. It began with Pip the Robot Who Forgot Everything, a...",
+        "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+        "source": "Dev.to"
       },
       {
         "headline": "When Content Becomes Abundant, What Happens to Its Value?",
@@ -861,16 +861,10 @@
         "source": "Dev.to"
       },
       {
-        "headline": "My AI agent said it cleared two queues. It never made the call.",
-        "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
-        "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
-        "source": "Dev.to"
-      },
-      {
-        "headline": "2026 in numbers: what I shipped, what broke, what got merged",
-        "summary": "A year of Tabibu Health in measured numbers, six failures with the dates I fixed them, and 14 of 27 open-source pull requests merged across 7 projects.",
-        "url": "https://dev.to/xander-aj3/2026-in-numbers-what-i-shipped-what-broke-what-got-merged-350m",
-        "source": "Dev.to"
+        "headline": "Toner: Improving Muon and AdamW with Input Geometry",
+        "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight pre",
+        "url": "http://arxiv.org/abs/2612.47176v1",
+        "source": "arXiv"
       }
     ]
   },
@@ -878,20 +872,11 @@
     {
       "field": "healthcare",
       "label": "Healthcare & Medicine",
-      "headline": "Connecting Women's Health Signals with Presage SmartSpectra",
-      "summary": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I Built A...",
-      "url": "https://dev.to/ujja/connecting-womens-health-signals-with-presage-smartspectra-333e",
+      "headline": "2026 in numbers: what I shipped, what broke, what got merged",
+      "summary": "A year of Tabibu Health in measured numbers, six failures with the dates I fixed them, and 14 of 27 open-source pull requests merged across 7 projects.",
+      "url": "https://dev.to/xander-aj3/2026-in-numbers-what-i-shipped-what-broke-what-got-merged-350m",
       "source": "Dev.to",
-      "publishedAt": "2026-12-25T06:30:39Z"
-    },
-    {
-      "field": "finance",
-      "label": "Finance & Business",
-      "headline": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-      "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger ",
-      "url": "http://arxiv.org/abs/2612.45373v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-28T18:56:11Z"
+      "publishedAt": "2026-12-29T15:40:12Z"
     },
     {
       "field": "education",
@@ -945,7 +930,7 @@
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 221855,
+      "stars": 222053,
       "pushedAt": "2026-12-14T17:44:57Z"
     },
     {
@@ -953,7 +938,7 @@
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 181795,
+      "stars": 181813,
       "pushedAt": "2026-12-29T07:07:32Z"
     },
     {
@@ -961,7 +946,7 @@
       "name": "JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "url": "https://github.com/JuliusBrussee/caveman",
-      "stars": 129444,
+      "stars": 129487,
       "pushedAt": "2026-12-29T21:35:16Z"
     },
     {
@@ -969,7 +954,7 @@
       "name": "microsoft/generative-ai-for-beginners",
       "description": "21 Lessons, Get Started Building with Generative AI ",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "stars": 126236,
+      "stars": 126247,
       "pushedAt": "2026-12-24T03:44:59Z"
     },
     {
@@ -977,7 +962,7 @@
       "name": "blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer",
-      "stars": 85733,
+      "stars": 85800,
       "pushedAt": "2026-12-28T16:21:25Z"
     },
     {
@@ -985,8 +970,8 @@
       "name": "headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "url": "https://github.com/headroomlabs-ai/headroom",
-      "stars": 82758,
-      "pushedAt": "2026-12-29T22:21:24Z"
+      "stars": 82773,
+      "pushedAt": "2026-12-30T05:18:10Z"
     }
   ]
 }
